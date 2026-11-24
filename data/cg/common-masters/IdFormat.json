@@ -880,6 +880,18 @@
     {
       "format": "CG/[DISTRICT.CODE]/TNCP/PL1MIG/[cy:yyyy]/[SEQ_EG_LAYOUT_APPLICATION]",
       "idname": "layout.application.number.mgr"
+    },
+    {
+      "format": "CG/[DISTRICT.CODE]/TNCP/PL1/[cy:yyyy]/[SEQ_EG_DEMOLITION_APP_[TENANT_ID]]",
+      "idname": "demolition.application.number"
+    },
+    {
+      "format": "CG/[DISTRICT.CODE]/TNCP/PLC1/[cy:yyyy]/[SEQ_EG_DEMOLITION_APPVL_[TENANT_ID]]",
+      "idname": "demolition.approval.number"
+    },
+    {
+      "format": "LT-PAY1/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "demolition.pay1.receipt.id"
     }
   ]
 }
