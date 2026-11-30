@@ -3393,6 +3393,13 @@
           ]
         },
         {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
           "plotUse": "COMMERCIAL_1",
           "code": "Commercial-1 (C1)",
           "subUses": [
@@ -3589,6 +3596,13 @@
             "FUEL_STORAGE (G-S)",
             "THERMAL_POWER_PLANT (G-PHI)",
             "HAZARSDOUS_INDUSTRY (G-HI)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
           ]
         },
         {
