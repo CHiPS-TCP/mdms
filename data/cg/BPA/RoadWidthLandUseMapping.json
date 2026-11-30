@@ -23237,6 +23237,10 @@
                   {
                     "code": "Public Amenities (PA)",
                     "name": "Public Amenities (PA)"
+                  },
+                  {
+                    "code": "Residential Plotting (R)",
+                    "name": "Residential Plotting (R)"
                   }
                 ]
               },
@@ -23291,6 +23295,10 @@
                   {
                     "code": "Public Institutions (It)",
                     "name": "Public Institutions (It)"
+                  },
+                  {
+                    "code": "Residential Plotting (R)",
+                    "name": "Residential Plotting (R)"
                   }
                 ]
               },
@@ -23365,6 +23373,10 @@
                   {
                     "code": "Educational-1 (E1)",
                     "name": "Educational-1 (E1)"
+                  },
+                  {
+                    "code": "Residential Plotting (R)",
+                    "name": "Residential Plotting (R)"
                   }
                 ]
               },
@@ -23451,6 +23463,10 @@
                   {
                     "code": "Educational-1 (E1)",
                     "name": "Educational-1 (E1)"
+                  },
+                  {
+                    "code": "Residential Plotting (R)",
+                    "name": "Residential Plotting (R)"
                   }
                 ]
               }
@@ -23486,6 +23502,10 @@
                   {
                     "code": "Public Amenities (PA)",
                     "name": "Public Amenities (PA)"
+                  },
+                  {
+                    "code": "Residential Plotting (R)",
+                    "name": "Residential Plotting (R)"
                   }
                 ]
               },
@@ -23532,6 +23552,10 @@
                   {
                     "code": "Public Institutions (It)",
                     "name": "Public Institutions (It)"
+                  },
+                  {
+                    "code": "Residential Plotting (R)",
+                    "name": "Residential Plotting (R)"
                   }
                 ]
               },
@@ -23598,6 +23622,10 @@
                   {
                     "code": "Educational-1 (E1)",
                     "name": "Educational-1 (E1)"
+                  },
+                  {
+                    "code": "Residential Plotting (R)",
+                    "name": "Residential Plotting (R)"
                   }
                 ]
               },
@@ -23688,6 +23716,10 @@
                   {
                     "code": "Educational-1 (E1)",
                     "name": "Educational-1 (E1)"
+                  },
+                  {
+                    "code": "Residential Plotting (R)",
+                    "name": "Residential Plotting (R)"
                   }
                 ]
               }
@@ -23719,6 +23751,10 @@
                   {
                     "code": "Religious and cultural (R&C)",
                     "name": "Religious and cultural (R&C)"
+                  },
+                  {
+                    "code": "Residential Plotting (R)",
+                    "name": "Residential Plotting (R)"
                   }
                 ]
               },
@@ -23757,6 +23793,10 @@
                   {
                     "code": "Public Amenities (PA)",
                     "name": "Public Amenities (PA)"
+                  },
+                  {
+                    "code": "Residential Plotting (R)",
+                    "name": "Residential Plotting (R)"
                   }
                 ]
               },
@@ -23811,6 +23851,10 @@
                   {
                     "code": "Temporary Use (TU)",
                     "name": "Temporary Use (TU)"
+                  },
+                  {
+                    "code": "Residential Plotting (R)",
+                    "name": "Residential Plotting (R)"
                   }
                 ]
               },
@@ -23873,6 +23917,10 @@
                   {
                     "code": "Commercial-1 (C1)",
                     "name": "Commercial-1 (C1)"
+                  },
+                  {
+                    "code": "Residential Plotting (R)",
+                    "name": "Residential Plotting (R)"
                   }
                 ]
               }
@@ -23924,6 +23972,10 @@
                   {
                     "code": "Public Institutions (It)",
                     "name": "Public Institutions (It)"
+                  },
+                  {
+                    "code": "Residential Plotting (R)",
+                    "name": "Residential Plotting (R)"
                   }
                 ]
               },
@@ -23990,6 +24042,10 @@
                   {
                     "code": "Educational-1 (E1)",
                     "name": "Educational-1 (E1)"
+                  },
+                  {
+                    "code": "Residential Plotting (R)",
+                    "name": "Residential Plotting (R)"
                   }
                 ]
               },
@@ -24080,6 +24136,10 @@
                   {
                     "code": "Educational-1 (E1)",
                     "name": "Educational-1 (E1)"
+                  },
+                  {
+                    "code": "Residential Plotting (R)",
+                    "name": "Residential Plotting (R)"
                   }
                 ]
               }
@@ -24107,6 +24167,10 @@
                   {
                     "code": "Public Amenities (PA)",
                     "name": "Public Amenities (PA)"
+                  },
+                  {
+                    "code": "Residential Plotting (R)",
+                    "name": "Residential Plotting (R)"
                   }
                 ]
               },
@@ -24153,6 +24217,10 @@
                   {
                     "code": "Parks (P)",
                     "name": "Parks (P)"
+                  },
+                  {
+                    "code": "Residential Plotting (R)",
+                    "name": "Residential Plotting (R)"
                   }
                 ]
               },
@@ -24207,6 +24275,10 @@
                   {
                     "code": "Parks (P)",
                     "name": "Parks (P)"
+                  },
+                  {
+                    "code": "Residential Plotting (R)",
+                    "name": "Residential Plotting (R)"
                   }
                 ]
               },
@@ -24269,6 +24341,10 @@
                   {
                     "code": "Temporary Use (TU)",
                     "name": "Temporary Use (TU)"
+                  },
+                  {
+                    "code": "Residential Plotting (R)",
+                    "name": "Residential Plotting (R)"
                   }
                 ]
               }
@@ -24604,6 +24680,10 @@
                   {
                     "code": "Assembly-1 (A1)",
                     "name": "Assembly-1 (A1)"
+                  },
+                  {
+                    "code": "Industrial Plotting (I)",
+                    "name": "Industrial Plotting (I)"
                   }
                 ]
               },
@@ -24666,6 +24746,10 @@
                   {
                     "code": "Temporary Use (TU)",
                     "name": "Temporary Use (TU)"
+                  },
+                  {
+                    "code": "Industrial Plotting (I)",
+                    "name": "Industrial Plotting (I)"
                   }
                 ]
               }
