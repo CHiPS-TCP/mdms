@@ -815,8 +815,8 @@
               "riNumber": ""
             },
             {
-              "code": "KAUNAJHAR",
-              "name": "Kaunajhar",
+              "code": "KAUWAJHAR",
+              "name": "Kauwajhar",
               "active": true,
               "halkaNumber": "",
               "riNumber": ""
@@ -7213,20 +7213,6 @@
           ]
         },
         {
-          "code": "POUSAUR",
-          "name": "Pousaur",
-          "active": true,
-          "villages": [
-            {
-              "code": "SAHDEVPALI",
-              "name": "Sahdevpali",
-              "active": true,
-              "halkaNumber": "00017",
-              "riNumber": "04"
-            }
-          ]
-        },
-        {
           "code": "PUSSORE",
           "name": "Pussore",
           "active": true,
@@ -7272,6 +7258,13 @@
               "active": true,
               "halkaNumber": "00042",
               "riNumber": "05"
+            },
+            {
+              "code": "SAHDEVPALI",
+              "name": "Sahdevpali",
+              "active": true,
+              "halkaNumber": "00017",
+              "riNumber": "04"
             }
           ]
         }
@@ -11494,8 +11487,8 @@
       "regionalOffice": "Kawardha",
       "tehsils": [
         {
-          "code": "S_LOHARA",
-          "name": "S. Lohara",
+          "code": "SAHASPUR_LOHARA",
+          "name": "Sahaspur Lohara",
           "active": true,
           "villages": [
             {
@@ -12358,6 +12351,13 @@
               "active": true,
               "halkaNumber": "00007",
               "riNumber": "02"
+            },
+            {
+              "code": "MUCHNAR",
+              "name": "Muchnar",
+              "active": true,
+              "halkaNumber": "00002",
+              "riNumber": "02"
             }
           ]
         },
@@ -12386,20 +12386,6 @@
               "active": true,
               "halkaNumber": "00020",
               "riNumber": "01"
-            }
-          ]
-        },
-        {
-          "code": "BARSOOR",
-          "name": "Barsoor",
-          "active": true,
-          "villages": [
-            {
-              "code": "MUCHNAR",
-              "name": "Muchnar",
-              "active": true,
-              "halkaNumber": "00002",
-              "riNumber": "02"
             }
           ]
         }
@@ -18829,55 +18815,6 @@
           ]
         },
         {
-          "code": "MANENDRAGARH",
-          "name": "Manendragarh",
-          "active": true,
-          "villages": [
-            {
-              "code": "LAI",
-              "name": "Lai",
-              "active": true,
-              "halkaNumber": "",
-              "riNumber": ""
-            },
-            {
-              "code": "SENDHA",
-              "name": "Sendha",
-              "active": true,
-              "halkaNumber": "",
-              "riNumber": ""
-            },
-            {
-              "code": "MORGA",
-              "name": "Morga",
-              "active": true,
-              "halkaNumber": "",
-              "riNumber": ""
-            },
-            {
-              "code": "DARRITOLA",
-              "name": "Darritola",
-              "active": true,
-              "halkaNumber": "",
-              "riNumber": ""
-            },
-            {
-              "code": "LOHARI",
-              "name": "Lohari",
-              "active": true,
-              "halkaNumber": "",
-              "riNumber": ""
-            },
-            {
-              "code": "NAWAPARA",
-              "name": "Nawapara",
-              "active": true,
-              "halkaNumber": "",
-              "riNumber": ""
-            }
-          ]
-        },
-        {
           "code": "MANENDRAGADH",
           "name": "Manendragadh",
           "active": true,
@@ -18946,6 +18883,48 @@
             {
               "code": "SEMRA",
               "name": "Semra",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
+            },
+            {
+              "code": "LAI",
+              "name": "Lai",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
+            },
+            {
+              "code": "SENDHA",
+              "name": "Sendha",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
+            },
+            {
+              "code": "MORGA",
+              "name": "Morga",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
+            },
+            {
+              "code": "DARRITOLA",
+              "name": "Darritola",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
+            },
+            {
+              "code": "LOHARI",
+              "name": "Lohari",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
+            },
+            {
+              "code": "NAWAPARA",
+              "name": "Nawapara",
               "active": true,
               "halkaNumber": "",
               "riNumber": ""
@@ -21447,8 +21426,8 @@
       "regionalOffice": "Ambikapur",
       "tehsils": [
         {
-          "code": "PRATAPUR",
-          "name": "Pratapur",
+          "code": "PRATAPPUR",
+          "name": "Pratappur",
           "active": true,
           "villages": [
             {
@@ -21619,6 +21598,20 @@
               "active": true,
               "halkaNumber": "00012",
               "riNumber": "03"
+            },
+            {
+              "code": "KORANDHA",
+              "name": "Korandha",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
+            },
+            {
+              "code": "SUNDHOPARA",
+              "name": "Sundhopara",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
             }
           ]
         },
@@ -21633,27 +21626,6 @@
               "active": true,
               "halkaNumber": "00034",
               "riNumber": "06"
-            }
-          ]
-        },
-        {
-          "code": "PRATAPUR",
-          "name": "Pratapur",
-          "active": true,
-          "villages": [
-            {
-              "code": "KORANDHA",
-              "name": "Korandha",
-              "active": true,
-              "halkaNumber": "",
-              "riNumber": ""
-            },
-            {
-              "code": "SUNDHOPARA",
-              "name": "Sundhopara",
-              "active": true,
-              "halkaNumber": "",
-              "riNumber": ""
             }
           ]
         }
@@ -21851,8 +21823,8 @@
           ]
         },
         {
-          "code": "SAKARI",
-          "name": "Sakari",
+          "code": "SAKRI",
+          "name": "Sakri",
           "active": true,
           "villages": [
             {
@@ -21907,13 +21879,6 @@
           "name": "Bilaspur",
           "active": true,
           "villages": [
-            {
-              "code": "SARKANDA",
-              "name": "Sarkanda",
-              "active": true,
-              "halkaNumber": "00032",
-              "riNumber": "06"
-            },
             {
               "code": "TALAPARA",
               "name": "Talapara",
@@ -22092,6 +22057,104 @@
             {
               "code": "DHUMA",
               "name": "Dhuma",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
+            },
+            {
+              "code": "KUDUDANDA",
+              "name": "Kududanda",
+              "active": true,
+              "halkaNumber": "00034",
+              "riNumber": "06"
+            },
+            {
+              "code": "JUNA_BILASPUR",
+              "name": "Juna Bilaspur",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
+            },
+            {
+              "code": "TORWA",
+              "name": "Torwa",
+              "active": true,
+              "halkaNumber": "00037",
+              "riNumber": "01"
+            },
+            {
+              "code": "SARKANDA",
+              "name": "Sarkanda",
+              "active": true,
+              "halkaNumber": "00032",
+              "riNumber": "06"
+            },
+            {
+              "code": "CHANTIDIH",
+              "name": "Chantidih",
+              "active": true,
+              "halkaNumber": "00033",
+              "riNumber": "06"
+            },
+            {
+              "code": "MANGALA",
+              "name": "Mangala",
+              "active": true,
+              "halkaNumber": "00035",
+              "riNumber": "06"
+            },
+            {
+              "code": "DEVRIKHURD",
+              "name": "Devrikhurd",
+              "active": true,
+              "halkaNumber": "00043",
+              "riNumber": "07"
+            },
+            {
+              "code": "DOMUKHANI",
+              "name": "Domukhani",
+              "active": true,
+              "halkaNumber": "00043",
+              "riNumber": "07"
+            },
+            {
+              "code": "MOPKA",
+              "name": "Mopka",
+              "active": true,
+              "halkaNumber": "00029",
+              "riNumber": "05"
+            },
+            {
+              "code": "LINGIYADIH",
+              "name": "Lingiyadih",
+              "active": true,
+              "halkaNumber": "00031",
+              "riNumber": "05"
+            },
+            {
+              "code": "KACHHAR",
+              "name": "Kachhar",
+              "active": true,
+              "halkaNumber": "00007",
+              "riNumber": "03"
+            },
+            {
+              "code": "SENDRI",
+              "name": "Sendri",
+              "active": true,
+              "halkaNumber": "00046",
+              "riNumber": "04"
+            },
+            {
+              "code": "KONI",
+              "name": "Koni",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
+            },
+            {
+              "code": "KONI",
+              "name": "Koni",
               "active": true,
               "halkaNumber": "",
               "riNumber": ""
@@ -22282,6 +22345,13 @@
               "active": true,
               "halkaNumber": "00026",
               "riNumber": "04"
+            },
+            {
+              "code": "BODRI_MAN_4",
+              "name": "Bodri man 4",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
             }
           ]
         },
@@ -22448,6 +22518,48 @@
               "active": true,
               "halkaNumber": "00040",
               "riNumber": "07"
+            },
+            {
+              "code": "NIRTU",
+              "name": "Nirtu",
+              "active": true,
+              "halkaNumber": "00053",
+              "riNumber": "07"
+            },
+            {
+              "code": "TURKADIH",
+              "name": "Turkadih",
+              "active": true,
+              "halkaNumber": "00054",
+              "riNumber": "07"
+            },
+            {
+              "code": "LOKHANDI",
+              "name": "Lokhandi",
+              "active": true,
+              "halkaNumber": "00012",
+              "riNumber": "03"
+            },
+            {
+              "code": "LOKHANDI",
+              "name": "Lokhandi",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
+            },
+            {
+              "code": "LOKHANDI",
+              "name": "Lokhandi",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
+            },
+            {
+              "code": "LOKHANDI",
+              "name": "Lokhandi",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
             }
           ]
         },
@@ -22547,6 +22659,13 @@
               "active": true,
               "halkaNumber": "",
               "riNumber": ""
+            },
+            {
+              "code": "KESLA",
+              "name": "Keshla",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
             }
           ]
         },
@@ -22597,8 +22716,8 @@
       "regionalOffice": "Bilaspur",
       "tehsils": [
         {
-          "code": "SAKARI",
-          "name": "Sakari",
+          "code": "SAKRI",
+          "name": "Sakri",
           "active": true,
           "villages": [
             {
@@ -23255,8 +23374,8 @@
       "regionalOffice": "Bilaspur",
       "tehsils": [
         {
-          "code": "JARHAGAON",
-          "name": "Jarhagaon",
+          "code": "MUNGELI",
+          "name": "Mungeli",
           "active": true,
           "villages": [
             {
@@ -23265,14 +23384,7 @@
               "active": true,
               "halkaNumber": "00011",
               "riNumber": "05"
-            }
-          ]
-        },
-        {
-          "code": "MUNGELI",
-          "name": "Mungeli",
-          "active": true,
-          "villages": [
+            },
             {
               "code": "BHARRAKUNDA",
               "name": "Bharrakunda",
@@ -23377,6 +23489,11 @@
               "active": true,
               "halkaNumber": "00020",
               "riNumber": "01"
+            },
+            {
+              "code": "MUNGELI_100089",
+              "name": "Mungeli",
+              "active": true
             }
           ]
         }
@@ -23735,6 +23852,13 @@
               "active": true,
               "halkaNumber": "",
               "riNumber": ""
+            },
+            {
+              "code": "KAOUATAL",
+              "name": "Kaouatal",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
             }
           ]
         },
@@ -24049,6 +24173,242 @@
               "active": true,
               "halkaNumber": "",
               "riNumber": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LORMI_PLANNING_AREA",
+      "name": "Lormi Planning Area",
+      "active": true,
+      "district": "Mungeli",
+      "districtCode": "MUNGELI",
+      "regionalOffice": "Bilaspur",
+      "tehsils": [
+        {
+          "code": "LORMI",
+          "name": "Lormi",
+          "active": true,
+          "villages": [
+            {
+              "code": "LORMI",
+              "name": "Lormi",
+              "active": true
+            },
+            {
+              "code": "GADHIDHIH",
+              "name": "Gadhidhih",
+              "active": true
+            },
+            {
+              "code": "SARDHA",
+              "name": "Sardha",
+              "active": true
+            },
+            {
+              "code": "MAJGAON",
+              "name": "Majgaon",
+              "active": true
+            },
+            {
+              "code": "SEMARIYA",
+              "name": "Semariya",
+              "active": true
+            },
+            {
+              "code": "RAMHEPUR",
+              "name": "Ramhepur",
+              "active": true
+            },
+            {
+              "code": "RAMHEPUR_437715",
+              "name": "Ramhepur",
+              "active": true
+            },
+            {
+              "code": "RAMHEPUR_437668",
+              "name": "Ramhepur",
+              "active": true
+            },
+            {
+              "code": "TULSAGHAT",
+              "name": "Tulsaghat",
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "PATHARIYA_PLANNING_AREA",
+      "name": "Pathariya Planning Area",
+      "active": true,
+      "district": "Mungeli",
+      "districtCode": "MUNGELI",
+      "regionalOffice": "Bilaspur",
+      "tehsils": [
+        {
+          "code": "PATHARIYA",
+          "name": "Pathariya",
+          "active": true,
+          "villages": [
+            {
+              "code": "LACHHANPUR",
+              "name": "Lachhanpur",
+              "active": true
+            },
+            {
+              "code": "BHIMPURI",
+              "name": "Bhimpuri",
+              "active": true
+            },
+            {
+              "code": "LAUDAPARA",
+              "name": "Laudapara",
+              "active": true
+            },
+            {
+              "code": "DAGANIYA",
+              "name": "Daganiya",
+              "active": true
+            },
+            {
+              "code": "CHORBHATTI",
+              "name": "Chorbhatti",
+              "active": true
+            },
+            {
+              "code": "JUNWANI",
+              "name": "Junwani",
+              "active": true
+            },
+            {
+              "code": "DALPURWA",
+              "name": "Dalpurwa",
+              "active": true
+            },
+            {
+              "code": "BHAREWA",
+              "name": "Bharewa",
+              "active": true
+            },
+            {
+              "code": "DEORI",
+              "name": "Deori",
+              "active": true
+            },
+            {
+              "code": "PIDA",
+              "name": "Pida",
+              "active": true
+            },
+            {
+              "code": "PUTPURA",
+              "name": "Putpura",
+              "active": true
+            },
+            {
+              "code": "BEDHAKAPA",
+              "name": "Bedhakapa",
+              "active": true
+            },
+            {
+              "code": "PATHARGADHI",
+              "name": "Pathargadhi",
+              "active": true
+            },
+            {
+              "code": "SAKERI",
+              "name": "Sakeri",
+              "active": true
+            },
+            {
+              "code": "BHATLI",
+              "name": "Bhatli",
+              "active": true
+            },
+            {
+              "code": "SILATARA",
+              "name": "Silatara",
+              "active": true
+            },
+            {
+              "code": "PATHARIYA_NAGAR_PANCHAYAT",
+              "name": "Pathariya (Nagar Panchayat)",
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SARGAON_PLANNING_AREA",
+      "name": "Sargaon Planning Area",
+      "active": true,
+      "district": "Mungeli",
+      "districtCode": "MUNGELI",
+      "regionalOffice": "Bilaspur",
+      "tehsils": [
+        {
+          "code": "SARGAON",
+          "name": "Sargaon",
+          "active": true,
+          "villages": [
+            {
+              "code": "SALFA",
+              "name": "Salfa",
+              "active": true
+            },
+            {
+              "code": "KARHI",
+              "name": "Karhi",
+              "active": true
+            },
+            {
+              "code": "MOHBHATTA",
+              "name": "Mohbhatta",
+              "active": true
+            },
+            {
+              "code": "SAWAN",
+              "name": "Sawan",
+              "active": true
+            },
+            {
+              "code": "KHAPRI",
+              "name": "Khapri",
+              "active": true
+            },
+            {
+              "code": "DHAMNI",
+              "name": "Dhamni",
+              "active": true
+            },
+            {
+              "code": "KHAMHARDIH",
+              "name": "Khamhardih",
+              "active": true
+            },
+            {
+              "code": "LOHDA",
+              "name": "Lohda",
+              "active": true
+            },
+            {
+              "code": "MOHDA",
+              "name": "Mohda",
+              "active": true
+            },
+            {
+              "code": "BHAKRIDIH",
+              "name": "Bhakridih",
+              "active": true
+            },
+            {
+              "code": "SARGAON_NAGAR_PANCHAYAT",
+              "name": "Sargaon (Nagar Panchayat)",
+              "active": true
             }
           ]
         }
