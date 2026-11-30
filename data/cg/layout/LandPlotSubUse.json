@@ -8307,7 +8307,7 @@
           "code": "Commercial-3 (C3)",
           "subUses": [
             "COLD_STORAGE (NA)",
-            "GOODS_GODOWNS (NA)",
+            "GOODS_GODOWNS (F-SWG)",
             "WAREHOUSE (F-SWG)",
             "GAS_GODWON (NA)"
           ]
