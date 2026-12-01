@@ -35,7 +35,7 @@
           "question": "OCCUPANCY_APPROVAL_CONDITION_6",
           "fieldType": "YES/NO",
           "active": true
-        }
+        },
         {
           "question": "LAYOUT_ADDITIONAL_CONDITIONS",
           "fieldType": "YES/NO",
