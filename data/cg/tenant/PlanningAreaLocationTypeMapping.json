@@ -1227,8 +1227,8 @@
       "active": true,
       "locationTypes": [
         {
-          "code": "NA",
-          "name": "NA",
+          "code": "NON-CA",
+          "name": "NON-CA",
           "active": true
         }
       ]
