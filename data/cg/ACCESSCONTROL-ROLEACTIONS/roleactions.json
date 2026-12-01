@@ -40972,6 +40972,51 @@
       "actionid": 8900922,
       "actioncode": "",
       "tenantId": "cg"
+    },
+    {
+      "rolecode": "LAYOUT_D3_VERIFIER",
+      "actionid": 1474,
+      "actioncode": "",
+      "tenantId": "cg"
+    },
+
+    {
+      "rolecode": "LAYOUT_D2_VERIFIER",
+      "actionid": 1474,
+      "actioncode": "",
+      "tenantId": "cg"
+    },
+
+    {
+      "rolecode": "LAYOUT_D1_VERIFIER",
+      "actionid": 1474,
+      "actioncode": "",
+      "tenantId": "cg"
+    },
+
+    {
+      "rolecode": "LAYOUT_L3_VERIFIER",
+      "actionid": 1474,
+      "actioncode": "",
+      "tenantId": "cg"
+    },
+    {
+      "rolecode": "LAYOUT_L2_VERIFIER",
+      "actionid": 1474,
+      "actioncode": "",
+      "tenantId": "cg"
+    },
+    {
+      "rolecode": "LAYOUT_L1_VERIFIER",
+      "actionid": 1474,
+      "actioncode": "",
+      "tenantId": "cg"
+    },
+    {
+      "rolecode": "LAYOUT_L4_VERIFIER",
+      "actionid": 1474,
+      "actioncode": "",
+      "tenantId": "cg"
     }
   ]
 }
