@@ -21385,6 +21385,66 @@
       "serviceCode": "LAYOUTREPORTS",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 8900926,
+      "name": "BPA REPORTS",
+      "url": "/report/rainmaker-obpas_bpa/_get",
+      "displayName": "BPA REPORTS",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "BPAREPORTS",
+      "code": "null",
+      "path": "BPA REPORTS"
+    },
+    {
+      "id": 8900927,
+      "name": "BPA REPORTS",
+      "url": "/report/rainmaker-obpas_bpa/metadata/_get",
+      "displayName": "BPA REPORTS",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "BPAREPORTS",
+      "code": "null",
+      "path": "BPA REPORTS"
+    },
+    {
+      "id": 8900928,
+      "name": "BPAApplicationRecentReport",
+      "url": "url",
+      "displayName": "Recent Applications Report",
+      "orderNumber": 1,
+      "queryParams": "",
+      "parentModule": "BPA REPORTS",
+      "enabled": true,
+      "serviceCode": "BPAREPORTS",
+      "code": "null",
+      "path": "BPA Reports.Recent Applications Report",
+      "navigationURL": "report/rainmaker-obpas_bpa/BPAApplicationRecentReport",
+      "leftIcon": "action:assignment",
+      "rightIcon": ""
+    },
+    {
+      "id": 8900929,
+      "name": "BPA Recent Applications Report",
+      "url": "/report/rainmaker-obpas_bpa/BPAApplicationRecentReport/metadata/_get",
+      "displayName": "Recent Applications Report",
+      "orderNumber": 1,
+      "enabled": true,
+      "serviceCode": "BPAREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 8900930,
+      "name": "BPA Recent Applications Report",
+      "url": "/report/rainmaker-obpas_bpa/BPAApplicationRecentReport/_get",
+      "displayName": "Recent Applications Report",
+      "orderNumber": 1,
+      "enabled": true,
+      "serviceCode": "BPAREPORTS",
+      "code": "null",
+      "path": ""
     }
     
 
