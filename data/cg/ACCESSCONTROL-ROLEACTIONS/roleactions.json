@@ -41137,6 +41137,42 @@
       "actionid": 8900927,
       "actioncode": "",
       "tenantId": "cg"
+    },
+    {
+      "rolecode": "OBPAS REPORTS",
+      "actionid": 8900931,
+      "actioncode": "",
+      "tenantId": "cg"
+    },
+    {
+      "rolecode": "OBPAS REPORTS",
+      "actionid": 8900932,
+      "actioncode": "",
+      "tenantId": "cg"
+    },
+    {
+      "rolecode": "OBPAS REPORTS",
+      "actionid": 8900933,
+      "actioncode": "",
+      "tenantId": "cg"
+    },
+    {
+      "rolecode": "OBPAS REPORTS",
+      "actionid": 8900934,
+      "actioncode": "",
+      "tenantId": "cg"
+    },
+    {
+      "rolecode": "OBPAS REPORTS",
+      "actionid": 8900935,
+      "actioncode": "",
+      "tenantId": "cg"
+    },
+    {
+      "rolecode": "OBPAS REPORTS",
+      "actionid": 8900936,
+      "actioncode": "",
+      "tenantId": "cg"
     }
   ]
 }
