@@ -33346,6 +33346,14 @@
                   {
                     "code": "Agriculture (AG)",
                     "name": "Agriculture (AG)"
+                  },
+                  {
+                    "code": "Commercial Plotting (C)",
+                    "name": "Commercial Plotting (C)"
+                  },
+                  {
+                    "code": "Industrial Plotting (I)",
+                    "name": "Industrial Plotting (I)"
                   }
                 ]
               }
