@@ -21531,6 +21531,82 @@
       "serviceCode": "BPAREPORTS",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 8900931,
+      "name": "LayoutPendencyReport",
+      "url": "url",
+      "displayName": "Layout Pendency Report",
+      "orderNumber": 2,
+      "queryParams": "",
+      "parentModule": "LAYOUT REPORTS",
+      "enabled": true,
+      "serviceCode": "LAYOUTREPORTS",
+      "code": "null",
+      "path": "LAYOUT Reports.Layout Pendency Report",
+      "navigationURL": "report/rainmaker-obpas_layout/LayoutPendencyReport",
+      "leftIcon": "action:assignment",
+      "rightIcon": ""
+    },
+    {
+      "id": 8900932,
+      "name": "Layout Pendency Report",
+      "url": "/report/rainmaker-obpas_layout/LayoutPendencyReport/metadata/_get",
+      "displayName": "Layout Pendency Report",
+      "orderNumber": 2,
+      "enabled": true,
+      "serviceCode": "LAYOUTREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 8900933,
+      "name": "Layout Pendency Report",
+      "url": "/report/rainmaker-obpas_layout/LayoutPendencyReport/_get",
+      "displayName": "Layout Pendency Report",
+      "orderNumber": 2,
+      "enabled": true,
+      "serviceCode": "LAYOUTREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 8900934,
+      "name": "BPAPendencyReport",
+      "url": "url",
+      "displayName": "BPA Pendency Report",
+      "orderNumber": 2,
+      "queryParams": "",
+      "parentModule": "BPA REPORTS",
+      "enabled": true,
+      "serviceCode": "BPAREPORTS",
+      "code": "null",
+      "path": "BPA Reports.BPA Pendency Report",
+      "navigationURL": "report/rainmaker-obpas_bpa/BPAPendencyReport",
+      "leftIcon": "action:assignment",
+      "rightIcon": ""
+    },
+    {
+      "id": 8900935,
+      "name": "BPA Pendency Report",
+      "url": "/report/rainmaker-obpas_bpa/BPAPendencyReport/metadata/_get",
+      "displayName": "BPA Pendency Report",
+      "orderNumber": 2,
+      "enabled": true,
+      "serviceCode": "BPAREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 8900936,
+      "name": "BPA Pendency Report",
+      "url": "/report/rainmaker-obpas_bpa/BPAPendencyReport/_get",
+      "displayName": "BPA Pendency Report",
+      "orderNumber": 2,
+      "enabled": true,
+      "serviceCode": "BPAREPORTS",
+      "code": "null",
+      "path": ""
     }
 
   ]
