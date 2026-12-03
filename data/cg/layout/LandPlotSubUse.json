@@ -8286,7 +8286,7 @@
             "NEIGHBORHOOD_SHOPPING_CENTERS (NA)",
             "LOCAL_COMMERCIAL_CENTERS (NA)",
             "INFORMAL_MARKET (F-C3)",
-            "COMMERCIAL_CUM_RESIDENTIAL (NA)",
+            "COMMERCIAL_CUM_RESIDENTIAL (A-R)",
             "HOTELS (I-H)",
             "GUEST_HOUSES (A-LB)",
             "COMMERCIAL_OFFICES (F-C2)",
@@ -8688,6 +8688,20 @@
             "AGRICULTURE_GODOWN (F-SWG)",
             "PUBLIC_SERVICE_FACILITIES (NA)",
             "AGRICULTURAL_RESEARCH_CENTERS (B-E3)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
           ]
         }
       ]
