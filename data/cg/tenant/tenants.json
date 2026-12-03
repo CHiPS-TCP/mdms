@@ -295,7 +295,9 @@
         "headerLine2": "बालोद (छ.ग.)",
         "headerLine3": " ",
         "headerLine4": "Assistant Director of Town & Country Planning, Balod Regional-C.G.",
-        "nameHindi": "आमापारा, बालोद (छ. ग.)"
+        "nameHindi": "आमापारा, बालोद (छ. ग.)",
+        "municipalityNameHindi": "क्षेत्रीय कार्यालय बालोद (छ.ग.)",
+        "officerDesigHindi": "सहायक संचालक"
       },
       "address": "Amapara, Balod (C.G.)",
       "contactNumber": "07749-223989",
@@ -342,7 +344,9 @@
         "headerLine1": "सहायक संचालक,नगर तथा ग्राम निवेश",
         "headerLine2": "बलौदाबाजार (छ.ग.)",
         "headerLine3": " ",
-        "headerLine4": "Assistant Director of Town & Country Planning, Balodabazar Regional-C.G."
+        "headerLine4": "Assistant Director of Town & Country Planning, Balodabazar Regional-C.G.",
+        "municipalityNameHindi": "क्षेत्रीय कार्यालय बलौदाबाजार (छ.ग.)",
+        "officerDesigHindi": "सहायक संचालक"
       },
       "address": "Old Election Office, Collector Campus, Balodabazar (C.G.)",
       "contactNumber": "07727-223224",
@@ -388,7 +392,9 @@
         "headerLine2": "बिलासपुर (छ.ग.)",
         "headerLine3": " ",
         "headerLine4": "Joint Director of Town & Country Planning, Bilaspur Regional-C.G.",
-        "nameHindi": "नई कंपोजिट बिल्डिंग, कलेक्टर परिसर, बिलासपुर (छ. ग.)"
+        "nameHindi": "नई कंपोजिट बिल्डिंग, कलेक्टर परिसर, बिलासपुर (छ. ग.)",
+        "municipalityNameHindi": "क्षेत्रीय कार्यालय बिलासपुर (छ.ग.)",
+        "officerDesigHindi": "संयुक्त संचालक"
       },
       "address": "New Composite Building, Collector Campus, Bilaspur (C.G.)",
       "contactNumber": "07752-443689",
@@ -682,7 +688,9 @@
         "headerLine1": "सहायक संचालक, नगर तथा ग्राम निवेश,",
         "headerLine2": "दंतेवाड़ा (छ.ग.)",
         "headerLine3": " ",
-        "headerLine4": "Assistant Director of Town & Country Planning, Dhantewada Regional-C.G."
+        "headerLine4": "Assistant Director of Town & Country Planning, Dhantewada Regional-C.G.",
+        "municipalityNameHindi": "क्षेत्रीय कार्यालय दंतेवाड़ा (छ.ग.)",
+        "officerDesigHindi": "सहायक संचालक"
       },
       "address": "Ground Floor Room No .- 44 Joint District Office, Building, Dantewada (C.G.)494449",
       "contactNumber": "-",
@@ -728,7 +736,9 @@
         "headerLine2": "धमतरी (छ.ग.)",
         "headerLine3": " ",
         "headerLine4": "Directorate of Town & Country Planning, Dhamtari Regional-C.G.",
-        "nameHindi": "कम्पोजिट बिल्डिंग, कक्ष क्र. 35, 37, 39, धमतरी (छ. ग.)"
+        "nameHindi": "कम्पोजिट बिल्डिंग, कक्ष क्र. 35, 37, 39, धमतरी (छ. ग.)",
+        "municipalityNameHindi": "क्षेत्रीय कार्यालय धमतरी (छ.ग.)",
+        "officerDesigHindi": "सहायक संचालक"
       },
       "address": "Composite Building, Room No. 35, 37, 39, Dhamtari (C.G.)",
       "contactNumber": "07722-2235050",
@@ -825,7 +835,9 @@
         "headerLine2": "दुर्ग (छ. ग.)",
         "headerLine3": " ",
         "headerLine4": "Joint Director of Town & Country Planning, Durg Regional-C.G.",
-        "nameHindi": "कलेक्टर परिसर के पीछे, महावीर नगर, बालक भवन पथ, दुर्ग (छ. ग.)"
+        "nameHindi": "कलेक्टर परिसर के पीछे, महावीर नगर, बालक भवन पथ, दुर्ग (छ. ग.)",
+        "municipalityNameHindi": "क्षेत्रीय कार्यालय दुर्ग (छ.ग.)",
+        "officerDesigHindi": "संयुक्त संचालक"
       },
       "address": "Behind Collector Parisar, Mahaveer Nagar, Balak Bhawan Path, Durg (C.G.)",
       "contactNumber": "0788-2323716",
@@ -872,7 +884,9 @@
         "headerLine2": "जगदलपुर (छ.ग.)",
         "headerLine3": " ",
         "headerLine4": "Deputy Director of Town & Country Planning, Jagdalpur Regional-C.G.",
-        "nameHindi": "कलेक्टर कार्यालय, द्वितीय तल, कमरा नं. 29, 30, 31, जगदलपुर (छ. ग.)"
+        "nameHindi": "कलेक्टर कार्यालय, द्वितीय तल, कमरा नं. 29, 30, 31, जगदलपुर (छ. ग.)",
+        "municipalityNameHindi": "क्षेत्रीय कार्यालय जगदलपुर (छ.ग.)",
+        "officerDesigHindi": "उप संचालक"
       },
       "address": "Second Floor, Room No. 29, 30, 31, Collectorate Campus, Jagdalpur (C.G.)",
       "contactNumber": "07782-223838",
@@ -1068,7 +1082,9 @@
         "headerLine1": "सहायक संचालक, नगर तथा ग्राम निवेश,",
         "headerLine2": "कांकेर (छ.ग.)",
         "headerLine3": " ",
-        "headerLine4": "Assistant Director of Town & Country Planning, Kanker Regional-C.G."
+        "headerLine4": "Assistant Director of Town & Country Planning, Kanker Regional-C.G.",
+        "municipalityNameHindi": "क्षेत्रीय कार्यालय कांकेर (छ.ग.)",
+        "officerDesigHindi": "सहायक संचालक"
       },
       "address": "Composite Building Room No. 10, Kanker (C.G.)",
       "contactNumber": "9753163015",
@@ -1113,7 +1129,9 @@
         "headerLine1": "Office of Kawardha Nagar Panchayat",
         "headerLine2": " ",
         "headerLine3": "Kawardha, Chhattisgarh",
-        "headerLine4": " "
+        "headerLine4": " ",
+        "municipalityNameHindi": "क्षेत्रीय कार्यालय कवर्धा (छ.ग.)",
+        "officerDesigHindi": "सहायक संचालक"
       },
       "address": "Kawardha, Chhattisgarh",
       "contactNumber": null,
@@ -1159,7 +1177,9 @@
         "headerLine1": "उप संचालक, नगर तथा ग्राम निवेश,",
         "headerLine2": "कोरबा (छ.ग.)",
         "headerLine3": " ",
-        "headerLine4": "Deputy Director of Town & Country Planning, Korba Regional-C.G."
+        "headerLine4": "Deputy Director of Town & Country Planning, Korba Regional-C.G.",
+        "municipalityNameHindi": "क्षेत्रीय कार्यालय कोरबा (छ.ग.)",
+        "officerDesigHindi": "उप संचालक"
       },
       "address": "Rampur, Korba Dist. Korba (C.G.)",
       "contactNumber": "0775-2221158",
@@ -1255,7 +1275,9 @@
         "headerLine1": "सहायक संचालक, नगर तथा ग्राम निवेश,",
         "headerLine2": "कोरिया (छ.ग.)",
         "headerLine3": " ",
-        "headerLine4": "Assistant Director of Town & Country Planning, Koriya Regional-C.G."
+        "headerLine4": "Assistant Director of Town & Country Planning, Koriya Regional-C.G.",
+        "municipalityNameHindi": "क्षेत्रीय कार्यालय कोरिया (छ.ग.)",
+        "officerDesigHindi": "सहायक संचालक"
       },
       "address": "Add - Collectorate Parisar, First Floor Room No 70 71 72 73 Dist - Koriya (C.G.) Pin -497335",
       "contactNumber": "07836-234080",
@@ -1649,7 +1671,9 @@
         "headerLine2": "राजनांदगांव (छ.ग.)",
         "headerLine3": " ",
         "headerLine4": "Deputy Director of Town & Country Planning, Rajnandgaon Regional-C.G.",
-        "nameHindi": "तहसील कार्यालय परिसर, बलदेव बाग रोड, राजनांदगांव (छ. ग.)"
+        "nameHindi": "तहसील कार्यालय परिसर, बलदेव बाग रोड, राजनांदगांव (छ. ग.)",
+        "municipalityNameHindi": "क्षेत्रीय कार्यालय राजनांदगांव (छ.ग.)",
+        "officerDesigHindi": "उप संचालक"
       },
       "address": "Tehsil Office Campus, Baldev Bagh Road, Rajnandgaon (C.G.)",
       "contactNumber": "07744-2229390",
