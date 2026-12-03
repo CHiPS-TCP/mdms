@@ -160,6 +160,20 @@
 						"valueType": "DOUBLE",
 						"unit": "m",
 						"value": 300.0
+					},
+					"plottedArea": {
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "DOUBLE",
+						"unit": "%",
+						"percentage": 60
+					},
+					"circulationArea": {
+						"mandatory":true,
+						"type": "SLAB",
+						"valueType": "DOUBLE",
+						"unit": "%",
+						"percentage": 25
 					}
 				},
 				{
@@ -294,6 +308,20 @@
 						"valueType": "DOUBLE",
 						"unit": "m",
 						"value": 0.0
+					},
+					"plottedArea": {
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "DOUBLE",
+						"unit": "%",
+						"percentage": 50
+					},
+					"circulationArea": {
+						"mandatory":true,
+						"type": "SLAB",
+						"valueType": "DOUBLE",
+						"unit": "%",
+						"percentage": 40
 					}
 				},
 				{
@@ -428,6 +456,20 @@
 						"valueType": "DOUBLE",
 						"unit": "m",
 						"value": 10.0
+					},
+					"plottedArea": {
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "DOUBLE",
+						"unit": "%",
+						"percentage": 60
+					},
+					"circulationArea": {
+						"mandatory":true,
+						"type": "SLAB",
+						"valueType": "DOUBLE",
+						"unit": "%",
+						"percentage": 25
 					}
 				}
 			]
