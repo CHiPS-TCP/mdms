@@ -1,7 +1,7 @@
 {
   "tenantId": "cg",
   "moduleName": "BPA",
-  "PlanningArea": [
+  "PlanningArea":  [
     {
       "code": "BHAWARPUR_CLUSTER_PLANNING_AREA",
       "name": "Bhawarpur (Cluster) Planning Area",
@@ -5085,8 +5085,8 @@
               "riNumber": ""
             },
             {
-              "code": "BARONDA",
-              "name": "Baronda",
+              "code": "BARODA",
+              "name": "Baroda",
               "active": true,
               "halkaNumber": "",
               "riNumber": ""
