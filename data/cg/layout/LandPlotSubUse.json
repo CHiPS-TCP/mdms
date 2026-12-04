@@ -4009,7 +4009,7 @@
           "plotUse": "AGRICULTURE- (AG)",
           "code": "AGRICULTURE- (AG)",
           "subUses": [
-            "FERTILIZER_SEED_STORAGE_CENTRE (H-A1)",
+            "FERTILIZER_SEED_STORAGE_CENTRE (F-SWG)",
             "AGRICULTURE (H-A1)",
             "BRICK_KILNS (H-A1I)",
             "DAIRY_DEVELOPMENT (H-A1C)",
@@ -5958,7 +5958,7 @@
             "FERTILIZER_STORAGE (F-SWG, G-W)",
             "MINING (H-A2I)",
             "POULTRY (H-A2C)",
-            "SEED_STORAGE (F-SWG, G-W)"
+            "SEED_STORAGE (F-SWG)"
           ]
         },
         {
@@ -6196,7 +6196,7 @@
             "FERTILIZER_STORAGE (F-SWG, G-W)",
             "MINING (H-A2I)",
             "POULTRY (H-A2C)",
-            "SEED_STORAGE (F-SWG, G-W)",
+            "SEED_STORAGE (F-SWG)",
             "SAW_MILLS (H-A2C)",
             "STUD_FARMS (H-A1C)"
           ]
@@ -6424,7 +6424,7 @@
             "FERTILIZER_STORAGE (F-SWG, G-W)",
             "MINING (H-A2I)",
             "POULTRY (H-A2C)",
-            "SEED_STORAGE (F-SWG, G-W)",
+            "SEED_STORAGE (F-SWG)",
             "SAW_MILLS (H-A2C)",
             "STUD_FARMS (H-A1C)"
           ]
@@ -6472,7 +6472,7 @@
             "BOOKING_OFFICE (F-C2)",
             "AGRICULTURAL_MACHINERY_CENTRE (H-A2C)",
             "PETROL_PUMP (F-PS)",
-            "SEED_STORE (F-SWG, G-W)",
+            "SEED_STORE (F-SWG)",
             "COMMERCIAL_ACTIVITIES (F-C2)",
             "COMMERCIAL_OFFICES (F-C2)",
             "COMMERCIAL_SHOPPING_COMPLEX (F-C2)",
@@ -6964,7 +6964,7 @@
             "POULTRY (H-A2C)",
             "SAW_MILLS (H-A2C)",
             "FERTILIZER_STORAGE_CENTERS (F-SWG,   G-W)",
-            "SEED_STORAGE_CENTERS (F-SWG, G-W)",
+            "SEED_STORAGE_CENTERS (F-SWG)",
             "STUD_FARMS (H-A1C)"
           ]
         }
@@ -7277,7 +7277,7 @@
             "FERTILIZER_STORAGE (F-SWG, G-W)",
             "MINING (H-A2I)",
             "POULTRY (H-A2C)",
-            "SEED_STORAGE (F-SWG, G-W)"
+            "SEED_STORAGE (F-SWG)"
           ]
         },
         {
