@@ -358,7 +358,53 @@
         },
         {
             "masterPlan": [
-                "BHATAPARA MASTER PLAN",
+                "BHATAPARA MASTER PLAN"
+            ],
+            "landUseZone": [
+                {
+                    "code": "RESIDENTIAL_R2",
+                    "name": "Residential R2"
+                },
+                {
+                    "code": "RESIDENTIAL_R3",
+                    "name": "Residential R3"
+                },
+                {
+                    "code": "RESIDENTIAL_R4",
+                    "name": "Residential R4"
+                },
+                {
+                    "code": "COMMERCIAL",
+                    "name": "Commercial"
+                },
+                {
+                    "code": "INDUSTRIAL",
+                    "name": "Industrial"
+                },
+                {
+                    "code": "PUBLIC_SEMI_PUBLIC",
+                    "name": "Public & Semi Public"
+                },
+                {
+                    "code": "RECREATIONAL",
+                    "name": "Recreational"
+                },
+                {
+                    "code": "TRANSPORTATION",
+                    "name": "Transportation"
+                },
+                {
+                    "code": "AGRICULTURAL",
+                    "name": "Agricultural"
+                },
+                {
+                    "code": "RESTRICTED_AGRICULTURE",
+                    "name": "Restricted Agriculture"
+                }
+            ]
+        },
+        {
+            "masterPlan": [
                 "AHIWARA MASTER PLAN",
                 "BEMETARA MASTER PLAN",
                 "KHAIRAGARH MASTER PLAN",
