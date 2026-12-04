@@ -5960,6 +5960,13 @@
             "POULTRY (H-A2C)",
             "SEED_STORAGE (F-SWG, G-W)"
           ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
         }
       ]
     },
