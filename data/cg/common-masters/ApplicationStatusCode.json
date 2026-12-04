@@ -3,27 +3,27 @@
   "moduleName": "common-masters",
   "ApplicationStatusCode": [
     {
-      "statusCode": "2",
+      "statusCode": 2,
       "category": "IN_PROGRESS",
       "applicationStatuses": ["INITIATED", "CITIZEN_APPROVAL_INPROCESS", "INPROGRESS"]
     },
     {
-      "statusCode": "11",
+      "statusCode": 11,
       "category": "APPROVED",
       "applicationStatuses": ["APPROVED"]
     },
     {
-      "statusCode": "12",
+      "statusCode": 12,
       "category": "REJECTED",
       "applicationStatuses": ["REJECTED"]
     },
     {
-      "statusCode": "13",
+      "statusCode": 13,
       "category": "ACTION_REQUIRED",
       "applicationStatuses": ["DOCUMENT_RESUBMISSION", "PROFESSIONALACTIONREQUIRED"]
     },
     {
-      "statusCode": "16",
+      "statusCode": 16,
       "category": "VERIFICATION",
       "applicationStatuses": [
         "L1_VERIFICATION", "L2_VERIFICATION", "L3_VERIFICATION", "L4_VERIFICATION",
@@ -31,17 +31,20 @@
       ]
     },
     {
-      "statusCode": "19",
+      "statusCode": 19,
       "category": "PAYMENT",
       "applicationStatuses": [
         "PENDING_APPLICATION_FEE", "PENDING_PAYMENT_FEE_ONE",
-        "PENDING_PAYMENT_FEE_TWO", "PENDING_PERMISSION_FEE","PENDINGAPPLICATIONPAYMENT"
+        "PENDING_PAYMENT_FEE_TWO", "PENDING_PERMISSION_FEE", "PENDINGAPPLICATIONPAYMENT"
       ]
     },
     {
-      "statusCode": "60",
+      "statusCode": 60,
       "category": "APPROVAL",
-      "applicationStatuses": ["L1_APPROVAL", "L2_APPROVAL", "L3_APPROVAL", "L4_APPROVAL","L1_REJECTION", "L2_REJECTION","L3_REJECTION", "L4_REJECTION"]
+      "applicationStatuses": [
+        "L1_APPROVAL", "L2_APPROVAL", "L3_APPROVAL", "L4_APPROVAL",
+        "L1_REJECTION", "L2_REJECTION", "L3_REJECTION", "L4_REJECTION"
+      ]
     }
   ]
 }
