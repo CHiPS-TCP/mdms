@@ -11,19 +11,26 @@
           "code": "BALRAMPUR",
           "name": "Balrampur",
           "active": true,
-          "districtId": 38
+          "districtCode": 38,
+          "districtId": 26
         },
         {
           "code": "SURGUJA",
           "name": "Surguja",
           "active": true,
-          "districtId": 39
+          "districtCode": 39,
+          "districtId": 2,
+          "ddoCode": "0232001",
+          "officeAddress": "ASST DIRECTOR TOWN COUNTRY PLANNING REGIONAL OFFICE AMBIKAPUR"
         },
         {
           "code": "SURJAPUR",
           "name": "Surjapur",
           "active": true,
-          "districtId": 37
+          "districtCode": 37,
+          "districtId": 27,
+          "ddoCode": "2732001",
+          "officeAddress": "ASSISTANT DIRECTOR (PLANNING), TOWN AND COUNTRY PLANNING REGIONAL OFFICE, SURAJPUR"
         }
       ]
     },
@@ -36,7 +43,10 @@
           "code": "BALODABAZAR_BHATAPARA",
           "name": "Balodabazar-Bhatapara",
           "active": true,
-          "districtId": 52
+          "districtCode": 52,
+          "districtId": 19,
+          "ddoCode": "1932001",
+          "officeAddress": "ASST DIRECORPLANNING TOWN AND COUNTRY PLANING BALODABAZAR"
         }
       ]
     },
@@ -49,19 +59,28 @@
           "code": "BILASPUR",
           "name": "Bilaspur",
           "active": true,
-          "districtId": 40
+          "districtCode": 40,
+          "districtId": 7,
+          "ddoCode": "0746001",
+          "officeAddress": "JOINT DIRECTOR DISTRICT TOWN COUNTRY PLANNING BILASPUR"
         },
         {
           "code": "GAURELA_PENDRA_MARWAHI",
           "name": "Gaurela-Pendra-Marwahi",
           "active": true,
-          "districtId": 64
+          "districtCode": 64,
+          "districtId": 28,
+          "ddoCode": "2832001",
+          "officeAddress": "ASSISTANT DIRECTOR (PLANNING) TOWN AND COUNTRY PLANNING REGIONAL OFFICE, GAURELA-PENDRA-MARWAHI"
         },
         {
           "code": "MUNGELI",
           "name": "Mungeli",
           "active": true,
-          "districtId": 63
+          "districtCode": 63,
+          "districtId": 21,
+          "ddoCode": "2132001",
+          "officeAddress": "ASSISTANT DIRECTOR (PLANNING), TOWN AND COUNTRY PLANNING REGIONAL OFFICE, MUNGELI"
         }
       ]
     },
@@ -74,7 +93,10 @@
           "code": "DANTEWADA",
           "name": "Dantewada",
           "active": true,
-          "districtId": 61
+          "districtCode": 61,
+          "districtId": 16,
+          "ddoCode": "1632001",
+          "officeAddress": "ASSISTANT DIRECORPLANNING TOWN AND COUNTRY PLANNING DANTEVADA"
         }
       ]
     },
@@ -87,7 +109,10 @@
           "code": "DHAMTARI",
           "name": "Dhamtari",
           "active": true,
-          "districtId": 59
+          "districtCode": 59,
+          "districtId": 13,
+          "ddoCode": "1332001",
+          "officeAddress": "ASSISTANT DIRECTOR TOWN COUNTRY PLANNING DHAMTARI"
         }
       ]
     },
@@ -100,13 +125,19 @@
           "code": "BEMETARA",
           "name": "Bemetara",
           "active": true,
-          "districtId": 50
+          "districtCode": 50,
+          "districtId": 23,
+          "ddoCode": "2332001",
+          "officeAddress": "ASSISTANT DIRECTOR (PLANNING), TOWN AND COUNTRY PLANNING REGIONAL OFFICE, BEMETARA"
         },
         {
           "code": "DURG",
           "name": "Durg",
           "active": true,
-          "districtId": 43
+          "districtCode": 43,
+          "districtId": 10,
+          "ddoCode": "1032001",
+          "officeAddress": "DEPUTY DIRECTOR TOWN COUNTRY PLANNING DURG"
         }
       ]
     },
@@ -119,31 +150,38 @@
           "code": "BASTAR",
           "name": "Bastar",
           "active": true,
-          "districtId": 45
+          "districtCode": 45,
+          "districtId": 15,
+          "ddoCode": "1532001",
+          "officeAddress": "ASSISTANT DIRECTOR TOWN AND COUNTRY PLANING JAGDALPUR"
         },
         {
           "code": "BIJAPUR",
           "name": "Bijapur",
           "active": true,
-          "districtId": 62
+          "districtCode": 62,
+          "districtId": 18
         },
         {
           "code": "KONDAGAON",
           "name": "Kondagaon",
           "active": true,
-          "districtId": 48
+          "districtCode": 48,
+          "districtId": 24
         },
         {
           "code": "NARAYANPUR",
           "name": "Narayanpur",
           "active": true,
-          "districtId": 46
+          "districtCode": 46,
+          "districtId": 17
         },
         {
           "code": "SUKMA",
           "name": "Sukma",
           "active": true,
-          "districtId": 47
+          "districtCode": 47,
+          "districtId": 25
         }
       ]
     },
@@ -156,13 +194,19 @@
           "code": "JANJGIR_CHAMPA",
           "name": "Janjgir Champa",
           "active": true,
-          "districtId": 54
+          "districtCode": 54,
+          "districtId": 6,
+          "ddoCode": "0632001",
+          "officeAddress": "DEPUTY DIRECTOR (PLANNING), TOWN AND COUNTRY PLANNING, REGIONAL OFFICE, JANJGIR-CHAMPA"
         },
         {
           "code": "SAKTI",
           "name": "Sakti",
           "active": true,
-          "districtId": 67
+          "districtCode": 67,
+          "districtId": 33,
+          "ddoCode": "3332001",
+          "officeAddress": "ASSISTANT DIRECTOR (PLANNING), TOWN AND COUNTRY PLANNING, REGIONAL OFFICE SAKTI"
         }
       ]
     },
@@ -175,7 +219,10 @@
           "code": "JASHPUR",
           "name": "Jashpur",
           "active": true,
-          "districtId": 56
+          "districtCode": 56,
+          "districtId": 3,
+          "ddoCode": "0332001",
+          "officeAddress": "ASST DIRECTOR TOWN COUNTRY JASHPUR"
         }
       ]
     },
@@ -188,7 +235,10 @@
           "code": "KANKER",
           "name": "Kanker",
           "active": true,
-          "districtId": 60
+          "districtCode": 60,
+          "districtId": 14,
+          "ddoCode": "1432001",
+          "officeAddress": "ASSISTANT DIRECORPLANNING TOWN AND COUNTRY PLANNING KANKER"
         }
       ]
     },
@@ -201,7 +251,10 @@
           "code": "KAWARDHA",
           "name": "Kawardha",
           "active": true,
-          "districtId": 57
+          "districtCode": 57,
+          "districtId": 8,
+          "ddoCode": "0832001",
+          "officeAddress": "ASST DIRECTOR TOWN COUNTRY PLANNING KABIRDHAM"
         }
       ]
     },
@@ -214,7 +267,8 @@
           "code": "KORBA",
           "name": "Korba",
           "active": true,
-          "districtId": 55
+          "districtCode": 55,
+          "districtId": 5
         }
       ]
     },
@@ -227,13 +281,19 @@
           "code": "KOREA",
           "name": "Korea",
           "active": true,
-          "districtId": 53
+          "districtCode": 53,
+          "districtId": 1,
+          "ddoCode": "0132001",
+          "officeAddress": "ASSISTANT DIRECORPLANNING TOWN AND COUNTRY PLANNING KOREA"
         },
         {
           "code": "MANENDRAGARH_CHIRIMIRI_BHARATPUR",
           "name": "Manendragarh-Chirimiri-Bharatpur",
           "active": true,
-          "districtId": 68
+          "districtCode": 68,
+          "districtId": 32,
+          "ddoCode": "3232001",
+          "officeAddress": "ASSISTANT DIRECTOR (PLANNING), TOWN AND COUNTRY PLANNING REGIONAL OFFICE, MANENDRAGARH-CHIRMIRI-BHARATPUR"
         }
       ]
     },
@@ -246,7 +306,10 @@
           "code": "MAHASAMUND",
           "name": "Mahasamund",
           "active": true,
-          "districtId": 58
+          "districtCode": 58,
+          "districtId": 12,
+          "ddoCode": "1232001",
+          "officeAddress": "ASSISTANT DIRECORPLANNING TOWN AND COUNTRY PLANNING MAHASAMUND"
         }
       ]
     },
@@ -259,13 +322,19 @@
           "code": "RAIGARH",
           "name": "Raigarh",
           "active": true,
-          "districtId": 41
+          "districtCode": 41,
+          "districtId": 4,
+          "ddoCode": "0432001",
+          "officeAddress": "DEPUTY DIRECTOR TOWN AND COUNTRY PLANING RAIGARH"
         },
         {
           "code": "SARANGARH_BILAIGARH",
           "name": "Sarangarh-Bilaigarh",
           "active": true,
-          "districtId": 69
+          "districtCode": 69,
+          "districtId": 31,
+          "ddoCode": "3132001",
+          "officeAddress": "ASSISTANT DIRECTOR (PLANNING), TOWN AND COUNTRY PLANNING REGIONAL OFFICE, SARANGARH-BILAIGARH"
         }
       ]
     },
@@ -278,13 +347,17 @@
           "code": "RAIPUR",
           "name": "Raipur",
           "active": true,
-          "districtId": 44
+          "districtCode": 44,
+          "districtId": 11,
+          "ddoCode": "1132001",
+          "officeAddress": "JOINT DIRECTOR TOWN AND COUNTRY PLANNING RAIPUR"
         },
         {
           "code": "GARIYABAND",
           "name": "Gariyaband",
           "active": true,
-          "districtId": 51
+          "districtCode": 51,
+          "districtId": 20
         }
       ]
     },
@@ -297,19 +370,28 @@
           "code": "KAIRAGARH_CHHUIKHADAN_GANDAI",
           "name": "Kairagarh-Chhuikhadan-Gandai",
           "active": true,
-          "districtId": 66
+          "districtCode": 66,
+          "districtId": 30,
+          "ddoCode": "3032001",
+          "officeAddress": "ASSISTANT DIRECTOR (PLANNING), TOWN AND COUNTRY PLANNING REGIONAL OFFICE, KHAIRAGARH-CHHUIKHADAN-GANDAI"
         },
         {
           "code": "MOHLA_MANPUR_AMBAGARH_CHOWKI",
           "name": "Mohla-Manpur-Ambagarh Chowki",
           "active": true,
-          "districtId": 65
+          "districtCode": 65,
+          "districtId": 29,
+          "ddoCode": "2932001",
+          "officeAddress": "ASSISTANT DIRECTOR (PLANNING), TOWN AND COUNTRY PLANNING REGIONAL OFFICE, MOHLA-MANPUR-AMBAGARH CHOWKI."
         },
         {
           "code": "RAJNANDGAON",
           "name": "Rajnandgaon",
           "active": true,
-          "districtId": 42
+          "districtCode": 42,
+          "districtId": 9,
+          "ddoCode": "0932001",
+          "officeAddress": "DEPUTY DIRECTOR TOWN COUNTRY PLANNING RAJNANDGAON"
         }
       ]
     },
@@ -322,7 +404,10 @@
           "code": "BALOD",
           "name": "Balod",
           "active": true,
-          "districtId": 49
+          "districtCode": 49,
+          "districtId": 22,
+          "ddoCode": "2232001",
+          "officeAddress": "ASSISTANT DIRECORPLANNING TOWN AND COUNTRY PLANNING BALOD"
         }
       ]
     }
