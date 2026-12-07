@@ -5,7 +5,7 @@
     {
       "statusCode": 2,
       "category": "IN_PROGRESS",
-      "applicationStatuses": ["INITIATED", "CITIZEN_APPROVAL_INPROCESS", "INPROGRESS"]
+      "applicationStatuses": ["INITIATED", "CITIZEN_APPROVAL_INPROCESS", "INPROGRESS", "PENDING_APPLICATION_FEE", "PENDING_PAYMENT_FEE_ONE"]
     },
     {
       "statusCode": 11,
@@ -23,10 +23,17 @@
       "applicationStatuses": ["DOCUMENT_RESUBMISSION", "PROFESSIONALACTIONREQUIRED"]
     },
     {
+      "statusCode": 10,
+      "category": "APPLIED",
+      "applicationStatuses": [
+        "L1_VERIFICATION"
+      ]
+    },
+    {
       "statusCode": 16,
       "category": "VERIFICATION",
       "applicationStatuses": [
-        "L1_VERIFICATION", "L2_VERIFICATION", "L3_VERIFICATION", "L4_VERIFICATION",
+       "L2_VERIFICATION", "L3_VERIFICATION", "L4_VERIFICATION",
         "D1_VERIFICATION", "D2_INITIAL_VERIFICATION", "D2_VERIFICATION", "D3_VERIFICATION"
       ]
     },
@@ -34,7 +41,6 @@
       "statusCode": 19,
       "category": "PAYMENT",
       "applicationStatuses": [
-        "PENDING_APPLICATION_FEE", "PENDING_PAYMENT_FEE_ONE",
         "PENDING_PAYMENT_FEE_TWO", "PENDING_PERMISSION_FEE", "PENDINGAPPLICATIONPAYMENT"
       ]
     },
