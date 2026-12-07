@@ -48,8 +48,15 @@
       "statusCode": 60,
       "category": "APPROVAL",
       "applicationStatuses": [
-        "L1_APPROVAL", "L2_APPROVAL", "L3_APPROVAL", "L4_APPROVAL",
+       "L2_APPROVAL", "L3_APPROVAL", "L4_APPROVAL",
         "L1_REJECTION", "L2_REJECTION", "L3_REJECTION", "L4_REJECTION"
+      ]
+    },
+    {
+      "statusCode": 61,
+      "category": "PAYMENT_COMPLETED",
+      "applicationStatuses": [
+        "L1_APPROVAL"
       ]
     }
   ]
