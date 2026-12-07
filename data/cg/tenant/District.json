@@ -19,7 +19,7 @@
           "name": "Surguja",
           "active": true,
           "districtCode": 39,
-          "districtId": 02,
+          "districtId": 2,
           "ddoCode": "0232001",
           "officeAddress": "ASST DIRECTOR TOWN COUNTRY PLANNING REGIONAL OFFICE AMBIKAPUR"
         },
@@ -60,7 +60,7 @@
           "name": "Bilaspur",
           "active": true,
           "districtCode": 40,
-          "districtId": 07,
+          "districtId": 7,
           "ddoCode": "0746001",
           "officeAddress": "JOINT DIRECTOR DISTRICT TOWN COUNTRY PLANNING BILASPUR"
         },
@@ -195,7 +195,7 @@
           "name": "Janjgir Champa",
           "active": true,
           "districtCode": 54,
-          "districtId": 06,
+          "districtId": 6,
           "ddoCode": "0632001",
           "officeAddress": "DEPUTY DIRECTOR (PLANNING), TOWN AND COUNTRY PLANNING, REGIONAL OFFICE, JANJGIR-CHAMPA"
         },
@@ -220,7 +220,7 @@
           "name": "Jashpur",
           "active": true,
           "districtCode": 56,
-          "districtId": 03,
+          "districtId": 3,
           "ddoCode": "0332001",
           "officeAddress": "ASST DIRECTOR TOWN COUNTRY JASHPUR"
         }
@@ -252,7 +252,7 @@
           "name": "Kawardha",
           "active": true,
           "districtCode": 57,
-          "districtId": 08,
+          "districtId": 8,
           "ddoCode": "0832001",
           "officeAddress": "ASST DIRECTOR TOWN COUNTRY PLANNING KABIRDHAM"
         }
@@ -268,7 +268,7 @@
           "name": "Korba",
           "active": true,
           "districtCode": 55,
-          "districtId": 05
+          "districtId": 5
         }
       ]
     },
@@ -282,7 +282,7 @@
           "name": "Korea",
           "active": true,
           "districtCode": 53,
-          "districtId": 01,
+          "districtId": 1,
           "ddoCode": "0132001",
           "officeAddress": "ASSISTANT DIRECORPLANNING TOWN AND COUNTRY PLANNING KOREA"
         },
@@ -323,7 +323,7 @@
           "name": "Raigarh",
           "active": true,
           "districtCode": 41,
-          "districtId": 04,
+          "districtId": 4,
           "ddoCode": "0432001",
           "officeAddress": "DEPUTY DIRECTOR TOWN AND COUNTRY PLANING RAIGARH"
         },
@@ -389,7 +389,7 @@
           "name": "Rajnandgaon",
           "active": true,
           "districtCode": 42,
-          "districtId": 09,
+          "districtId": 9,
           "ddoCode": "0932001",
           "officeAddress": "DEPUTY DIRECTOR TOWN COUNTRY PLANNING RAJNANDGAON"
         }
