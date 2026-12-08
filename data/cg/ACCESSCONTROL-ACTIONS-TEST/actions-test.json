@@ -21607,6 +21607,39 @@
       "serviceCode": "BPAREPORTS",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 8900937,
+      "name": "BPA Pendency Report",
+      "url": "/bpa-services/v1/bpa/_createlabourcess",
+      "displayName": "BPA Pendency Report",
+      "orderNumber": 1,
+      "enabled": true,
+      "serviceCode": "BPAREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 8900938,
+      "name": "BPA Pendency Report",
+      "url": "/bpa-services/v1/bpa/_updatelabourcess",
+      "displayName": "BPA Pendency Report",
+      "orderNumber": 1,
+      "enabled": true,
+      "serviceCode": "BPAREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 8900939,
+      "name": "BPA Pendency Report",
+      "url": "/bpa-services/v1/bpa/_searchlabourcess",
+      "displayName": "BPA Pendency Report",
+      "orderNumber": 1,
+      "enabled": true,
+      "serviceCode": "BPAREPORTS",
+      "code": "null",
+      "path": ""
     }
 
   ]
