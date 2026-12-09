@@ -888,6 +888,11 @@
     {
       "format": "LT-PAY1/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
       "idname": "demolition.pay1.receipt.id"
+    },
+    {
+      "format": "CG/[DISTRICT.CODE]/TNCP/PL1MIG/[cy:yyyy]/[SEQ_EG_LAYOUT_APPLICATION]",
+      "idname": "layout.application.number.mgr"
     }
+
   ]
 }
