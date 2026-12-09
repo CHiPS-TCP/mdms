@@ -774,7 +774,9 @@
           "code": "Industrial-1 (I1)",
           "subUses": [
             "AUTO_REPAIR_WORKSHOP (F-SE)",
-            "GREEN_CATEGORY_INDUSTRY (G-GI) / ORANGE_CATEGORY_INDUSTRY (G-OI)",
+            "GREEN_CATEGORY_INDUSTRY (G-GI)" ,
+            "ORANGE_CATEGORY_INDUSTRY (G-OI)",
+
             "SERVICE_INDUSTRY (G-SI)"
           ]
         },
@@ -1074,7 +1076,8 @@
           "code": "Industrial-1 (I1)",
           "subUses": [
             "AUTO_REPAIR_WORKSHOP (F-SE)",
-            "GREEN_CATEGORY_INDUSTRY (G-GI) / ORANGE_CATEGORY_INDUSTRY (G-OI)",
+            "GREEN_CATEGORY_INDUSTRY (G-GI)",
+            "ORANGE_CATEGORY_INDUSTRY (G-OI)",
             "SERVICE_INDUSTRY (G-SI)"
           ]
         },
@@ -1691,7 +1694,8 @@
           "code": "Industrial-1 (I1)",
           "subUses": [
             "AUTO_REPAIR_WORKSHOP (F-SE)",
-            "GREEN_CATEGORY_INDUSTRY (G-GI) / ORANGE_CATEGORY_INDUSTRY (G-OI)",
+            "GREEN_CATEGORY_INDUSTRY (G-GI)",
+            "ORANGE_CATEGORY_INDUSTRY (G-OI)",
             "SERVICE_INDUSTRY (G-SI)"
           ]
         },
@@ -3580,7 +3584,8 @@
           "code": "Industrial-1 (I1)",
           "subUses": [
             "AUTO_REPAIR_WORKSHOP (F-SE)",
-            "GREEN_CATEGORY_INDUSTRY (G-GI) / ORANGE_CATEGORY_INDUSTRY (G-OI)",
+            "GREEN_CATEGORY_INDUSTRY (G-GI)",
+            "ORANGE_CATEGORY_INDUSTRY (G-OI)",
             "SERVICE_INDUSTRY (G-SI)"
           ]
         },
@@ -3894,7 +3899,8 @@
           "code": "Industrial-1 (I1)",
           "subUses": [
             "AUTO_REPAIR_WORKSHOP (F-SE)",
-            "GREEN_CATEGORY_INDUSTRY (G-GI) / ORANGE_CATEGORY_INDUSTRY (G-OI)",
+            "GREEN_CATEGORY_INDUSTRY (G-GI)",
+            "ORANGE_CATEGORY_INDUSTRY (G-OI)",
             "SERVICE_INDUSTRY (G-SI)"
           ]
         },
