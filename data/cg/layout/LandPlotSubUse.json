@@ -637,7 +637,7 @@
           "code": "Commercial-3 (C3)",
           "subUses": [
             "WAREHOUSE (F-SWG)",
-            "GODOWN (F-SWG, G-W)",
+            "GODOWN (F-SWG)",
             "WHOLESALE_MARKET (F-C3)",
             "TIMBER_MARKETS (F-C3)",
             "STOCKYARDS (F-SWG)",
@@ -939,7 +939,7 @@
           "code": "Commercial-3 (C3)",
           "subUses": [
             "WAREHOUSE (F-SWG)",
-            "GODOWN (F-SWG, G-W)",
+            "GODOWN (F-SWG)",
             "WHOLESALE_MARKET (F-C3)",
             "TIMBER_MARKETS (F-C3)",
             "STOCKYARDS (F-SWG)",
@@ -1557,7 +1557,7 @@
           "code": "Commercial-3 (C3)",
           "subUses": [
             "WAREHOUSE (F-SWG)",
-            "GODOWN (F-SWG, G-W)",
+            "GODOWN (F-SWG)",
             "WHOLESALE_MARKET (F-C3)",
             "TIMBER_MARKETS (F-C3)",
             "STOCKYARDS (F-SWG)",
@@ -2176,7 +2176,7 @@
           "code": "Commercial-3 (C3)",
           "subUses": [
             "WAREHOUSE (F-SWG)",
-            "GODOWN (F-SWG, G-W)",
+            "GODOWN (F-SWG)",
             "WHOLESALE_MARKET (F-C3)",
             "WHOLSESALE_MANDIS (F-C3)",
             "TIMBER_MARKETS (F-C3)",
@@ -2376,7 +2376,7 @@
             "AIRPORT (NA)",
             "WEIGHBRIDGE (NA)",
             "COLD_STORAGE (F-SWG, G-S)",
-            "GODOWN (F-SWG, G-W)",
+            "GODOWN (F-SWG)",
             "PETROL_PUMPS (F-PS)",
             "ESSENTIAL_STAFF_ACCOMMODATION (A-SR)"
           ]
@@ -3447,7 +3447,7 @@
           "code": "Commercial-3 (C3)",
           "subUses": [
             "WAREHOUSE (F-SWG)",
-            "GODOWN (F-SWG, G-W)",
+            "GODOWN (F-SWG)",
             "WHOLESALE_MARKET (F-C3)",
             "TIMBER_MARKETS (F-C3)",
             "STOCKYARDS (F-SWG)",
@@ -3755,7 +3755,7 @@
           "code": "Commercial-3 (C3)",
           "subUses": [
             "WAREHOUSE (F-SWG)",
-            "GODOWN (F-SWG, G-W)",
+            "GODOWN (F-SWG)",
             "WHOLESALE_MARKET (F-C3)",
             "TIMBER_MARKETS (F-C3)",
             "STOCKYARDS (F-SWG)",
@@ -4108,7 +4108,7 @@
             "PRIVATE_COMMERCIAL_OFFICES (F-C2)",
             "SHOWROOMS (F-C2)",
             "FREIGHT_FORWARDING_AGENCY (F-C3)",
-            "GODOWN (F-SWG, G-W)",
+            "GODOWN (F-SWG)",
             "RETAIL_REPAIR_SHOPS (F-SE)",
             "SOCIAL_WELFARE_CENTERS (C-I)",
             "PETROL_PUMPS_GAS_FILLING_STATIONS (F-PS)",
@@ -4435,7 +4435,7 @@
             "FERTILIZER_AND_SEED_STORAGE_CENTRE (F-SWG)",
             "BUS_DEPOT (D-BT)",
             "DHARAMSHALAS (A-DNS)",
-            "GAS_GODOWN (F-SWG, G-W)",
+            "GAS_GODOWN (F-SWG)",
             "TRAINING_CENTER_ITI (B-E2)",
             "REFRESHMENT_HOUSE (F-RT)",
             "COLLEGE (B-E3)",
@@ -4504,7 +4504,7 @@
             "STADIUM (S-SAS)",
             "GREEN_CATEGORY_INDUSTRY (G-OI)",
             "CONVENIENCE_SHOPS (F-C1)",
-            "GAS_GODOWN (F-SWG, G-W)",
+            "GAS_GODOWN (F-SWG)",
             "RADIO_STATION (C-I)",
             "FREIGHT_FORWARDING_OPERATIONS (F-C3)"
           ]
@@ -4570,7 +4570,7 @@
             "PUBLIC_LIBRARY (C-I)",
             "TRUCK_TERMINAL (D-BT)",
             "COLD_STORAGE (G-S)",
-            "GAS_GODOWN (F-SWG, G-W)",
+            "GAS_GODOWN (F-SWG)",
             "SEWAGE_DISPOSAL_WORKS (NA)",
             "AUDITORIUM (D-AS1)",
             "CINEMA_HALL (D-CA)",
@@ -4618,7 +4618,7 @@
           "subUses": [
             "BIODIESEL_PRODUCTION (G-PHI)",
             "COLD_STORAGE (G-S)",
-            "LPG_GODOWN (F-SWG, G-W)",
+            "LPG_GODOWN (F-SWG)",
             "HELIPAD (I-H)",
             "BANK (F-C1)",
             "GREEN_CATEGORY_INDUSTRY (G-OI)",
@@ -4630,7 +4630,7 @@
             "WATER_TREATMENT_PLANT (NA)",
             "CONTAINER_TERMINALDEPOT (G-WT)",
             "FREIGHT_FORWARDING_AGENCY (F-C3)",
-            "GODOWN (F-SWG, G-W)",
+            "GODOWN (F-SWG)",
             "ICE_FACTORY (G-GI)",
             "PRIVATE_COMMERCIAL_OFFICES (F-C2)",
             "PUBLIC_UTILITIES (C-I)",
@@ -4748,7 +4748,7 @@
           "plotUse": "SERVICE ESTABLISHMENT- (SE)",
           "code": "SERVICE ESTABLISHMENT- (SE)",
           "subUses": [
-            "GODOWN (F-SWG, G-W)",
+            "GODOWN (F-SWG)",
             "CINEMA_HALL (D-CA)",
             "TRUCK_TERMINAL (D-BT)",
             "HOSTELS (A-H)",
@@ -5086,7 +5086,7 @@
             "BUS_DEPOT (D-BT)",
             "CONTAINER_TERMINALDEPOT (G-WT)",
             "FREIGHT_FORWARDING_AGENCY (F-C3)",
-            "GODOWN (F-SWG, G-W)",
+            "GODOWN (F-SWG)",
             "PUBLIC_FACILITIES (NA)",
             "TRUCK / TAXI STAND (D-BT)",
             "BUS_&_TRUCK_REST_AREAS (NA)",
@@ -5268,12 +5268,12 @@
             "AUTOMOBILE_MARKET (F-C2)",
             "BUILDING_MATERIAL_MARKET (F-C2)",
             "C&F_AGENCY (NA)",
-            "FMCG_GODOWN (F-SWG, G-W)",
+            "FMCG_GODOWN (F-SWG)",
             "FRUITS_MARKET (F-C3)",
-            "GODOWN (F-SWG, G-W)",
+            "GODOWN (F-SWG)",
             "GUNNY_BAGS_MARKET (F-C3)",
             "IRON/STEEL_MARKET (F-C3)",
-            "NON-INFLAMMABLE_MATERIAL_GODOWN (F-SWG, G-W)",
+            "NON-INFLAMMABLE_MATERIAL_GODOWN (F-SWG)",
             "OILSEEDS_MARKET (F-C3)",
             "PAPER_MARKET (F-C3)",
             "PULSES_MARKET (F-C3)",
@@ -8197,7 +8197,7 @@
           "code": "Commercial-3 (C3)",
           "subUses": [
             "WAREHOUSE (F-SWG)",
-            "GODOWN (F-SWG, G-W)",
+            "GODOWN (F-SWG)",
             "WHOLESALE_MARKET (F-C3)",
             "WHOLSESALE_MANDIS (F-C3)",
             "TIMBER_MARKETS (F-C3)",
@@ -8397,7 +8397,7 @@
             "AIRPORT (NA)",
             "WEIGHBRIDGE (NA)",
             "COLD_STORAGE (F-SWG, G-S)",
-            "GODOWN (F-SWG, G-W)",
+            "GODOWN (F-SWG)",
             "PETROL_PUMPS (F-PS)",
             "ESSENTIAL_STAFF_ACCOMMODATION (A-SR)"
           ]
@@ -9013,7 +9013,7 @@
             "BIOETHANOL_GRAIN_BASED_CO_CAPTIVE_POWER_PLANTS (NA)",
             "SOLAR_PLANT (NA)",
             "PETROL_AND_EXPLOSIVE_MATERIAL_STORAGE_CENTERS (NA)",
-            "LPG_GODOWNS (NA)",
+            "LPG_GODOWNS (F-SWG)",
             "AGRICULTURE_GODOWN (F-SWG)",
             "PUBLIC_SERVICE_FACILITIES (NA)",
             "AGRICULTURAL_RESEARCH_CENTERS (B-E3)"
