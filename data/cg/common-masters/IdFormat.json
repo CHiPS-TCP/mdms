@@ -573,20 +573,18 @@
     {
       "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_RCPT_ADHOC_[TENANT_ID]]",
       "idname": "tx.pt_mutation_fees.receipt.id"
-    },  
-    { 
-      
-     "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_RCPT_ADHOC_[TENANT_ID]]",
-      "idname": "nks.external_development_charges.receipt.id"
-  },
-  {
+    },
+    {
       "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_RCPT_ADHOC_[TENANT_ID]]",
-      "idname": "nks.permission_fees.receipt.id"    
-  },
-  {  
+      "idname": "nks.external_development_charges.receipt.id"
+    },
+    {
+      "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_RCPT_ADHOC_[TENANT_ID]]",
+      "idname": "nks.permission_fees.receipt.id"
+    },
+    {
       "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_RCPT_ADHOC_[TENANT_ID]]",
       "idname": "other.conservency_fee_slaughterhouse.receipt.id"
-
     },
     {
       "idname": "bs.amendment.id",
@@ -652,16 +650,15 @@
       "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_RCPT_ADHOC_[TENANT_ID]]",
       "idname": "admn.horticulture_fees.receipt.id"
     },
-     {
+    {
       "format": "[cy:MM]/[fy:yyyy-yy]/[SEQ_COLL_RCPT_NUM]",
       "idname": "rev_grants.14th_grants_comm.receipt.id"
     },
     {
-    
       "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_RCPT_ADHOC_[TENANT_ID]]",
       "idname": "ch.trade_license_challan.receipt.id"
     },
-        {
+    {
       "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_RCPT_ADHOC_[TENANT_ID]]",
       "idname": "snt.septic_tank.receipt.id"
     },
@@ -673,11 +670,11 @@
       "format": "MP/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_RCPT_ADHOC_[TENANT_ID]]",
       "idname": "snt.faecal_sludge_disposal.receipt.id"
     },
-     {
+    {
       "format": "PG-[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
       "idname": "pgr.servicerequestid"
     },
-     {
+    {
       "format": "SBMR-[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
       "idname": "swach.servicerequestid"
     },
@@ -718,65 +715,65 @@
       "idname": "pet-services.receipt.id"
     },
     {
-     "format":"CH-MH-[fy:yyyy-yy]-[SEQ_EG_RL_APPLICATION]",
-     "idname":"rl.applicationnumber"
+      "format": "CH-MH-[fy:yyyy-yy]-[SEQ_EG_RL_APPLICATION]",
+      "idname": "rl.applicationnumber"
     },
-	{
-	  "format": "BPAREG/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
-	  "idname": "bpareg.receipt.id"
-	},
-	{
-	    "format": "BPA/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
-	    "idname": "bpa.nc_app_fee.receipt.id"
-	},
-	{
-	    "format": "BPA/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
-	    "idname": "bpa.nc_san_fee.receipt.id"
-	},
-	{
-	  "format": "CH-BP-[cy:yyyy-MM-dd]-[SEQ_EG_BP_APN]",
-	  "idname": "egov.idgen.bpa.applicationNum"
-	},
-	{
-	    "format": "BR/ENG/[cy:yyyy]/[SEQ_EG_PT_LN]",
-	    "idname": "egov.idgen.bpa.englicensenumber"
-	},
-	{
-	    "format": "BR/STR/[cy:yyyy]/[SEQ_EG_PT_LN]",
-	    "idname": "egov.idgen.bpa.strlicensenumber"
-	},
-	{
-	    "format": "BR/TP/[cy:yyyy]/[SEQ_EG_PT_LN]",
-	    "idname": "egov.idgen.bpa.tplicensenumber"
-	},
-	{
-	    "format": "BR/SUP/[cy:yyyy]/[SEQ_EG_PT_LN]",
-	    "idname": "egov.idgen.bpa.suplicensenumber"
-	},
-	{
-	    "format": "BR/ARCT/[cy:yyyy]/[SEQ_EG_PT_LN]",
-	    "idname": "egov.idgen.bpa.arlicensenumber"
-	},
-	{
-	    "format": "BR/BLD/[cy:yyyy]/[SEQ_EG_PT_LN]",
-	    "idname": "egov.idgen.bpa.bdlicensenumber"
-	},
-	{
-	  "format": "CG/[DISTRICT.CODE]/TNCP/BP1/[cy:yyyy]/[SEQ_BPA_APP_[TENANT_ID]]",
-	  "idname": "bpa.aplnumber"
-	},
-	{
-	  "format": "PG-BP-[cy:yyyy-MM-dd]-[SEQ_EG_BP_APN]",
-	  "idname": "bpa.low_risk_permit_fee.receipt.id"
-	},
-	{
-	  "format": "CG/[DISTRICT.CODE]/TNCP/BPC1/[cy:yyyy]/[SEQ_BPA_APPVL_[TENANT_ID]]",
-	  "idname": "bpa.permitnumber"
-	},
-	{
-	  "format": "BPA/OC/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
-	  "idname": "bpa.nc_oc_app_fee.receipt.id"
-	},
+    {
+      "format": "BPAREG/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "bpareg.receipt.id"
+    },
+    {
+      "format": "BPA/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "bpa.nc_app_fee.receipt.id"
+    },
+    {
+      "format": "BPA/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "bpa.nc_san_fee.receipt.id"
+    },
+    {
+      "format": "CH-BP-[cy:yyyy-MM-dd]-[SEQ_EG_BP_APN]",
+      "idname": "egov.idgen.bpa.applicationNum"
+    },
+    {
+      "format": "BR/ENG/[cy:yyyy]/[SEQ_EG_PT_LN]",
+      "idname": "egov.idgen.bpa.englicensenumber"
+    },
+    {
+      "format": "BR/STR/[cy:yyyy]/[SEQ_EG_PT_LN]",
+      "idname": "egov.idgen.bpa.strlicensenumber"
+    },
+    {
+      "format": "BR/TP/[cy:yyyy]/[SEQ_EG_PT_LN]",
+      "idname": "egov.idgen.bpa.tplicensenumber"
+    },
+    {
+      "format": "BR/SUP/[cy:yyyy]/[SEQ_EG_PT_LN]",
+      "idname": "egov.idgen.bpa.suplicensenumber"
+    },
+    {
+      "format": "BR/ARCT/[cy:yyyy]/[SEQ_EG_PT_LN]",
+      "idname": "egov.idgen.bpa.arlicensenumber"
+    },
+    {
+      "format": "BR/BLD/[cy:yyyy]/[SEQ_EG_PT_LN]",
+      "idname": "egov.idgen.bpa.bdlicensenumber"
+    },
+    {
+      "format": "CG/[DISTRICT.CODE]/TNCP/BP1/[cy:yyyy]/[SEQ_BPA_APP_[TENANT_ID]]",
+      "idname": "bpa.aplnumber"
+    },
+    {
+      "format": "PG-BP-[cy:yyyy-MM-dd]-[SEQ_EG_BP_APN]",
+      "idname": "bpa.low_risk_permit_fee.receipt.id"
+    },
+    {
+      "format": "CG/[DISTRICT.CODE]/TNCP/BPC1/[cy:yyyy]/[SEQ_BPA_APPVL_[TENANT_ID]]",
+      "idname": "bpa.permitnumber"
+    },
+    {
+      "format": "BPA/OC/[CITY.CODE]/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
+      "idname": "bpa.nc_oc_app_fee.receipt.id"
+    },
     {
       "format": "CB-CH-[cy:yyyy-MM-dd]-[SEQ_EG_CH_APL]",
       "idname": "challan.aplnumber"
@@ -798,6 +795,10 @@
       "idname": "layout.application.number"
     },
     {
+      "format": "CG/[DISTRICT.CODE]/TNCP/PL1MIG/[cy:yyyy]/[SEQ_EG_LAYOUT_APPLICATION]",
+      "idname": "layout.application.number.mgr"
+    },
+    {
       "format": "CG/[DISTRICT.CODE]/TNCP/PLC1/[cy:yyyy]/[SEQ_EG_LAYOUT_APPVL_[TENANT_ID]]",
       "idname": "layout.approval.number"
     },
@@ -813,7 +814,7 @@
       "format": "LT-PAY2/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
       "idname": "layout.pay2.receipt.id"
     },
-	{
+    {
       "format": "BPA-PAY1/[fy:yyyy-yy]/[SEQ_EGOV_COMMON]",
       "idname": "bpa.pay1.receipt.id"
     },
