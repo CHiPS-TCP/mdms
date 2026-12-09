@@ -1340,7 +1340,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -2782,7 +2782,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -3717,7 +3717,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -4641,7 +4641,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -6083,7 +6083,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -9356,7 +9356,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -11694,7 +11694,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -13122,7 +13122,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -14564,7 +14564,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -16006,7 +16006,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -17448,7 +17448,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -18876,7 +18876,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -18982,8 +18982,8 @@
 			]
 		},
 		{
-			"code": "BILASPUR_DEVELOPMENT_PLAN__MASTER_PLAN",
-			"name": "Bilaspur Development Plan  Master Plan",
+			"code": "BILASPUR_DEVELOPMENT_PLAN_MASTER_PLAN",
+			"name": "Bilaspur Development Plan Master Plan",
 			"Scheme": "SCHEME1",
 			"fromFY": "2026-27",
 			"startingDate": 1774981800000,
@@ -25031,7 +25031,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -30754,7 +30754,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -31734,7 +31734,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -33162,7 +33162,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -34604,7 +34604,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -36046,7 +36046,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -37488,7 +37488,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -38930,7 +38930,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -40372,7 +40372,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -41307,7 +41307,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -42231,7 +42231,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -43455,7 +43455,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -44897,7 +44897,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -46339,7 +46339,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -47781,7 +47781,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -49223,7 +49223,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -71385,7 +71385,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -72827,7 +72827,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -73953,7 +73953,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -74082,7 +74082,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -74211,7 +74211,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -74340,7 +74340,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -74453,7 +74453,7 @@
 							}
 						]
 					}
-				]
+					]
 				},
 				{
 					"OccupancyType": ["RESIDENTIAL_R5"],
@@ -74469,7 +74469,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -74598,7 +74598,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -74811,7 +74811,7 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
-						"proposedSubOccupancy": ["B-E", "C-I", "D-AS"],
+						"proposedSubOccupancy": ["B-E", "C-I", "D-AS", "I-H"],
 						"useVariable": "plotArea",
 						"value": [
 							{
@@ -74934,7 +74934,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -75069,7 +75069,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -75227,7 +75227,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", "I-SH", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -75357,7 +75357,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", "I-SH", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -75487,7 +75487,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -75616,7 +75616,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -75745,7 +75745,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -75874,7 +75874,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -76003,7 +76003,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -76132,7 +76132,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -76261,7 +76261,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", "I-SH", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -76460,7 +76460,7 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
-						"proposedSubOccupancy": ["B-E", "C-I", "D-AS"],
+						"proposedSubOccupancy": ["B-E", "C-I", "D-AS","I-H"],
 						"useVariable": "plotArea",
 						"value": [
 							{
@@ -76604,7 +76604,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -76739,7 +76739,7 @@
 						"proposedSubOccupancy": ["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"useVariable": "plotArea",
 						"value": [
 							{
@@ -76899,7 +76899,7 @@
 						"proposedSubOccupancy": ["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", "I-SH", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"useVariable": "plotArea",
 						"value": [
 							{
@@ -77031,7 +77031,7 @@
 						"proposedSubOccupancy": ["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", "I-SH", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"useVariable": "plotArea",
 						"value": [
 							{
@@ -77163,7 +77163,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -77298,7 +77298,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -77433,7 +77433,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -77568,7 +77568,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -77697,7 +77697,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -77832,7 +77832,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -77961,7 +77961,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", "I-SH", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -78160,7 +78160,7 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
-						"proposedSubOccupancy": ["B-E", "B-E1","B-E2", "C-I", "D-AS"],
+						"proposedSubOccupancy": ["B-E", "B-E1","B-E2", "C-I", "D-AS", "I-H"],
 						"useVariable": "plotArea",
 						"value": [
 							{
@@ -78304,7 +78304,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -78433,7 +78433,7 @@
 						"proposedSubOccupancy": ["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"useVariable": "plotArea",
 						"value": [
 							{
@@ -78593,7 +78593,7 @@
 						"proposedSubOccupancy": ["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", "I-SH", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"useVariable": "plotArea",
 						"value": [
 							{
@@ -78725,7 +78725,7 @@
 						"proposedSubOccupancy": ["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", "I-SH", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"useVariable": "plotArea",
 						"value": [
 							{
@@ -78857,7 +78857,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -78992,7 +78992,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -79127,7 +79127,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -79262,7 +79262,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -79397,7 +79397,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -79532,7 +79532,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -79661,7 +79661,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", "I-SH", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -79860,7 +79860,7 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
-						"proposedSubOccupancy": ["B-E", "C-I", "D-AS"],
+						"proposedSubOccupancy": ["B-E", "C-I", "D-AS", "I-H"],
 						"useVariable": "plotArea",
 						"value": [
 							{
@@ -80004,7 +80004,7 @@
 						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"value": [
 							{
 								"min": 0,
@@ -80133,7 +80133,7 @@
 						"proposedSubOccupancy": ["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"useVariable": "plotArea",
 						"value": [
 							{
@@ -80279,7 +80279,7 @@
 						"proposedSubOccupancy": ["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", "I-SH", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"useVariable": "plotArea",
 						"value": [
 							{
@@ -80411,7 +80411,7 @@
 						"proposedSubOccupancy": ["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-IT", "B-E", "B-E1", "B-E2", "B-E3", "C-I", "C-H1", "C-H2",
 						 "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", 
 						 "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI", "G-OI", "G-GIF", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", "I-SH", 
-						 "I-M", "I-HP", "J-J", "L-PA"],
+						 "I-M","I-H", "I-HP", "J-J", "L-PA"],
 						"useVariable": "plotArea",
 						"value": [
 							{
@@ -85108,7 +85108,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -86032,7 +86032,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -87474,7 +87474,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -88916,7 +88916,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -89851,7 +89851,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -90775,7 +90775,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -92217,7 +92217,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
@@ -93659,7 +93659,7 @@
 								"min": 0,
 								"max": 999999999,
 								"normal": 0.15,
-								"purchasable": 0.05
+								"purchasable": 0.0
 							}
 						]
 					},
