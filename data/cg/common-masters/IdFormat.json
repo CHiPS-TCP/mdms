@@ -894,7 +894,7 @@
       "idname": "layout.application.number.mgr"
     },
     {
-      "format": "CG/[DISTRICT.CODE]/TNCP/BP1MIG/[cy:yyyy]/[SEQ_BPA_APP_MGR_[TENANT_ID]]",
+      "format": "CG/[DISTRICT.CODE]/TNCP/BP1MIG/[cy:yyyy]/[SEQ_EG_BPA_APPLICATION]",
       "idname": "bpa.aplnumber.mgr"
     }
 
