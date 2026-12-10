@@ -22352,6 +22352,48 @@
               "active": true,
               "halkaNumber": "",
               "riNumber": ""
+            },
+            {
+              "code": "BODRI_MAN_1",
+              "name": "Bodri Man 1",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
+            },
+            {
+              "code": "BODRI_MAN_2",
+              "name": "Bodri Man 2",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
+            },
+            {
+              "code": "BODRI_MAN_3",
+              "name": "Bodri Man 3",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
+            },
+            {
+              "code": "BODRI_MAN_5",
+              "name": "Bodri Man 5",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
+            },
+            {
+              "code": "BODRI_MAN_6",
+              "name": "Bodri Man 6",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
+            },
+            {
+              "code": "BODRI_MAN_7",
+              "name": "Bodri Man 7",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
             }
           ]
         },

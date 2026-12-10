@@ -26933,6 +26933,66 @@
       ]
     },
     {
+      "tehsilCode": "BILASPUR_BODRI",
+      "villageCode": "BODRI_MAN_1",
+      "planningAreas": [
+        {
+          "planningAreaCode": "BILASPUR_DEVELOPMENT_PLAN_MASTER_PLAN",
+          "planningAreaName": "Bilaspur Development Plan Master Plan"
+        }
+      ]
+    },
+    {
+      "tehsilCode": "BILASPUR_BODRI",
+      "villageCode": "BODRI_MAN_2",
+      "planningAreas": [
+        {
+          "planningAreaCode": "BILASPUR_DEVELOPMENT_PLAN_MASTER_PLAN",
+          "planningAreaName": "Bilaspur Development Plan Master Plan"
+        }
+      ]
+    },
+    {
+      "tehsilCode": "BILASPUR_BODRI",
+      "villageCode": "BODRI_MAN_3",
+      "planningAreas": [
+        {
+          "planningAreaCode": "BILASPUR_DEVELOPMENT_PLAN_MASTER_PLAN",
+          "planningAreaName": "Bilaspur Development Plan Master Plan"
+        }
+      ]
+    },
+    {
+      "tehsilCode": "BILASPUR_BODRI",
+      "villageCode": "BODRI_MAN_5",
+      "planningAreas": [
+        {
+          "planningAreaCode": "BILASPUR_DEVELOPMENT_PLAN_MASTER_PLAN",
+          "planningAreaName": "Bilaspur Development Plan Master Plan"
+        }
+      ]
+    },
+    {
+      "tehsilCode": "BILASPUR_BODRI",
+      "villageCode": "BODRI_MAN_6",
+      "planningAreas": [
+        {
+          "planningAreaCode": "BILASPUR_DEVELOPMENT_PLAN_MASTER_PLAN",
+          "planningAreaName": "Bilaspur Development Plan Master Plan"
+        }
+      ]
+    },
+    {
+      "tehsilCode": "BILASPUR_BODRI",
+      "villageCode": "BODRI_MAN_7",
+      "planningAreas": [
+        {
+          "planningAreaCode": "BILASPUR_DEVELOPMENT_PLAN_MASTER_PLAN",
+          "planningAreaName": "Bilaspur Development Plan Master Plan"
+        }
+      ]
+    },
+    {
       "tehsilCode": "SAKRI",
       "villageCode": "CHHATONA",
       "planningAreas": [

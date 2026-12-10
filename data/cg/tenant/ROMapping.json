@@ -10069,6 +10069,30 @@
             {
               "code": "BODRI_MAN_4",
               "name": "Bodri man 4"
+            },
+            {
+              "code": "BODRI_MAN_1",
+              "name": "Bodri Man 1"
+            },
+            {
+              "code": "BODRI_MAN_2",
+              "name": "Bodri Man 2"
+            },
+            {
+              "code": "BODRI_MAN_3",
+              "name": "Bodri Man 3"
+            },
+            {
+              "code": "BODRI_MAN_5",
+              "name": "Bodri Man 5"
+            },
+            {
+              "code": "BODRI_MAN_6",
+              "name": "Bodri Man 6"
+            },
+            {
+              "code": "BODRI_MAN_7",
+              "name": "Bodri Man 7"
             }
           ]
         },
