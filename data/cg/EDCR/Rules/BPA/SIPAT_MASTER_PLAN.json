@@ -28,12 +28,10 @@
 					},
 					"siteCoverage": [
 					{
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"landUse": ["MIXED_USE"],
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -110,12 +108,10 @@
 						]
 					},
 					{
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", "COMMERCIAL"],
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -181,7 +177,7 @@
 							}
 						]
 					}
-				],				
+					],				
 					"mainRoadWidth": {
 						"mandatory": true,
 						"type": "SLAB",
@@ -1746,12 +1742,10 @@
 					},
 					"siteCoverage": [
 					{
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"landUse": ["MIXED_USE"],
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -1833,12 +1827,10 @@
 						]
 					},
 					{
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", "COMMERCIAL"],
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -1904,7 +1896,7 @@
 							}
 						]
 					}
-				],
+					],
 					"basementSetback": {
 						"type": "MAP",
                         "valueType": "OBJECT",
@@ -3468,11 +3460,9 @@
 						}
 					},
 					"siteCoverage": {
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -3537,7 +3527,7 @@
 						]
 					}
 					]
-				},
+					},
 					"basementSetback": {
 						"type": "MAP",
                         "valueType": "OBJECT",
@@ -5102,12 +5092,10 @@
 					},
 					"siteCoverage": [
 					{
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"landUse": ["MIXED_USE"],
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -5179,13 +5167,11 @@
 						]
 					},
 					{
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
 									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION" ],
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -5251,7 +5237,7 @@
 							}
 						]
 					}
-				],
+					],
 					"basementSetback": {
 						"type": "MAP",
                         "valueType": "OBJECT",
@@ -6569,11 +6555,9 @@
 						}
 					},
 					"siteCoverage": {
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -6638,7 +6622,7 @@
 						]
 					}
 					]
-				},
+					},
 					"basementSetback": {
 						"type": "MAP",
                         "valueType": "OBJECT",
@@ -7956,11 +7940,9 @@
 						}
 					},
 					"siteCoverage": {
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -8025,7 +8007,7 @@
 						]
 					}
 					]
-				},
+					},
 					"basementSetback": {
 						"type": "MAP",
                         "valueType": "OBJECT",
@@ -9344,12 +9326,10 @@
 					},
 					"siteCoverage": [
 					{
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"landUse": ["MIXED_USE"],
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -9421,13 +9401,11 @@
 						]
 					},
 					{
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
 									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION" ],
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -9493,7 +9471,7 @@
 							}
 						]
 					}
-				],
+					],
 					"basementSetback": {
 						"type": "MAP",
                         "valueType": "OBJECT",
@@ -10812,12 +10790,10 @@
 					},
 					"siteCoverage": [
 					{
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"landUse": ["MIXED_USE"],
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -10889,13 +10865,11 @@
 						]
 					},
 					{
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
 									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION" ],
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -10961,7 +10935,7 @@
 							}
 						]
 					}
-				],
+					],
 					"basementSetback": {
 						"type": "MAP",
                         "valueType": "OBJECT",
@@ -12246,13 +12220,17 @@
                         "value": 0.4
                     },
 					"siteCoverage": {
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"useVariable": "buildingHeight",
-						"unit": "percent",
-						"value": 40
-				},
+						"unit": "%",
+                        "value": [
+                            {
+                            "min": 0,
+                            "max": 999999999,
+						    "percentage": 40
+                            }
+                        ]
+					},
 					"basementSetback": {
 						"type": "MAP",
                         "valueType": "OBJECT",
@@ -13551,13 +13529,17 @@
                         "value": 0.4
                     },
 					"siteCoverage": {
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"useVariable": "buildingHeight",
-						"unit": "percent",
-						"value": 40
-				},
+						"unit": "%",
+                        "value": [
+                            {
+                            "min": 0,
+                            "max": 999999999,
+						    "percentage": 40
+                            }
+                        ]
+					},
 					"basementSetback": {
 						"type": "MAP",
                         "valueType": "OBJECT",
@@ -14846,12 +14828,10 @@
 					},
 					"siteCoverage": [
 					{
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"landUse": ["MIXED_USE"],
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -14923,13 +14903,11 @@
 						]
 					},
 					{
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
 									  "PUBLIC_SEMI_PUBLIC", "AGRICULTURAL" ],
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -14995,7 +14973,7 @@
 							}
 						]
 					}
-				],
+					],
 					"basementSetback": {
 						"type": "MAP",
                         "valueType": "OBJECT",
@@ -16263,12 +16241,10 @@
 					},
 					"siteCoverage": [
 					{
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"landUse": ["MIXED_USE"],
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -16340,13 +16316,11 @@
 						]
 					},
 					{
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
 									  "PUBLIC_SEMI_PUBLIC", "AGRICULTURAL", "COMMERCIAL", "TRANSPORTATION" ],
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -16412,7 +16386,7 @@
 							}
 						]
 					}
-				],
+					],
 					"basementSetback": {
 						"type": "MAP",
                         "valueType": "OBJECT",
@@ -17680,12 +17654,10 @@
 					},
 					"siteCoverage": [
 					{
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"landUse": ["MIXED_USE"],
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -17757,13 +17729,11 @@
 						]
 					},
 					{
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
 									  "PUBLIC_SEMI_PUBLIC", "AGRICULTURAL", "COMMERCIAL", "TRANSPORTATION", "INDUSTRIAL" ],
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -17829,7 +17799,7 @@
 							}
 						]
 					}
-				],
+					],
 					"basementSetback": {
 						"type": "MAP",
                         "valueType": "OBJECT",
@@ -19135,12 +19105,10 @@
 					},
 					"siteCoverage": [
 					{
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"landUse": ["MIXED_USE"],
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -19212,13 +19180,11 @@
 						]
 					},
 					{
-						"mandatory": true,
 						"type": "SLAB",
-						"valueType": "DOUBLE",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R4", 
 									  "PUBLIC_SEMI_PUBLIC", "COMMERCIAL" ],
 						"useVariable": "buildingHeight",
-						"unit": "percent",
+						"unit": "%",
 						"value": [
 							{
 								"min": 0,
@@ -19284,7 +19250,7 @@
 							}
 						]
 					}
-				],
+					],
 					"basementSetback": {
 						"type": "MAP",
                         "valueType": "OBJECT",
@@ -20588,7 +20554,7 @@
 							"max": 0
 						}
 					},
-					   "siteCoverage": {
+					"siteCoverage": {
                         "type": "SLAB",
                         "useVariable": "buildingHeight",
                         "unit": "%",
@@ -21903,6 +21869,67 @@
 							"max": 0
 						}
 					},
+					"siteCoverage": {
+                        "type": "SLAB",
+                        "useVariable": "buildingHeight",
+                        "unit": "%",
+                        "value": [
+                            {
+                                "min": 0,
+                                "max": 14.99,
+                                "type": "SLAB",
+                                "useVariable": "plotArea",
+                                "value": [
+                                    {
+                                        "min": 0,
+                                        "max": 300,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 300.01,
+                                        "max": 500,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 500.01,
+                                        "max": 1000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 1000.01,
+                                        "max": 2000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 2000.01,
+                                        "max": 3000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 3000.01,
+                                        "max": 5000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 5000.01,
+                                        "max": 10000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 10000.01,
+                                        "max": 9999999,
+                                       "percentage": 70
+                                    }
+                                ]
+                               
+                            },
+                            {
+                                "min": 15,
+                                "max": 999999999,
+                                "percent": 40
+                            }
+                        ]
+                    },
 					"basementSetback": {
 						"type": "MAP",
                         "valueType": "OBJECT",
@@ -23157,7 +23184,68 @@
 							"max": 0
 						}
 					},
-						  "basementSetback": {
+					"siteCoverage": {
+                        "type": "SLAB",
+                        "useVariable": "buildingHeight",
+                        "unit": "%",
+                        "value": [
+                            {
+                                "min": 0,
+                                "max": 14.99,
+                                "type": "SLAB",
+                                "useVariable": "plotArea",
+                                "value": [
+                                    {
+                                        "min": 0,
+                                        "max": 300,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 300.01,
+                                        "max": 500,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 500.01,
+                                        "max": 1000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 1000.01,
+                                        "max": 2000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 2000.01,
+                                        "max": 3000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 3000.01,
+                                        "max": 5000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 5000.01,
+                                        "max": 10000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 10000.01,
+                                        "max": 9999999,
+                                       "percentage": 70
+                                    }
+                                ]
+                               
+                            },
+                            {
+                                "min": 15,
+                                "max": 999999999,
+                                "percent": 40
+                            }
+                        ]
+                    },
+					"basementSetback": {
 						"type": "MAP",
                         "valueType": "OBJECT",
                         "value": {
@@ -24411,6 +24499,67 @@
 							"max": 0
 						}
 					},
+					"siteCoverage": {
+                        "type": "SLAB",
+                        "useVariable": "buildingHeight",
+                        "unit": "%",
+                        "value": [
+                            {
+                                "min": 0,
+                                "max": 14.99,
+                                "type": "SLAB",
+                                "useVariable": "plotArea",
+                                "value": [
+                                    {
+                                        "min": 0,
+                                        "max": 300,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 300.01,
+                                        "max": 500,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 500.01,
+                                        "max": 1000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 1000.01,
+                                        "max": 2000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 2000.01,
+                                        "max": 3000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 3000.01,
+                                        "max": 5000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 5000.01,
+                                        "max": 10000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 10000.01,
+                                        "max": 9999999,
+                                       "percentage": 70
+                                    }
+                                ]
+                               
+                            },
+                            {
+                                "min": 15,
+                                "max": 999999999,
+                                "percent": 40
+                            }
+                        ]
+                    },
 					"basementSetback": {
 						"type": "MAP",
                         "valueType": "OBJECT",
@@ -25557,6 +25706,67 @@
 							"max": 0
 						}
 					},
+					"siteCoverage": {
+                        "type": "SLAB",
+                        "useVariable": "buildingHeight",
+                        "unit": "%",
+                        "value": [
+                            {
+                                "min": 0,
+                                "max": 14.99,
+                                "type": "SLAB",
+                                "useVariable": "plotArea",
+                                "value": [
+                                    {
+                                        "min": 0,
+                                        "max": 300,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 300.01,
+                                        "max": 500,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 500.01,
+                                        "max": 1000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 1000.01,
+                                        "max": 2000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 2000.01,
+                                        "max": 3000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 3000.01,
+                                        "max": 5000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 5000.01,
+                                        "max": 10000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 10000.01,
+                                        "max": 9999999,
+                                       "percentage": 70
+                                    }
+                                ]
+                               
+                            },
+                            {
+                                "min": 15,
+                                "max": 999999999,
+                                "percent": 40
+                            }
+                        ]
+                    },
 					"basementSetback": {
 						"type": "MAP",
                         "valueType": "OBJECT",
@@ -26703,6 +26913,67 @@
 							"max": 0
 						}
 					},
+					"siteCoverage": {
+                        "type": "SLAB",
+                        "useVariable": "buildingHeight",
+                        "unit": "%",
+                        "value": [
+                            {
+                                "min": 0,
+                                "max": 14.99,
+                                "type": "SLAB",
+                                "useVariable": "plotArea",
+                                "value": [
+                                    {
+                                        "min": 0,
+                                        "max": 300,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 300.01,
+                                        "max": 500,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 500.01,
+                                        "max": 1000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 1000.01,
+                                        "max": 2000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 2000.01,
+                                        "max": 3000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 3000.01,
+                                        "max": 5000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 5000.01,
+                                        "max": 10000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 10000.01,
+                                        "max": 9999999,
+                                       "percentage": 70
+                                    }
+                                ]
+                               
+                            },
+                            {
+                                "min": 15,
+                                "max": 999999999,
+                                "percent": 40
+                            }
+                        ]
+                    },
 					"basementSetback": {
 						"type": "MAP",
                         "valueType": "OBJECT",
@@ -27887,6 +28158,67 @@
 							"max": 0
 						}
 					},
+					"siteCoverage": {
+                        "type": "SLAB",
+                        "useVariable": "buildingHeight",
+                        "unit": "%",
+                        "value": [
+                            {
+                                "min": 0,
+                                "max": 14.99,
+                                "type": "SLAB",
+                                "useVariable": "plotArea",
+                                "value": [
+                                    {
+                                        "min": 0,
+                                        "max": 300,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 300.01,
+                                        "max": 500,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 500.01,
+                                        "max": 1000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 1000.01,
+                                        "max": 2000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 2000.01,
+                                        "max": 3000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 3000.01,
+                                        "max": 5000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 5000.01,
+                                        "max": 10000,
+                                       "percentage": 70
+                                    },
+                                    {
+                                        "min": 10000.01,
+                                        "max": 9999999,
+                                       "percentage": 70
+                                    }
+                                ]
+                               
+                            },
+                            {
+                                "min": 15,
+                                "max": 999999999,
+                                "percent": 40
+                            }
+                        ]
+                    },
 					"basementSetback": {
 						"type": "MAP",
                         "valueType": "OBJECT",

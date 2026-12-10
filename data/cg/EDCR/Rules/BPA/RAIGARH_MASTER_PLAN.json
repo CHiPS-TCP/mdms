@@ -2518,7 +2518,7 @@
 							}
 						}
 					},
-			"parking": {
+					"parking": {
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
