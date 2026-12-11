@@ -774,9 +774,8 @@
           "code": "Industrial-1 (I1)",
           "subUses": [
             "AUTO_REPAIR_WORKSHOP (F-SE)",
-            "GREEN_CATEGORY_INDUSTRY (G-GI)" ,
+            "GREEN_CATEGORY_INDUSTRY (G-GI)",
             "ORANGE_CATEGORY_INDUSTRY (G-OI)",
-
             "SERVICE_INDUSTRY (G-SI)"
           ]
         },
@@ -4170,7 +4169,7 @@
             "COLD_STORAGE (G-S)",
             "ELECTRIC_POWER_PLANT (G-PHI)",
             "FLAMMABLE_MATERIAL_STORAGE (G-S)",
-            "FLY_ASH-RELATED_PRODUCTION (G-PHI)",
+            "FLY_ASH-RELATED_PRODUCTION (H-A1I)",
             "LPG_GODOWN (G-S)",
             "MILK_PROCESSING_PLANT (G-GI)",
             "STONE_CRUSHING (G-PHI)",
@@ -4534,7 +4533,7 @@
           "code": "PUBLIC AMENITIES- (PA)",
           "subUses": [
             "FARM_HOUSE (A-FH)",
-            "FLY_ASH-RELATED_PRODUCTS (G-PHI)",
+            "FLY_ASH-RELATED_PRODUCTION (H-A1I)",
             "FUEL_STORAGE (G-S)",
             "GAS_REFILLING_CENTRE (G-S)",
             "GRAVEYARD (NA)",
@@ -5071,7 +5070,7 @@
           "code": "TRANSPORT- (TR)",
           "subUses": [
             "BIODIESEL_PRODUCTION (G-GI)",
-            "FLY_ASH-RELATED_PRODUCTS (G-PHI)",
+            "FLY_ASH-RELATED_PRODUCTION (H-A1I)",
             "METEOROLOGICAL_OFFICE_&_OBSERVATORY (NA)",
             "MOTEL (I-M)",
             "BUS_STOPSTAND (D-BT)",
@@ -6652,7 +6651,7 @@
           "code": "INDUSTRIAL- (I)",
           "subUses": [
             "AGRICULTURAL_USES (H-A1)",
-            "FLY_ASH_PRODUCTS_UNIT (G-GI)",
+            "FLY_ASH_PRODUCTS_UNIT (H-A1I)",
             "NON_POLLUTING_LIGHT_INDUSTRIES (G-GI)",
             "PRESS_COMPLEX (G-SI)",
             "LIGHT_INDUSTRIES (G-GI)",
@@ -7187,7 +7186,7 @@
           "plotUse": "INDUSTRIAL- (I)",
           "code": "INDUSTRIAL- (I)",
           "subUses": [
-            "FLY_ASH_PRODUCTS (G-GI)",
+            "FLY_ASH_PRODUCTS_UNIT (H-A1I)",
             "SERVICES (G-SI)",
             "FLOUR_MILL (G-GI)",
             "PRINTING_PRESS (NA)",
@@ -7501,7 +7500,7 @@
           "plotUse": "INDUSTRIAL- (I)",
           "code": "INDUSTRIAL- (I)",
           "subUses": [
-            "FLY_ASH_PRODUCTS (G-GI)",
+            "FLY_ASH_PRODUCTS_UNIT (H-A1I)",
             "SERVICES (G-SI)",
             "PRINTING_PRESS (NA)",
             "GENERAL_LIGHT_INDUSTRIES (G-GI)",
@@ -8040,7 +8039,7 @@
           "plotUse": "INDUSTRIAL- (I)",
           "code": "INDUSTRIAL- (I)",
           "subUses": [
-            "FLY ASH PRODUCTS (G-GI)",
+            "FLY_ASH_PRODUCTS_UNIT (H-A1I)",
             "LIGHT INDUSTRIES (G-GI)",
             "PRESS COMPLEXES (G-SI)",
             "ICE FACTORIES (G-GI)",

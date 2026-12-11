@@ -1,0 +1,108 @@
+{
+  "tenantId": "cg",
+  "moduleName": "AMALGAMATION",
+  "RoadWidthLandUseMapping": [
+    {
+      "masterPlan": [
+        "BILASPUR DEVELOPMENT PLAN MASTER PLAN"
+      ],
+      "landUseMappingData": [
+        {
+          "landUseZone": "COMMERCIAL (SPECIALIZED)",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL- (C)",
+                  "name": "COMMERCIAL- (C)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "COMMERCIAL (GENERAL)",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL- (C)",
+                  "name": "COMMERCIAL- (C)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "INDUSTRIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL- (I)",
+                  "name": "INDUSTRIAL- (I)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "PUBLIC & SEMI-PUBLIC",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "ASSEMBLY- (A)",
+                  "name": "ASSEMBLY- (A)"
+                },
+                {
+                  "code": "EDUCATIONAL- (E)",
+                  "name": "EDUCATIONAL- (E)"
+                },
+                {
+                  "code": "HEALTH- (H)",
+                  "name": "HEALTH- (H)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "TRANSPORT- (TR)",
+                  "name": "TRANSPORT- (TR)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
