@@ -48,7 +48,7 @@
       "statusCode": 60,
       "category": "APPROVAL",
       "applicationStatuses": [
-       "L2_APPROVAL", "L3_APPROVAL", "L4_APPROVAL",
+       "L2_APPROVAL", "L3_APPROVAL", "L4_APPROVAL","ESIGN_PENDING",
         "L1_REJECTION", "L2_REJECTION", "L3_REJECTION", "L4_REJECTION"
       ]
     },
