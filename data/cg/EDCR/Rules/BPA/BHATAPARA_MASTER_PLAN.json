@@ -49707,14 +49707,14 @@
 					},
 					"plantationArea": {
 						"mandatory": true,
-						"type": "SLAB",
+						"type": "SIMPLE",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": 0.0
 					},
 					"amenitiesArea": {
 						"mandatory": true,
-						"type": "SIMPLE",
+						"type": "SLAB",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": [
@@ -51033,14 +51033,14 @@
 					},
 					"plantationArea": {
 						"mandatory": true,
-						"type": "SLAB",
+						"type": "SIMPLE",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": 0.0
 					},
 					"amenitiesArea": {
 						"mandatory": true,
-						"type": "SIMPLE",
+						"type": "SLAB",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": [
@@ -52359,14 +52359,14 @@
 					},
 					"plantationArea": {
 						"mandatory": true,
-						"type": "SLAB",
+						"type": "SIMPLE",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": 0.0
 					},
 					"amenitiesArea": {
 						"mandatory": true,
-						"type": "SIMPLE",
+						"type": "SLAB",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": [
@@ -53685,14 +53685,14 @@
 					},
 					"plantationArea": {
 						"mandatory": true,
-						"type": "SLAB",
+						"type": "SIMPLE",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": 0.0
 					},
 					"amenitiesArea": {
 						"mandatory": true,
-						"type": "SIMPLE",
+						"type": "SLAB",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": [
@@ -55011,14 +55011,14 @@
 					},
 					"plantationArea": {
 						"mandatory": true,
-						"type": "SLAB",
+						"type": "SIMPLE",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": 0.0
 					},
 					"amenitiesArea": {
 						"mandatory": true,
-						"type": "SIMPLE",
+						"type": "SLAB",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": [
@@ -56337,14 +56337,14 @@
 					},
 					"plantationArea": {
 						"mandatory": true,
-						"type": "SLAB",
+						"type": "SIMPLE",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": 0.0
 					},
 					"amenitiesArea": {
 						"mandatory": true,
-						"type": "SIMPLE",
+						"type": "SLAB",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": [
@@ -57663,14 +57663,14 @@
 					},
 					"plantationArea": {
 						"mandatory": true,
-						"type": "SLAB",
+						"type": "SIMPLE",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": 0.0
 					},
 					"amenitiesArea": {
 						"mandatory": true,
-						"type": "SIMPLE",
+						"type": "SLAB",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": [
@@ -58949,7 +58949,7 @@
 					},
 					"plantationArea": {
 						"mandatory": true,
-						"type": "SLAB",
+						"type": "SIMPLE",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": 0.0
@@ -61775,14 +61775,14 @@
 					},
 					"plantationArea": {
 						"mandatory": true,
-						"type": "SLAB",
+						"type": "SIMPLE",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": 0.0
 					},
 					"amenitiesArea": {
 						"mandatory": true,
-						"type": "SIMPLE",
+						"type": "SLAB",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": [
@@ -63061,7 +63061,7 @@
 					},
 					"plantationArea": {
 						"mandatory": true,
-						"type": "SLAB",
+						"type": "SIMPLE",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": 0.0
@@ -65887,14 +65887,14 @@
 					},
 					"plantationArea": {
 						"mandatory": true,
-						"type": "SLAB",
+						"type": "SIMPLE",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": 0.0
 					},
 					"amenitiesArea": {
 						"mandatory": true,
-						"type": "SIMPLE",
+						"type": "SLAB",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": [
@@ -73948,7 +73948,7 @@
 					},
 					"plantationArea": {
 						"mandatory": true,
-						"type": "SLAB",
+						"type": "SIMPLE",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": 0.0
@@ -75229,7 +75229,7 @@
 					},
 					"plantationArea": {
 						"mandatory": true,
-						"type": "SLAB",
+						"type": "SIMPLE",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": 0.0
