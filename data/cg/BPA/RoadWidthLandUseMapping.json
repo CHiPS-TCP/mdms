@@ -20380,6 +20380,10 @@
                   {
                     "code": "Commercial-3 (C3)",
                     "name": "Commercial-3 (C3)"
+                  },
+                  {
+                    "code": "Commercial Plotting (C)",
+                    "name": "Commercial Plotting (C)"
                   }
                 ]
               }
@@ -21572,6 +21576,10 @@
                   {
                     "code": "Commercial-3 (C3)",
                     "name": "Commercial-3 (C3)"
+                  },
+                  {
+                    "code": "Commercial Plotting (C)",
+                    "name": "Commercial Plotting (C)"
                   }
                 ]
               }

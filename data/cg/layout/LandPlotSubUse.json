@@ -2491,6 +2491,13 @@
           ]
         },
         {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
           "plotUse": "SOCIAL_ESTABLISHMENT",
           "code": "Service Establishment (SE)",
           "subUses": [
@@ -2804,6 +2811,13 @@
             "STOCKYARDS (F-SWG)",
             "SPECIALIZED_MARKETS (F-C3)",
             "SLAUGHTERHOUSE (G-HI)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
           ]
         },
         {
