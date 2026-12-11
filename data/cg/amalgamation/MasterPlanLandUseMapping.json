@@ -1,0 +1,33 @@
+{
+    "tenantId": "cg",
+    "moduleName": "AMALGAMATION",
+    "MasterPlanLandUseMapping": [
+        {
+            "masterPlan": [
+                "BILASPUR DEVELOPMENT PLAN MASTER PLAN"
+            ],
+            "landUseZone": [
+                {
+                    "code": "COMMERCIAL (SPECIALIZED)",
+                    "name": "COMMERCIAL (SPECIALIZED)"
+                },
+                {
+                    "code": "COMMERCIAL (GENERAL)",
+                    "name": "COMMERCIAL (GENERAL)"
+                },
+                {
+                    "code": "INDUSTRIAL",
+                    "name": "INDUSTRIAL"
+                },
+                {
+                    "code": "PUBLIC & SEMI-PUBLIC",
+                    "name": "PUBLIC & SEMI-PUBLIC"
+                },
+                {
+                    "code": "RESIDENTIAL",
+                    "name": "RESIDENTIAL"
+                }
+            ]
+        }
+    ]
+}
