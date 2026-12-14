@@ -1,0 +1,86 @@
+{
+  "tenantId": "cg",
+  "moduleName": "DEMOLITION",
+  "DemolitionDocuments": [
+    {
+      "code": "OWNER.LAND_OWNERSHIP_DOCUMENTS",
+      "documentType": "OWNER",
+      "required": true,
+      "active": true,
+      "description": "OWNER.LAND_OWNERSHIP_DOCUMENTS_DESCRIPTION",
+      "order": 1
+    },
+    {
+      "code": "OWNER.B1_KHASRA",
+      "documentType": "OWNER",
+      "required": true,
+      "active": true,
+      "description": "OWNER.B1_KHASRA_DESCRIPTION",
+      "order": 2
+    },
+    {
+      "code": "OWNER.KHASRA_MAP",
+      "documentType": "OWNER",
+      "required": true,
+      "active": true,
+      "description": "OWNER.KHASRA_MAP_DESCRIPTION",
+      "order": 3
+    },
+    {
+      "code": "OWNER.DRAWING_KEY_SITE_LAYOUT_BUILDING_SERVICE_PLAN",
+      "documentType": "OWNER",
+      "required": true,
+      "active": true,
+      "description": "OWNER.DRAWING_KEY_SITE_LAYOUT_BUILDING_SERVICE_PLAN_DESCRIPTION",
+      "order": 4
+    },
+    {
+      "code": "OWNER.OWNERS_AFFIDAVIT",
+      "documentType": "OWNER",
+      "required": true,
+      "active": true,
+      "description": "OWNER.OWNERS_AFFIDAVIT_DESCRIPTION",
+      "order": 5
+    },
+    {
+      "code": "OWNER.SITEPHOTOGRAPHONE",
+      "documentType": "OWNER",
+      "required": true,
+      "active": true,
+      "description": "OWNER.SITEPHOTOGRAPHONE.SITEPHOTOGRAPHONE_DESCRIPTION",
+      "order": 6
+    },
+    {
+      "code": "OWNER.SITEPHOTOGRAPHTWO",
+      "documentType": "OWNER",
+      "required": true,
+      "active": true,
+      "description": "OWNER.SITEPHOTOGRAPHTWO.SITEPHOTOGRAPHTWO_DESCRIPTION",
+      "order": 7
+    },
+    {
+      "code": "OWNER.SITEPHOTOGRAPHTHREE",
+      "documentType": "OWNER",
+      "required": true,
+      "active": true,
+      "description": "OWNER.SITEPHOTOGRAPHTHREE.SITEPHOTOGRAPHTHREE_DESCRIPTION",
+      "order": 8
+    },
+    {
+      "code": "OWNER.SITEPHOTOGRAPHFOUR",
+      "documentType": "OWNER",
+      "required": true,
+      "active": true,
+      "description": "OWNER.SITEPHOTOGRAPHFOUR.SITEPHOTOGRAPHFOUR_DESCRIPTION",
+      "order": 9
+    },
+    {
+      "code": "OWNER.ADDITIONAL_DOCUMENTS",
+      "documentType": "OWNER",
+      "required": false,
+      "active": true,
+      "description": "OWNER.ADDITIONAL_DOCUMENTS_DESCRIPTION",
+      "order": 10
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "tenantId": "cg",
+  "moduleName": "DEMOLITION",
+  "CheckList": [
+    {
+      "applicationType": "DEMOLITION_PLAN_SCRUTINY",
+      "ServiceType": "NEW_CONSTRUCTION",
+      "RiskType": "LOW",
+      "WFState": "L2_VERIFICATION",
+      "questions": [
+        {
+          "question": "IS_GAS_CONNECTION_AVAILABLE",
+          "fieldType": "YES/NO",
+          "autoFetch": false,
+          "active": true,
+          "status": true,
+          "remarks": true,
+          "required": true
+        },
+        {
+          "question": "IS_SEWERAGE_CONNECTION_AVAILABLE",
+          "fieldType": "YES/NO",
+          "autoFetch": false,
+          "active": true,
+          "status": true,
+          "remarks": true,
+          "required": true
+        },
+        {
+          "question": "IS_DRAINAGE_CONNECTION_AVAILABLE",
+          "fieldType": "YES/NO",
+          "autoFetch": false,
+          "active": true,
+          "status": true,
+          "remarks": true,
+          "required": true
+        },
+        {
+          "question": "IS_WATER_CONNECTION_AVAILABLE",
+          "fieldType": "YES/NO",
+          "autoFetch": false,
+          "active": true,
+          "status": true,
+          "remarks": true,
+          "required": true
+        },
+        {
+          "question": "IS_ELECTRICITY_CONNECTION_AVAILABLE",
+          "fieldType": "YES/NO",
+          "autoFetch": false,
+          "active": true,
+          "status": true,
+          "remarks": true,
+          "required": true
+        }
+      ]
+    }
+  ]
+}
