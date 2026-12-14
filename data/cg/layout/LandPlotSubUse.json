@@ -4520,7 +4520,8 @@
             "CONVENIENCE_SHOPS (F-C1)",
             "GAS_GODOWN (F-SWG)",
             "RADIO_STATION (C-I)",
-            "FREIGHT_FORWARDING_OPERATIONS (F-C3)"
+            "FREIGHT_FORWARDING_OPERATIONS (F-C3)",
+            "FLY_ASH-RELATED_PRODUCTION (H-A1I)"
           ]
         },
         {
@@ -4547,7 +4548,6 @@
           "code": "PUBLIC AMENITIES- (PA)",
           "subUses": [
             "FARM_HOUSE (A-FH)",
-            "FLY_ASH-RELATED_PRODUCTION (H-A1I)",
             "FUEL_STORAGE (G-S)",
             "GAS_REFILLING_CENTRE (G-S)",
             "GRAVEYARD (NA)",
@@ -4960,7 +4960,8 @@
             "WHOLESALE_MARKET (F-C3)",
             "RED_CATEGORY_INDUSTRY (G-PHI)",
             "LOCAL_COMMERCIAL_CENTRE (F-C2)",
-            "WAREHOUSE (F-SWG)"
+            "WAREHOUSE (F-SWG)",
+            "FLY_ASH-RELATED_PRODUCTION (H-A1I)"
           ]
         },
         {
@@ -5084,7 +5085,6 @@
           "code": "TRANSPORT- (TR)",
           "subUses": [
             "BIODIESEL_PRODUCTION (G-GI)",
-            "FLY_ASH-RELATED_PRODUCTION (H-A1I)",
             "METEOROLOGICAL_OFFICE_&_OBSERVATORY (NA)",
             "MOTEL (I-M)",
             "BUS_STOPSTAND (D-BT)",
