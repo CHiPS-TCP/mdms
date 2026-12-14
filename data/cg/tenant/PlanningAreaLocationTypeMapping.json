@@ -1572,8 +1572,8 @@
       ]
     },
     {
-      "code": "NAYA_RAIPUR_MASTER_PLAN",
-      "name": "Naya Raipur Master Plan",
+      "code": "NAVA_RAIPUR_MASTER_PLAN",
+      "name": "Nava Raipur Master Plan",
       "isMasterPlan": true,
       "active": true,
       "locationTypes": [
