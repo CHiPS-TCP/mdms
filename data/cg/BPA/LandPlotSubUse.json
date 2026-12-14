@@ -322,6 +322,27 @@
             "CAPACITIVE_POWER_PLANT (H-A2I)",
             "FARM_EQUIPMENT_REPAIR/SALE (H-A2C)"
           ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
+          ]
         }
       ]
     },
@@ -547,12 +568,12 @@
           "plotUse": "RESIDENTIAL (R)",
           "code": "RESIDENTIAL (R)",
           "subUses": [
-            "RESIDENTIAL - GROUP HOUSING (A-GH)",
+            "RESIDENTIAL - GROUP HOUSING (A-AF)",
             "GUEST HOUSE",
             "HOSTEL AND BOARDING HOUSES",
             "INTEGRATED TOWNSHIP",
             "NIGHT SHELTER",
-            "RESIDENTIAL - GROUP HOUSING",
+            "RESIDENTIAL - GROUP HOUSING (A-AF)",
             "CUSTOMARY HOME OCCUPATION",
             "RESIDENTIAL - PLOTTED",
             "FARMHOUSE",
@@ -569,6 +590,27 @@
             "IT OFFICES (S-SAS)",
             "INFORMATION TECHNOLOGY PARK",
             "IT OFFICES"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
           ]
         }
       ]
@@ -871,6 +913,27 @@
             "FAIRGROUND (S-ECFG)",
             "PANDALS (S-ECFG)"
           ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
+          ]
         }
       ]
     },
@@ -1171,6 +1234,27 @@
             "EXHIBITIONS (S-ECFG)",
             "FAIRGROUND (S-ECFG)",
             "PANDALS (S-ECFG)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
           ]
         }
       ]
@@ -1489,6 +1573,27 @@
             "FAIRGROUNDS (S-ECFG)",
             "PANDALS (S-ECFG)"
           ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
+          ]
         }
       ]
     },
@@ -1789,6 +1894,27 @@
             "EXHIBITIONS (S-ECFG)",
             "FAIRGROUND (S-ECFG)",
             "PANDALS (S-ECFG)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
           ]
         }
       ]
@@ -2107,6 +2233,27 @@
             "FAIRGROUNDS (S-ECFG)",
             "PANDALS (S-ECFG)"
           ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
+          ]
         }
       ]
     },
@@ -2414,6 +2561,27 @@
             "EXHIBITIONS (S-ECFG)",
             "FAIRGROUND (S-ECFG)",
             "PANDALS (S-ECFG)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
           ]
         }
       ]
@@ -2738,6 +2906,20 @@
             "FAIRGROUND (S-ECFG)",
             "PANDALS (S-ECFG)"
           ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
+          ]
         }
       ]
     },
@@ -3061,6 +3243,20 @@
             "FAIRGROUND (S-ECFG)",
             "PANDALS (S-ECFG)"
           ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
+          ]
         }
       ]
     },
@@ -3376,6 +3572,27 @@
             "EXHIBITIONS (S-ECFG)",
             "FAIRGROUND (S-ECFG)",
             "PANDALS (S-ECFG)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
           ]
         }
       ]
@@ -3693,6 +3910,27 @@
             "EXHIBITIONS (S-ECFG)",
             "FAIRGROUND (S-ECFG)",
             "PANDALS (S-ECFG)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
           ]
         }
       ]
@@ -4350,6 +4588,27 @@
           "subUses": [
             "FAIRGROUND (S-ECFG)"
           ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
+          ]
         }
       ]
     },
@@ -4797,6 +5056,27 @@
             "PUBLIC_LIBRARY (C-I)",
             "SECONDARY_SCHOOL (B-E2)"
           ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
+          ]
         }
       ]
     },
@@ -5205,6 +5485,27 @@
             "DISPENSARY (C-H1)",
             "COLLEGE (B-E3)"
           ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
+          ]
         }
       ]
     },
@@ -5523,6 +5824,27 @@
           "subUses": [
             "MINING_AND_QUARRYING (H-A2I)"
           ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
+          ]
         }
       ]
     },
@@ -5746,6 +6068,27 @@
           "code": "TEMPORARY USE (TU)",
           "subUses": [
             "FAIRGROUNDS (S-ECFG)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
           ]
         }
       ]
@@ -5987,6 +6330,20 @@
           "subUses": [
             "COMMERCIAL_PLOTTING (F-C)"
           ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
+          ]
         }
       ]
     },
@@ -6220,6 +6577,27 @@
             "SAW_MILLS (H-A2C)",
             "STUD_FARMS (H-A1C)"
           ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
+          ]
         }
       ]
     },
@@ -6447,6 +6825,27 @@
             "SEED_STORAGE (F-SWG)",
             "SAW_MILLS (H-A2C)",
             "STUD_FARMS (H-A1C)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
           ]
         }
       ]
@@ -6764,6 +7163,27 @@
             "MINING (H-A2I)",
             "POULTRY (H-A2C)"
           ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
+          ]
         }
       ]
     },
@@ -6986,6 +7406,27 @@
             "FERTILIZER_STORAGE_CENTERS (F-SWG,   G-W)",
             "SEED_STORAGE_CENTERS (F-SWG)",
             "STUD_FARMS (H-A1C)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
           ]
         }
       ]
@@ -7307,6 +7748,27 @@
             "WATER_RESOURCES (NA)",
             "WATER_FACILITY (NA)"
           ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
+          ]
         }
       ]
     },
@@ -7611,6 +8073,27 @@
             "POULTRY (H-A2C)",
             "SEED_STORAGE_CENTER (F-SWG, G-W)"
           ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
+          ]
         }
       ]
     },
@@ -7848,6 +8331,27 @@
             "MINING (H-A2I)",
             "POULTRY (H-A2C)",
             "SEED STORAGE (F-SWG, G-W)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
           ]
         }
       ]
@@ -8142,6 +8646,27 @@
             "POULTRY (H-A2C)",
             "SEED STORAGE (F-SWG, G-W)",
             "STUD FARMS (H-A1C)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
           ]
         }
       ]
@@ -8450,6 +8975,27 @@
             "EXHIBITIONS (S-ECFG)",
             "FAIRGROUND (S-ECFG)",
             "PANDALS (S-ECFG)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL_PLOTTING",
+          "code": "Commercial Plotting (C)",
+          "subUses": [
+            "COMMERCIAL_PLOTTING (F-C)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL_PLOTTING",
+          "code": "Industrial Plotting (I)",
+          "subUses": [
+            "INDUSTRIAL_PLOTTING (G-IP)"
           ]
         }
       ]
@@ -9022,7 +9568,7 @@
             "BRICK_FARMER_TRAINING_CENTERS (NA)",
             "MILK_PROCESSING_PLANTS (NA)",
             "MILK_CHILLING_CENTERS (NA)",
-            "FLY_ASH_RELATED_PRODUCTION (G-PHI)",
+            "FLY_ASH-RELATED_PRODUCTION (H-A1I)",
             "OPEN_DEPOTS (NA)",
             "BIOETHANOL_GRAIN_BASED_CO_CAPTIVE_POWER_PLANTS (NA)",
             "SOLAR_PLANT (NA)",
@@ -9045,6 +9591,13 @@
           "code": "Industrial Plotting (I)",
           "subUses": [
             "INDUSTRIAL_PLOTTING (G-IP)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL_PLOTTING",
+          "code": "Residential Plotting (R)",
+          "subUses": [
+            "RESIDENTIAL_PLOTTING (A-RP)"
           ]
         }
       ]
