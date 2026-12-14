@@ -547,7 +547,7 @@
           "plotUse": "RESIDENTIAL (R)",
           "code": "RESIDENTIAL (R)",
           "subUses": [
-            "RESIDENTIAL - GROUP HOUSING (NA)",
+            "RESIDENTIAL - GROUP HOUSING (A-GH)",
             "GUEST HOUSE",
             "HOSTEL AND BOARDING HOUSES",
             "INTEGRATED TOWNSHIP",

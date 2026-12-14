@@ -934,6 +934,12 @@
       "groupId": "032"
     },
     {
+      "code": "PLINTH_L4_VERIFIER",
+      "name": "PLINTH_L4_VERIFIER",
+      "description": "OBPAS PLINTH workflow Approver",
+      "groupId": "032"
+    },
+    {
       "code": "OCC_MORE_L1_VERIFIER",
       "name": "OCC_MORE_L1_VERIFIER",
       "description": "OBPAS OCC_MORE workflow Approver",
