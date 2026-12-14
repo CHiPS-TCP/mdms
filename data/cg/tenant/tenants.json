@@ -91,7 +91,7 @@
         "regionCode": "CG",
         "municipalityName": "Ambikapur Municipal Corporation",
         "municipalityNameHindi": "क्षेत्रीय कार्यालय अंबिकापुर",
-        "officerDesigHindi": "कार्यपालन अभियंता",
+        "officerDesigHindi": "उप संचालक",
         "officerDesig": "Executive Officer",
         "ddrName": "Ambikapur",
         "pwssb": false,
@@ -101,11 +101,11 @@
         "headerLine3": " ",
         "headerLine4": "Deputy Director of Town & Country Planning, Ambikapur Regional-C.G."
       },
-      "address": "Old Employment Office, Ring Road, Namanakala, Ambikapur (C.G.)",
+      "address": "Kanya Parisar Marg, Namnakala, Ring Road No. 01 Ambikapur, Distt-Surguja (C.G.)",
       "contactNumber": "0774-2220156",
       "PGRMasterContact": null,
       "fax": null,
-      "addressHindi": "पुराना रोजगार कार्यालय, रिंग रोड, नमनाकला, अंबिकापुर (छ. ग.)"
+      "addressHindi": "कन्या परिसर मार्ग, नमनाकला, रिंग रोड़ नं.-01, अम्बिकापुर, जिला-सरगुजा (छ.ग.)"
     },
     {
       "code": "cg.ambikapurmc",
