@@ -115,6 +115,7 @@
             "DHARMSHALA (A-DNS)",
             "GROUP_HOUSING (A-AF)",
             "HOSTEL (A-H)",
+            "RESIDENCE (A-R)",
             "RESIDENTIAL_CUM_WORKPLACE (A-R)",
             "SHELTER_HOME (A-DNS)"
           ]
