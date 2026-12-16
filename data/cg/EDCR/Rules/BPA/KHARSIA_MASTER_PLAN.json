@@ -33874,7 +33874,7 @@
 						"valueType": "OBJECT",
 						"value": [
 							{
-								"divideBy": 50,
+								"divideBy": 125,
 								"min": 0
 							}
 						]
@@ -35379,7 +35379,7 @@
 						"valueType": "OBJECT",
 						"value": [
 							{
-								"divideBy": 50,
+								"divideBy": 125,
 								"min": 0
 							}
 						]
@@ -36884,7 +36884,7 @@
 						"valueType": "OBJECT",
 						"value": [
 							{
-								"divideBy": 50,
+								"divideBy": 125,
 								"min": 0
 							}
 						]
