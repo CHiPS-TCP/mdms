@@ -357,7 +357,9 @@
           "name": "Gariyaband",
           "active": true,
           "districtCode": 51,
-          "districtId": 20
+          "districtId": 20,
+          "ddoCode": "1132001",
+          "officeAddress": "JOINT DIRECTOR TOWN AND COUNTRY PLANNING RAIPUR"
         }
       ]
     },
