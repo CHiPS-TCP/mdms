@@ -28,10 +28,6 @@
               "name": "Tikaitganj"
             },
             {
-              "code": "DIPATOLI",
-              "name": "Dipatoli"
-            },
-            {
               "code": "BAGHIMA",
               "name": "Baghima"
             },
@@ -46,10 +42,6 @@
             {
               "code": "DASDUMARTOLI",
               "name": "Dasdumartoli"
-            },
-            {
-              "code": "NAWATOLI",
-              "name": "Nawatoli"
             },
             {
               "code": "SARUDIH",
@@ -70,10 +62,6 @@
             {
               "code": "BAMHANIDAND",
               "name": "Bamhanidand"
-            },
-            {
-              "code": "BHABHARI",
-              "name": "Bhabhari"
             }
           ]
         },
@@ -84,10 +72,6 @@
             {
               "code": "BHATTIKONA",
               "name": "Bhattikona"
-            },
-            {
-              "code": "DOOMARTOLI",
-              "name": "Doomartoli"
             },
             {
               "code": "BAGICHA",
@@ -158,6 +142,14 @@
             {
               "code": "PANDRIPANI",
               "name": "Pandripani"
+            },
+            {
+              "code": "DIPATOLI",
+              "name": "Dipatoli"
+            },
+            {
+              "code": "DOOMARTOLI",
+              "name": "Doomartoli"
             }
           ]
         },
@@ -186,18 +178,6 @@
               "name": "Bandhiyakhar"
             },
             {
-              "code": "KUMHEKELA",
-              "name": "Kumhekela"
-            },
-            {
-              "code": "MADANPUR",
-              "name": "Madanpur"
-            },
-            {
-              "code": "INJKO",
-              "name": "Injko"
-            },
-            {
               "code": "GODHIKALA",
               "name": "Godhikala"
             },
@@ -206,9 +186,23 @@
               "name": "Patrapali"
             },
             {
-              "code": "PAKARGAON_DUDUNGJOR",
-              "name": "Pakargaon-Dudungjor"
+              "code": "KUMEKELA",
+              "name": "Kumekela"
             },
+            {
+              "code": "MADANPUR_INJKO",
+              "name": "Madanpur Injko"
+            },
+            {
+              "code": "PAKARGAON",
+              "name": "Pakargaon"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "BAGBAHAR",
+          "tehsilName": "Bagbahar",
+          "villages": [
             {
               "code": "KOTBA",
               "name": "Kotba"
@@ -222,10 +216,6 @@
               "name": "Madhuban"
             },
             {
-              "code": "DONGADARHA",
-              "name": "Dongadarha"
-            },
-            {
               "code": "ROKBAHAR",
               "name": "Rokbahar"
             },
@@ -236,6 +226,30 @@
             {
               "code": "GOLIYAGADH",
               "name": "Goliyagadh"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "FARSABAHAR",
+          "tehsilName": "Farsabahar",
+          "villages": [
+            {
+              "code": "DONGADARHA",
+              "name": "Dongadarha"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "MANORA",
+          "tehsilName": "Manora",
+          "villages": [
+            {
+              "code": "NAWATOLI",
+              "name": "Nawatoli"
+            },
+            {
+              "code": "BHABHARI",
+              "name": "Bhabhari"
             }
           ]
         }
@@ -391,24 +405,12 @@
               "name": "Raipura"
             },
             {
-              "code": "RANWABHATHA",
-              "name": "Ranwabhatha"
-            },
-            {
               "code": "URKURA",
               "name": "Urkura"
             },
             {
               "code": "JORA",
               "name": "Jora"
-            },
-            {
-              "code": "BIRGAON",
-              "name": "Birgaon"
-            },
-            {
-              "code": "SARORA",
-              "name": "Sarora"
             },
             {
               "code": "DUMRATARAI",
@@ -431,20 +433,629 @@
               "name": "Saddu"
             },
             {
-              "code": "PARSULDIH",
-              "name": "Parsuldih"
+              "code": "PIRDA",
+              "name": "Pirda"
+            },
+            {
+              "code": "TULSI",
+              "name": "Tulsi"
+            },
+            {
+              "code": "KATHATHIH",
+              "name": "Kathathih"
+            },
+            {
+              "code": "KANDUL",
+              "name": "Kandul"
+            },
+            {
+              "code": "SEJBAHAR",
+              "name": "Sejbahar"
+            },
+            {
+              "code": "DATRENGA",
+              "name": "Datrenga"
+            },
+            {
+              "code": "DOMA",
+              "name": "Doma"
+            },
+            {
+              "code": "MUJGAHAN",
+              "name": "Mujgahan"
+            },
+            {
+              "code": "BORIYAKALA",
+              "name": "Boriyakala"
+            },
+            {
+              "code": "DHANELI",
+              "name": "Dhaneli"
+            },
+            {
+              "code": "BHATGAON",
+              "name": "Bhatgaon"
+            },
+            {
+              "code": "SAKARI_3",
+              "name": "Sakari-3"
+            },
+            {
+              "code": "SERIKHEDI",
+              "name": "Serikhedi"
+            },
+            {
+              "code": "NAKATI",
+              "name": "Nakati"
+            },
+            {
+              "code": "TEMRI",
+              "name": "Temri"
+            },
+            {
+              "code": "DHARAMPURA",
+              "name": "Dharampura"
+            },
+            {
+              "code": "BANARASI",
+              "name": "Banarasi"
+            },
+            {
+              "code": "MANA",
+              "name": "Mana"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "ARANG",
+          "tehsilName": "Arang",
+          "villages": [
+            {
+              "code": "AMETHI",
+              "name": "Amethi"
+            },
+            {
+              "code": "KHAMTARAI",
+              "name": "Khamtarai"
+            },
+            {
+              "code": "KALAI",
+              "name": "Kalai"
+            },
+            {
+              "code": "BENIDIH",
+              "name": "Benidih"
+            },
+            {
+              "code": "RATAKAT",
+              "name": "Ratakat"
+            },
+            {
+              "code": "PARAGAON",
+              "name": "Paragaon"
+            },
+            {
+              "code": "BAIHAR",
+              "name": "Baihar"
+            },
+            {
+              "code": "GHUMRABHATHA",
+              "name": "Ghumrabhatha"
+            },
+            {
+              "code": "RASNI",
+              "name": "Rasni"
+            },
+            {
+              "code": "BODRA",
+              "name": "Bodra"
+            },
+            {
+              "code": "LAKHOLI",
+              "name": "Lakholi"
+            },
+            {
+              "code": "BORID",
+              "name": "Borid"
+            },
+            {
+              "code": "ODKA",
+              "name": "Odka"
+            },
+            {
+              "code": "AKOLIKHURD_2",
+              "name": "Akolikhurd-2"
+            },
+            {
+              "code": "PANTHI",
+              "name": "Panthi"
+            },
+            {
+              "code": "NISADA",
+              "name": "Nisada"
+            },
+            {
+              "code": "ARANG",
+              "name": "Arang"
+            },
+            {
+              "code": "SEMARIA",
+              "name": "Semaria"
+            },
+            {
+              "code": "KHAPRI_AKOLIDIH",
+              "name": "Khapri (Akolidih)"
+            },
+            {
+              "code": "BHAISMUDA",
+              "name": "Bhaismuda"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "ABHANPUR",
+          "tehsilName": "Abhanpur",
+          "villages": [
+            {
+              "code": "ABHANPUR_TOWN_A",
+              "name": "Abhanpur Town (A)"
+            },
+            {
+              "code": "BIRODA",
+              "name": "Biroda"
+            },
+            {
+              "code": "BAKATRA",
+              "name": "Bakatra"
+            },
+            {
+              "code": "GIRHOLA",
+              "name": "Girhola"
+            },
+            {
+              "code": "BELBHATHA",
+              "name": "Belbhatha"
+            },
+            {
+              "code": "THELKABANDHA",
+              "name": "Thelkabandha"
+            },
+            {
+              "code": "TOKARO",
+              "name": "Tokaro"
+            },
+            {
+              "code": "GATAPARA",
+              "name": "Gatapara"
+            },
+            {
+              "code": "NAYAKBANDHA",
+              "name": "Nayakbandha"
+            },
+            {
+              "code": "SAATPARA",
+              "name": "Saatpara"
+            },
+            {
+              "code": "GOTIYARDIH",
+              "name": "Gotiyardih"
+            },
+            {
+              "code": "AMNER",
+              "name": "Amner"
+            },
+            {
+              "code": "URLA",
+              "name": "Urla"
+            },
+            {
+              "code": "JHANKI",
+              "name": "Jhanki"
+            },
+            {
+              "code": "BENDRI",
+              "name": "Bendri"
+            },
+            {
+              "code": "PARASATTI",
+              "name": "Parasatti"
+            },
+            {
+              "code": "NIMORA",
+              "name": "Nimora"
+            },
+            {
+              "code": "UPARVAH",
+              "name": "Uparvah"
+            },
+            {
+              "code": "TOOTA",
+              "name": "Toota"
+            },
+            {
+              "code": "KENDRI",
+              "name": "Kendri"
+            },
+            {
+              "code": "KHANDWA",
+              "name": "Khandwa"
+            },
+            {
+              "code": "BHELWADIH",
+              "name": "Bhelwadih"
+            },
+            {
+              "code": "PACHEDA",
+              "name": "Pacheda"
+            },
+            {
+              "code": "DHUSERA",
+              "name": "Dhusera"
+            },
+            {
+              "code": "KHILORA",
+              "name": "Khilora"
+            },
+            {
+              "code": "SEONI",
+              "name": "Seoni"
+            },
+            {
+              "code": "SINGARBHATTA",
+              "name": "Singarbhatta"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "TILDA",
+          "tehsilName": "Tilda",
+          "villages": [
+            {
+              "code": "KHAPRIKALAN",
+              "name": "Khaprikalan"
+            },
+            {
+              "code": "BAHESAR",
+              "name": "Bahesar"
+            },
+            {
+              "code": "KOHKA",
+              "name": "Kohka"
+            },
+            {
+              "code": "KUNDRU",
+              "name": "Kundru"
+            },
+            {
+              "code": "BHURSUDA",
+              "name": "Bhursuda"
+            },
+            {
+              "code": "BILADI",
+              "name": "Biladi"
+            },
+            {
+              "code": "SIRVE",
+              "name": "Sirve"
+            },
+            {
+              "code": "SINODHA",
+              "name": "Sinodha"
+            },
+            {
+              "code": "TILDA",
+              "name": "Tilda"
+            },
+            {
+              "code": "PARSADA",
+              "name": "Parsada"
+            },
+            {
+              "code": "SASAHOLI",
+              "name": "Sasaholi"
+            },
+            {
+              "code": "TULSI",
+              "name": "Tulsi"
+            },
+            {
+              "code": "JOTA",
+              "name": "Jota"
+            },
+            {
+              "code": "NEVRA",
+              "name": "Nevra"
+            },
+            {
+              "code": "TANDWA",
+              "name": "Tandwa"
+            },
+            {
+              "code": "TARPONGI",
+              "name": "Tarpongi"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "MANDIR_HASUAD",
+          "tehsilName": "Mandir Hasuad",
+          "villages": [
+            {
+              "code": "PACHEDA",
+              "name": "Pacheda"
+            },
+            {
+              "code": "CHANDKHURI",
+              "name": "Chandkhuri"
+            },
+            {
+              "code": "NAGPURA",
+              "name": "Nagpura"
+            },
+            {
+              "code": "SAKARI",
+              "name": "Sakari"
+            },
+            {
+              "code": "BADGAON",
+              "name": "Badgaon"
+            },
+            {
+              "code": "MUNGESAR",
+              "name": "Mungesar"
+            },
+            {
+              "code": "MUNGI",
+              "name": "Mungi"
+            },
+            {
+              "code": "NARDAHA",
+              "name": "Nardaha"
+            },
+            {
+              "code": "DHANSULI",
+              "name": "Dhansuli"
+            },
+            {
+              "code": "BAHNAKADI",
+              "name": "Bahnakadi"
+            },
+            {
+              "code": "MURETHI",
+              "name": "Murethi"
+            },
+            {
+              "code": "JUGESAR",
+              "name": "Jugesar"
+            },
+            {
+              "code": "KUTESAR",
+              "name": "Kutesar"
+            },
+            {
+              "code": "TODGAON",
+              "name": "Todgaon"
+            },
+            {
+              "code": "KURUD",
+              "name": "Kurud"
+            },
+            {
+              "code": "SONPAIRI",
+              "name": "Sonpairi"
+            },
+            {
+              "code": "GODHI",
+              "name": "Godhi"
+            },
+            {
+              "code": "DARBA",
+              "name": "Darba"
+            },
+            {
+              "code": "BAKATRA",
+              "name": "Bakatra"
+            },
+            {
+              "code": "NAKATA",
+              "name": "Nakata"
+            },
+            {
+              "code": "KHUTERI",
+              "name": "Khuteri"
+            },
+            {
+              "code": "CHATUNA",
+              "name": "Chatuna"
+            },
+            {
+              "code": "MANDIR_HASUAD",
+              "name": "Mandir Hasuad"
+            },
+            {
+              "code": "CHICHA",
+              "name": "Chicha"
+            },
+            {
+              "code": "KAYABANDHA",
+              "name": "Kayabandha"
+            },
+            {
+              "code": "JHANJHA",
+              "name": "Jhanjha"
+            },
+            {
+              "code": "KHAPRI",
+              "name": "Khapri"
+            },
+            {
+              "code": "NAWAGAON_KHA",
+              "name": "Nawagaon (Kha)"
+            },
+            {
+              "code": "RAKHI",
+              "name": "Rakhi"
+            },
+            {
+              "code": "KUHERA",
+              "name": "Kuhera"
+            },
+            {
+              "code": "KOHARABATTA",
+              "name": "Koharabatta"
+            },
+            {
+              "code": "KOTANI",
+              "name": "Kotani"
+            },
+            {
+              "code": "TANDUL",
+              "name": "Tandul"
+            },
+            {
+              "code": "REIKO",
+              "name": "Reiko"
+            },
+            {
+              "code": "SENDH",
+              "name": "Sendh"
+            },
+            {
+              "code": "PALAUD",
+              "name": "Palaud"
+            },
+            {
+              "code": "NAWAGAON",
+              "name": "Nawagaon"
+            },
+            {
+              "code": "UMARIA",
+              "name": "Umaria"
+            },
+            {
+              "code": "PARSADA",
+              "name": "Parsada"
+            },
+            {
+              "code": "RAMCHANDI",
+              "name": "Ramchandi"
+            },
+            {
+              "code": "BARODA",
+              "name": "Baroda"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "GOBRA_NAWAPARA",
+          "tehsilName": "Gobra Nawapara",
+          "villages": [
+            {
+              "code": "KURRA",
+              "name": "Kurra"
+            },
+            {
+              "code": "TENDUA",
+              "name": "Tendua"
+            },
+            {
+              "code": "CHERIA",
+              "name": "Cheria"
+            },
+            {
+              "code": "BANJARI",
+              "name": "Banjari"
+            },
+            {
+              "code": "KHOLA",
+              "name": "Khola"
+            },
+            {
+              "code": "CHHANTA",
+              "name": "Chhanta"
+            },
+            {
+              "code": "SONESILLY",
+              "name": "Sonesilly"
+            },
+            {
+              "code": "TARRI",
+              "name": "Tarri"
+            },
+            {
+              "code": "BAGDEHI",
+              "name": "Bagdehi"
+            },
+            {
+              "code": "PARAGAON",
+              "name": "Paragaon"
+            },
+            {
+              "code": "NAWAPARA",
+              "name": "Nawapara"
+            },
+            {
+              "code": "CHAMPARAN",
+              "name": "Champaran"
+            },
+            {
+              "code": "RAMPUR_DAGANIA",
+              "name": "Rampur Dagania"
+            },
+            {
+              "code": "JAUNDI",
+              "name": "Jaundi"
+            },
+            {
+              "code": "POUTA",
+              "name": "Pouta"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "CHHURA",
+          "tehsilName": "Chhura",
+          "villages": []
+        },
+        {
+          "tehsilCode": "DHARSIWA",
+          "tehsilName": "Dharsiwa",
+          "villages": [
+            {
+              "code": "BIRGAON",
+              "name": "Birgaon"
+            },
+            {
+              "code": "SARORA",
+              "name": "Sarora"
             },
             {
               "code": "HAATBANDH",
               "name": "Haatbandh"
             },
             {
-              "code": "GOMCHI",
-              "name": "Gomchi"
-            },
-            {
               "code": "TENDUA",
               "name": "Tendua"
+            },
+            {
+              "code": "URLA",
+              "name": "Urla"
+            },
+            {
+              "code": "ACHHOLI_2",
+              "name": "Achholi-2"
+            },
+            {
+              "code": "RANWABHATHA",
+              "name": "Ranwabhatha"
+            },
+            {
+              "code": "PARSULDIH",
+              "name": "Parsuldih"
+            },
+            {
+              "code": "GOMCHI",
+              "name": "Gomchi"
             },
             {
               "code": "GUMA",
@@ -457,14 +1068,6 @@
             {
               "code": "KARA",
               "name": "Kara"
-            },
-            {
-              "code": "URLA",
-              "name": "Urla"
-            },
-            {
-              "code": "ACHHOLI_2",
-              "name": "Achholi-2"
             },
             {
               "code": "BENDRI",
@@ -607,364 +1210,50 @@
               "name": "Bhurkoni"
             },
             {
-              "code": "SEMARIA",
-              "name": "Semaria"
-            },
-            {
               "code": "BARODA",
               "name": "Baroda"
             },
             {
-              "code": "PIRDA",
-              "name": "Pirda"
+              "code": "KUNRA",
+              "name": "Kunra"
             },
             {
-              "code": "TULSI",
-              "name": "Tulsi"
+              "code": "BARTANARA",
+              "name": "Bartanara"
             },
             {
-              "code": "KATHATHIH",
-              "name": "Kathathih"
+              "code": "MURRA",
+              "name": "Murra"
             },
             {
-              "code": "KANDUL",
-              "name": "Kandul"
+              "code": "PADARBHATTA",
+              "name": "Padarbhatta"
             },
             {
-              "code": "SEJBAHAR",
-              "name": "Sejbahar"
+              "code": "AKOLI_444708",
+              "name": "Akoli"
             },
             {
-              "code": "DATRENGA",
-              "name": "Datrenga"
+              "code": "MANHORA",
+              "name": "Manhora"
             },
             {
-              "code": "DOMA",
-              "name": "Doma"
+              "code": "KUKERA",
+              "name": "Kukera"
             },
             {
-              "code": "MUJGAHAN",
-              "name": "Mujgahan"
+              "code": "KAPASADA",
+              "name": "Kapasada"
             },
             {
-              "code": "DHUSERA",
-              "name": "Dhusera"
-            },
-            {
-              "code": "KHILORA",
-              "name": "Khilora"
-            },
-            {
-              "code": "SEONI",
-              "name": "Seoni"
-            },
-            {
-              "code": "BORIYAKALA",
-              "name": "Boriyakala"
-            },
-            {
-              "code": "DHANELI",
-              "name": "Dhaneli"
-            },
-            {
-              "code": "BHATGAON",
-              "name": "Bhatgaon"
-            },
-            {
-              "code": "SAKARI_3",
-              "name": "Sakari-3"
-            },
-            {
-              "code": "SINGARBHATTA",
-              "name": "Singarbhatta"
-            },
-            {
-              "code": "SERIKHEDI",
-              "name": "Serikhedi"
-            },
-            {
-              "code": "NAKATI",
-              "name": "Nakati"
-            },
-            {
-              "code": "TEMRI",
-              "name": "Temri"
-            },
-            {
-              "code": "DHARAMPURA",
-              "name": "Dharampura"
-            },
-            {
-              "code": "BANARASI",
-              "name": "Banarasi"
-            },
-            {
-              "code": "MAN",
-              "name": "Man"
+              "code": "DEORI",
+              "name": "Deori"
             }
           ]
         },
         {
-          "tehsilCode": "ARANG",
-          "tehsilName": "Arang",
-          "villages": [
-            {
-              "code": "AMETHI",
-              "name": "Amethi"
-            },
-            {
-              "code": "KHAMTARAI",
-              "name": "Khamtarai"
-            },
-            {
-              "code": "KALAI",
-              "name": "Kalai"
-            },
-            {
-              "code": "BENIDIH",
-              "name": "Benidih"
-            },
-            {
-              "code": "RATAKAT",
-              "name": "Ratakat"
-            },
-            {
-              "code": "PARAGAON",
-              "name": "Paragaon"
-            },
-            {
-              "code": "BAIHAR",
-              "name": "Baihar"
-            },
-            {
-              "code": "GHUMRABHATHA",
-              "name": "Ghumrabhatha"
-            },
-            {
-              "code": "RASNI",
-              "name": "Rasni"
-            },
-            {
-              "code": "BODRA",
-              "name": "Bodra"
-            },
-            {
-              "code": "LAKHOLI",
-              "name": "Lakholi"
-            },
-            {
-              "code": "BORID",
-              "name": "Borid"
-            },
-            {
-              "code": "ODKA",
-              "name": "Odka"
-            },
-            {
-              "code": "AKOLIKHURD_2",
-              "name": "Akolikhurd-2"
-            },
-            {
-              "code": "PANTHI",
-              "name": "Panthi"
-            },
-            {
-              "code": "NISADA",
-              "name": "Nisada"
-            },
-            {
-              "code": "ARANG",
-              "name": "Arang"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "ABHANPUR",
-          "tehsilName": "Abhanpur",
-          "villages": [
-            {
-              "code": "ABHANPUR_TOWN_A",
-              "name": "Abhanpur Town (A)"
-            },
-            {
-              "code": "BIRODA",
-              "name": "Biroda"
-            },
-            {
-              "code": "BAKATRA",
-              "name": "Bakatra"
-            },
-            {
-              "code": "GIRHOLA",
-              "name": "Girhola"
-            },
-            {
-              "code": "BELBHATHA",
-              "name": "Belbhatha"
-            },
-            {
-              "code": "KHOLA",
-              "name": "Khola"
-            },
-            {
-              "code": "THELKABANDHA",
-              "name": "Thelkabandha"
-            },
-            {
-              "code": "TOKARO",
-              "name": "Tokaro"
-            },
-            {
-              "code": "GATAPARA",
-              "name": "Gatapara"
-            },
-            {
-              "code": "NAYAKBANDHA",
-              "name": "Nayakbandha"
-            },
-            {
-              "code": "SAATPARA",
-              "name": "Saatpara"
-            },
-            {
-              "code": "GOTIYARDIH",
-              "name": "Gotiyardih"
-            },
-            {
-              "code": "AMNER",
-              "name": "Amner"
-            },
-            {
-              "code": "URLA",
-              "name": "Urla"
-            },
-            {
-              "code": "CHAMPARAN",
-              "name": "Champaran"
-            },
-            {
-              "code": "RAMPUR_ALIAS_DAGANIA",
-              "name": "Rampur alias Dagania"
-            },
-            {
-              "code": "JAUNDI",
-              "name": "Jaundi"
-            },
-            {
-              "code": "JHANKI",
-              "name": "Jhanki"
-            },
-            {
-              "code": "BENDRI",
-              "name": "Bendri"
-            },
-            {
-              "code": "PARASATTI",
-              "name": "Parasatti"
-            },
-            {
-              "code": "NIMORA",
-              "name": "Nimora"
-            },
-            {
-              "code": "UPARVAH",
-              "name": "Uparvah"
-            },
-            {
-              "code": "TOOTA",
-              "name": "Toota"
-            },
-            {
-              "code": "KENDRI",
-              "name": "Kendri"
-            },
-            {
-              "code": "KHANDWA",
-              "name": "Khandwa"
-            },
-            {
-              "code": "BHELWADIH",
-              "name": "Bhelwadih"
-            },
-            {
-              "code": "PACHEDA",
-              "name": "Pacheda"
-            },
-            {
-              "code": "RAMCHANDI",
-              "name": "Ramchandi"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "TILDA_NEVRA",
-          "tehsilName": "Tilda-nevra",
-          "villages": [
-            {
-              "code": "KHAPRIKALAN",
-              "name": "Khaprikalan"
-            },
-            {
-              "code": "BAHESAR",
-              "name": "Bahesar"
-            },
-            {
-              "code": "KOHKA",
-              "name": "Kohka"
-            },
-            {
-              "code": "KUNDRU",
-              "name": "Kundru"
-            },
-            {
-              "code": "BHURSUDA",
-              "name": "Bhursuda"
-            },
-            {
-              "code": "BILADI",
-              "name": "Biladi"
-            },
-            {
-              "code": "SIRVE",
-              "name": "Sirve"
-            },
-            {
-              "code": "SINODHA",
-              "name": "Sinodha"
-            },
-            {
-              "code": "TILDA",
-              "name": "Tilda"
-            },
-            {
-              "code": "PARSADA",
-              "name": "Parsada"
-            },
-            {
-              "code": "SASAHOLI",
-              "name": "Sasaholi"
-            },
-            {
-              "code": "TULSI",
-              "name": "Tulsi"
-            },
-            {
-              "code": "JOTA",
-              "name": "Jota"
-            },
-            {
-              "code": "NEVRA",
-              "name": "Nevra"
-            },
-            {
-              "code": "TANDWA",
-              "name": "Tandwa"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "TILDA",
-          "tehsilName": "Tilda",
+          "tehsilCode": "KHARORA",
+          "tehsilName": "Kharora",
           "villages": [
             {
               "code": "KHARORA",
@@ -1025,286 +1314,10 @@
             {
               "code": "NAVAGAON",
               "name": "Navagaon"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "NAWAPARA",
-          "tehsilName": "Nawapara",
-          "villages": [
-            {
-              "code": "CHHANTA",
-              "name": "Chhanta"
-            },
-            {
-              "code": "SONESILLY",
-              "name": "Sonesilly"
             },
             {
               "code": "KURRA",
               "name": "Kurra"
-            },
-            {
-              "code": "TARRI",
-              "name": "Tarri"
-            },
-            {
-              "code": "BAGDEHI",
-              "name": "Bagdehi"
-            },
-            {
-              "code": "PARAGAON",
-              "name": "Paragaon"
-            },
-            {
-              "code": "NAWAPARA",
-              "name": "Nawapara"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "RAIPUR_FINGESHWAR",
-          "tehsilName": "Fingeshwar",
-          "villages": [
-            {
-              "code": "KUNRA",
-              "name": "Kunra"
-            },
-            {
-              "code": "BARTANARA",
-              "name": "Bartanara"
-            },
-            {
-              "code": "MURRA",
-              "name": "Murra"
-            },
-            {
-              "code": "PADARBHATTA",
-              "name": "Padarbhatta"
-            },
-            {
-              "code": "AKOLI",
-              "name": "Akoli"
-            },
-            {
-              "code": "MANHORA",
-              "name": "Manhora"
-            },
-            {
-              "code": "KUKERA",
-              "name": "Kukera"
-            },
-            {
-              "code": "KAPASADA",
-              "name": "Kapasada"
-            },
-            {
-              "code": "DEORI",
-              "name": "Deori"
-            },
-            {
-              "code": "BHAISMUDA",
-              "name": "Bhaismuda"
-            },
-            {
-              "code": "TARPONGI",
-              "name": "Tarpongi"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "MANDIR_HASUAD",
-          "tehsilName": "Mandir hasuad",
-          "villages": [
-            {
-              "code": "PACHEDA",
-              "name": "Pacheda"
-            },
-            {
-              "code": "CHANDKHURI",
-              "name": "Chandkhuri"
-            },
-            {
-              "code": "NAGPURA",
-              "name": "Nagpura"
-            },
-            {
-              "code": "SAKARI",
-              "name": "Sakari"
-            },
-            {
-              "code": "BADGAON",
-              "name": "Badgaon"
-            },
-            {
-              "code": "MUNGESAR",
-              "name": "Mungesar"
-            },
-            {
-              "code": "MUNGI",
-              "name": "Mungi"
-            },
-            {
-              "code": "KHAPRI_AKOLIDIH",
-              "name": "Khapri (Akolidih)"
-            },
-            {
-              "code": "NARDAHA",
-              "name": "Nardaha"
-            },
-            {
-              "code": "DHANSULI",
-              "name": "Dhansuli"
-            },
-            {
-              "code": "BAHNAKADI",
-              "name": "Bahnakadi"
-            },
-            {
-              "code": "MURETHI",
-              "name": "Murethi"
-            },
-            {
-              "code": "JUGESAR",
-              "name": "Jugesar"
-            },
-            {
-              "code": "KUTESAR",
-              "name": "Kutesar"
-            },
-            {
-              "code": "TODGAON",
-              "name": "Todgaon"
-            },
-            {
-              "code": "KURUD",
-              "name": "Kurud"
-            },
-            {
-              "code": "SONPAIRI",
-              "name": "Sonpairi"
-            },
-            {
-              "code": "GODHI",
-              "name": "Godhi"
-            },
-            {
-              "code": "DARBA",
-              "name": "Darba"
-            },
-            {
-              "code": "BAKATRA",
-              "name": "Bakatra"
-            },
-            {
-              "code": "NAKATA",
-              "name": "Nakata"
-            },
-            {
-              "code": "KHUTERI",
-              "name": "Khuteri"
-            },
-            {
-              "code": "CHATUNA",
-              "name": "Chatuna"
-            },
-            {
-              "code": "MANDIR_HASUAD",
-              "name": "Mandir hasuad"
-            },
-            {
-              "code": "CHICHA",
-              "name": "Chicha"
-            },
-            {
-              "code": "BARONDA",
-              "name": "Baronda"
-            },
-            {
-              "code": "KAYABANDHA",
-              "name": "Kayabandha"
-            },
-            {
-              "code": "JHANJHA",
-              "name": "Jhanjha"
-            },
-            {
-              "code": "KHAPRI",
-              "name": "Khapri"
-            },
-            {
-              "code": "NAWAGAON_KHA",
-              "name": "Nawagaon (Kha)"
-            },
-            {
-              "code": "RAKHI",
-              "name": "Rakhi"
-            },
-            {
-              "code": "KUHERA",
-              "name": "Kuhera"
-            },
-            {
-              "code": "KOHARABATTA",
-              "name": "Koharabatta"
-            },
-            {
-              "code": "KOTANI",
-              "name": "Kotani"
-            },
-            {
-              "code": "TANDUL",
-              "name": "Tandul"
-            },
-            {
-              "code": "REIKO",
-              "name": "Reiko"
-            },
-            {
-              "code": "SENDH",
-              "name": "Sendh"
-            },
-            {
-              "code": "PALAUD",
-              "name": "Palaud"
-            },
-            {
-              "code": "NAWAGAON",
-              "name": "Nawagaon"
-            },
-            {
-              "code": "UMARIA",
-              "name": "Umaria"
-            },
-            {
-              "code": "PARSADA",
-              "name": "Parsada"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "GOBRA_NAWAPARA",
-          "tehsilName": "Gobra nawapara",
-          "villages": [
-            {
-              "code": "KURRA",
-              "name": "Kurra"
-            },
-            {
-              "code": "TENDUA",
-              "name": "Tendua"
-            },
-            {
-              "code": "POTA",
-              "name": "Pota"
-            },
-            {
-              "code": "CHERIA",
-              "name": "Cheria"
-            },
-            {
-              "code": "BANJARI",
-              "name": "Banjari"
             }
           ]
         }
@@ -1315,56 +1328,6 @@
       "regionalOffice": "Raipur",
       "tenantId": "cg.raipur",
       "tehsils": [
-        {
-          "tehsilCode": "GARIYABAND_FINGESHWAR",
-          "tehsilName": "Fingeshwar",
-          "villages": [
-            {
-              "code": "FINGESHWAR",
-              "name": "Fingeshwar"
-            },
-            {
-              "code": "BORID",
-              "name": "Borid"
-            },
-            {
-              "code": "SARGOD",
-              "name": "Sargod"
-            },
-            {
-              "code": "PATHARRI",
-              "name": "Patharri"
-            },
-            {
-              "code": "BINAURI",
-              "name": "Binauri"
-            },
-            {
-              "code": "PURAINA",
-              "name": "Puraina"
-            },
-            {
-              "code": "MADWADIH",
-              "name": "Madwadih"
-            },
-            {
-              "code": "CHAITRA",
-              "name": "Chaitra"
-            },
-            {
-              "code": "SENDER",
-              "name": "Sender"
-            },
-            {
-              "code": "PATORA",
-              "name": "Patora"
-            },
-            {
-              "code": "PARSADAKALA",
-              "name": "Parsadakala"
-            }
-          ]
-        },
         {
           "tehsilCode": "GARIYABAND",
           "tehsilName": "Gariyaband",
@@ -1458,14 +1421,6 @@
               "name": "Rajim"
             },
             {
-              "code": "PITIBANDHA",
-              "name": "Pitibandha"
-            },
-            {
-              "code": "CHAIBEBANDHA",
-              "name": "Chaibebandha"
-            },
-            {
               "code": "KOMA",
               "name": "Koma"
             },
@@ -1480,6 +1435,64 @@
             {
               "code": "SEMHARATARA",
               "name": "Semharatara"
+            },
+            {
+              "code": "PITAIBAND",
+              "name": "Pitaiband"
+            },
+            {
+              "code": "CHAUBEBANDHA",
+              "name": "Chaubebandha"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "FINGESHWAR",
+          "tehsilName": "Fingeshwar",
+          "villages": [
+            {
+              "code": "FINGESHWAR",
+              "name": "Fingeshwar"
+            },
+            {
+              "code": "BORID",
+              "name": "Borid"
+            },
+            {
+              "code": "SARGOD",
+              "name": "Sargod"
+            },
+            {
+              "code": "PATHARRI",
+              "name": "Patharri"
+            },
+            {
+              "code": "MADWADIH",
+              "name": "Madwadih"
+            },
+            {
+              "code": "PURAINA",
+              "name": "Puraina"
+            },
+            {
+              "code": "GADHIDIHI",
+              "name": "Gadhidihi"
+            },
+            {
+              "code": "CHAITRA",
+              "name": "Chaitra"
+            },
+            {
+              "code": "SENDER",
+              "name": "Sender"
+            },
+            {
+              "code": "PATORA",
+              "name": "Patora"
+            },
+            {
+              "code": "PARSADAKALA",
+              "name": "Parsadakala"
             }
           ]
         }
@@ -1511,10 +1524,6 @@
               "name": "Arjuni"
             },
             {
-              "code": "BHIRAWAHI",
-              "name": "Bhirawahi"
-            },
-            {
               "code": "SARANGPAL",
               "name": "Sarangpal"
             },
@@ -1529,10 +1538,6 @@
             {
               "code": "MATWADAMODI",
               "name": "Matwadamodi"
-            },
-            {
-              "code": "PANDRIPANI",
-              "name": "Pandripani"
             },
             {
               "code": "MALGAON",
@@ -1607,8 +1612,34 @@
           ]
         },
         {
-          "tehsilCode": "CHARAMA",
-          "tehsilName": "Charama",
+          "tehsilCode": "ANTAGADH",
+          "tehsilName": "Antagadh",
+          "villages": [
+            {
+              "code": "ANTAGARH",
+              "name": "Antagarh"
+            },
+            {
+              "code": "IMLIPADAR",
+              "name": "Imlipadar"
+            },
+            {
+              "code": "KUHCHE",
+              "name": "Kuhche"
+            },
+            {
+              "code": "KALGAON",
+              "name": "Kalgaon"
+            },
+            {
+              "code": "HIMODA",
+              "name": "Himoda"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "CHAARAMA",
+          "tehsilName": "Chaarama",
           "villages": [
             {
               "code": "CHARAMA",
@@ -1635,10 +1666,6 @@
               "name": "Girhola"
             },
             {
-              "code": "BHIRAUD",
-              "name": "Bhiraud"
-            },
-            {
               "code": "KARRAJAISA",
               "name": "Karrajaisa"
             },
@@ -1653,9 +1680,23 @@
           ]
         },
         {
-          "tehsilCode": "KOYALIBEDA",
-          "tehsilName": "Koyalibeda",
+          "tehsilCode": "DURGKONDUL",
+          "tehsilName": "DurgKondul",
           "villages": [
+            {
+              "code": "BHIRAWAHI",
+              "name": "Bhirawahi"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "NARHARPUR",
+          "tehsilName": "Narharpur",
+          "villages": [
+            {
+              "code": "PANDRIPANI",
+              "name": "Pandripani"
+            },
             {
               "code": "NARHARPUR",
               "name": "Narharpur"
@@ -1675,27 +1716,13 @@
             {
               "code": "SURHI",
               "name": "Surhi"
-            },
-            {
-              "code": "ANTAGARH",
-              "name": "Antagarh"
-            },
-            {
-              "code": "IMLIPADAR",
-              "name": "Imlipadar"
-            },
-            {
-              "code": "KUHCHE",
-              "name": "Kuhche"
-            },
-            {
-              "code": "KALGAON",
-              "name": "Kalgaon"
-            },
-            {
-              "code": "HIMODA",
-              "name": "Himoda"
-            },
+            }
+          ]
+        },
+        {
+          "tehsilCode": "PAKHAANJUR",
+          "tehsilName": "Pakhaanjur",
+          "villages": [
             {
               "code": "PAKHANJUR",
               "name": "Pakhanjur"
@@ -1731,6 +1758,56 @@
             {
               "code": "SUBHASHNAGAR",
               "name": "Subhashnagar"
+            },
+            {
+              "code": "BADE_KAPSI",
+              "name": "Bade Kapsi"
+            },
+            {
+              "code": "SMALL_KAPSI",
+              "name": "Small Kapsi"
+            },
+            {
+              "code": "ALOUR",
+              "name": "Alour"
+            },
+            {
+              "code": "VISHRAMPUR",
+              "name": "Vishrampur"
+            },
+            {
+              "code": "PREMNAGAR",
+              "name": "Premnagar"
+            },
+            {
+              "code": "BAPUNAGAR",
+              "name": "Bapunagar"
+            },
+            {
+              "code": "SRINAGAR",
+              "name": "Srinagar"
+            },
+            {
+              "code": "HARANGARH",
+              "name": "Harangarh"
+            },
+            {
+              "code": "DONDE",
+              "name": "Donde"
+            },
+            {
+              "code": "DEVIPUR",
+              "name": "Devipur"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "SARONA",
+          "tehsilName": "Sarona",
+          "villages": [
+            {
+              "code": "BHIRAUD",
+              "name": "Bhiraud"
             }
           ]
         }
@@ -1782,16 +1859,48 @@
               "name": "Bhagutola"
             },
             {
-              "code": "JEVDANKALA",
-              "name": "Jevdankala"
-            },
-            {
               "code": "CHIRHA",
               "name": "Chirha"
             },
             {
               "code": "JORATAL",
               "name": "Joratal"
+            },
+            {
+              "code": "MADMADA",
+              "name": "Madmada"
+            },
+            {
+              "code": "DASHARANGPUR",
+              "name": "Dasharangpur"
+            },
+            {
+              "code": "GHUGHARIKALA",
+              "name": "Ghugharikala"
+            },
+            {
+              "code": "MAGARDA",
+              "name": "Magarda"
+            },
+            {
+              "code": "NAVAGAON_TIWARI",
+              "name": "Navagaon Tiwari"
+            },
+            {
+              "code": "BHIMPURI",
+              "name": "Bhimpuri"
+            },
+            {
+              "code": "LIMO",
+              "name": "Limo"
+            },
+            {
+              "code": "BHEDLI",
+              "name": "Bhedli"
+            },
+            {
+              "code": "THUADIH",
+              "name": "Thuadih"
             }
           ]
         },
@@ -1832,10 +1941,6 @@
               "name": "Tenduadih'"
             },
             {
-              "code": "SINGARPUR",
-              "name": "Singarpur"
-            },
-            {
               "code": "GHRITPUR",
               "name": "Ghritpur"
             },
@@ -1846,10 +1951,6 @@
             {
               "code": "PANDATARAI",
               "name": "Pandatarai"
-            },
-            {
-              "code": "MADMADA",
-              "name": "Madmada"
             },
             {
               "code": "MADANPUR_KHURD",
@@ -1872,14 +1973,6 @@
               "name": "Dongariyakala"
             },
             {
-              "code": "CHANTA",
-              "name": "Chanta"
-            },
-            {
-              "code": "DASHARANGPUR",
-              "name": "Dasharangpur"
-            },
-            {
               "code": "CHARKHURA",
               "name": "Charkhura"
             },
@@ -1898,6 +1991,14 @@
             {
               "code": "LADUA",
               "name": "Ladua"
+            },
+            {
+              "code": "LALPURKHURD",
+              "name": "Lalpurkhurd"
+            },
+            {
+              "code": "KESHALMARA",
+              "name": "Keshalmara"
             }
           ]
         },
@@ -1942,20 +2043,12 @@
               "name": "Gangpur"
             },
             {
-              "code": "GHUGHARIKALA",
-              "name": "Ghugharikala"
-            },
-            {
               "code": "PALIGUDA",
               "name": "Paliguda"
             },
             {
               "code": "DULLAPUR",
               "name": "Dullapur"
-            },
-            {
-              "code": "MAGARDA",
-              "name": "Magarda"
             },
             {
               "code": "SONPURI",
@@ -1966,40 +2059,12 @@
               "name": "Birkona'"
             },
             {
-              "code": "JUNWANI",
-              "name": "Junwani"
-            },
-            {
-              "code": "NAVAGAON_TIWARI",
-              "name": "Navagaon Tiwari"
-            },
-            {
-              "code": "BHIMPURI",
-              "name": "Bhimpuri"
-            },
-            {
               "code": "KHAIRJHITI",
               "name": "Khairjhiti"
             },
             {
-              "code": "LIMO",
-              "name": "Limo"
-            },
-            {
-              "code": "BHEDLI",
-              "name": "Bhedli"
-            },
-            {
-              "code": "THUADIH",
-              "name": "Thuadih"
-            },
-            {
               "code": "DUBAHA",
               "name": "Dubaha"
-            },
-            {
-              "code": "KUTKIPARA",
-              "name": "Kutkipara"
             },
             {
               "code": "JINDA",
@@ -2046,6 +2111,14 @@
             {
               "code": "LAKHANPUR",
               "name": "Lakhanpur"
+            },
+            {
+              "code": "SINGARPUR",
+              "name": "Singarpur"
+            },
+            {
+              "code": "KUTKIPARA",
+              "name": "Kutkipara"
             }
           ]
         },
@@ -2082,8 +2155,16 @@
               "name": "Jaitatola"
             },
             {
-              "code": "LALPURKHURD",
-              "name": "Lalpurkhurd"
+              "code": "JEVDANKALA",
+              "name": "Jevdankala"
+            },
+            {
+              "code": "CHANTA",
+              "name": "Chanta"
+            },
+            {
+              "code": "KHARHATTA",
+              "name": "Kharhatta"
             }
           ]
         },
@@ -2094,10 +2175,6 @@
             {
               "code": "KUNDA",
               "name": "Kunda"
-            },
-            {
-              "code": "KHARHATTA",
-              "name": "Kharhatta"
             },
             {
               "code": "MAHLI",
@@ -2130,10 +2207,6 @@
             {
               "code": "AKHARA",
               "name": "Akhara"
-            },
-            {
-              "code": "KUNDA",
-              "name": "Kunda"
             },
             {
               "code": "SENHABHATA",
@@ -2210,6 +2283,16 @@
             {
               "code": "SURAJPURAKHURD",
               "name": "Surajpurakhurd"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "RENGAKHARKALA",
+          "tehsilName": "Rengakharkala",
+          "villages": [
+            {
+              "code": "JUNWANI",
+              "name": "Junwani"
             }
           ]
         }
@@ -2331,14 +2414,6 @@
               "name": "Kesla"
             },
             {
-              "code": "AUNTY",
-              "name": "Aunty"
-            },
-            {
-              "code": "TOWEL_TOWEL",
-              "name": "Towel Towel"
-            },
-            {
               "code": "KUDAMURA",
               "name": "Kudamura"
             },
@@ -2359,10 +2434,6 @@
               "name": "Garav"
             },
             {
-              "code": "TELLS",
-              "name": "Tells"
-            },
-            {
               "code": "PASARKHET",
               "name": "Pasarkhet"
             },
@@ -2381,6 +2452,22 @@
             {
               "code": "KATKONA",
               "name": "Katkona"
+            },
+            {
+              "code": "DHAURABHATHA",
+              "name": "Dhaurabhatha"
+            },
+            {
+              "code": "CHACHIYA",
+              "name": "Chachiya"
+            },
+            {
+              "code": "TAULIPALI",
+              "name": "Taulipali"
+            },
+            {
+              "code": "BATATI",
+              "name": "Batati"
             }
           ]
         },
@@ -2397,16 +2484,8 @@
               "name": "Gajra"
             },
             {
-              "code": "GHORDEVA",
-              "name": "Ghordeva"
-            },
-            {
               "code": "KUCHENA",
               "name": "Kuchena"
-            },
-            {
-              "code": "MOGRA",
-              "name": "Mogra"
             },
             {
               "code": "MADWADHODHA",
@@ -2461,16 +2540,24 @@
               "name": "Chakabuda"
             },
             {
-              "code": "DEVAG",
-              "name": "Devag \u0906\u0902"
-            },
-            {
               "code": "BUNDELI",
               "name": "Bundeli"
             },
             {
               "code": "DEORI",
               "name": "Deori"
+            },
+            {
+              "code": "GHUDDEVA",
+              "name": "Ghuddeva"
+            },
+            {
+              "code": "MONGRA",
+              "name": "Mongra"
+            },
+            {
+              "code": "DEVAGAON",
+              "name": "Devagaon"
             }
           ]
         },
@@ -2478,14 +2565,6 @@
           "tehsilCode": "DARRI",
           "tehsilName": "Darri",
           "villages": [
-            {
-              "code": "NGOIKHAR",
-              "name": "Ngoikhar"
-            },
-            {
-              "code": "SURAKHACHAR",
-              "name": "Surakhachar"
-            },
             {
               "code": "AGARKHAR",
               "name": "Agarkhar"
@@ -2515,10 +2594,6 @@
               "name": "Charpara"
             },
             {
-              "code": "CHAN_DRNAGAR",
-              "name": "Chan Drnagar"
-            },
-            {
               "code": "CHORBATTI",
               "name": "Chorbatti"
             },
@@ -2545,14 +2620,6 @@
             {
               "code": "GOPALPUR",
               "name": "Gopalpur"
-            },
-            {
-              "code": "DARIKHAR",
-              "name": "Darikhar"
-            },
-            {
-              "code": "LAATA",
-              "name": "Laata"
             },
             {
               "code": "SYAHIMUDI",
@@ -2617,6 +2684,26 @@
             {
               "code": "DHANRAS",
               "name": "Dhanras"
+            },
+            {
+              "code": "NAGOIKHAR",
+              "name": "Nagoikhar"
+            },
+            {
+              "code": "SURAKHACHHAR",
+              "name": "Surakhachhar"
+            },
+            {
+              "code": "CHANDRANAGAR",
+              "name": "Chandranagar"
+            },
+            {
+              "code": "DARRIKHAR",
+              "name": "Darrikhar"
+            },
+            {
+              "code": "LATA",
+              "name": "Lata"
             }
           ]
         },
@@ -2677,10 +2764,6 @@
               "name": "Naraibod"
             },
             {
-              "code": "S_LORA",
-              "name": "S Lora"
-            },
-            {
               "code": "DEEPKA",
               "name": "Deepka"
             },
@@ -2689,24 +2772,8 @@
               "name": "Jhabar"
             },
             {
-              "code": "VINJHARI",
-              "name": "Vinjhari"
-            },
-            {
               "code": "BATARI",
               "name": "Batari"
-            },
-            {
-              "code": "BAREILLY",
-              "name": "Bareilly"
-            },
-            {
-              "code": "VINJHARA",
-              "name": "Vinjhara"
-            },
-            {
-              "code": "DURENA",
-              "name": "Durena"
             },
             {
               "code": "JUNADIH",
@@ -2725,12 +2792,24 @@
               "name": "Jhingatpur"
             },
             {
-              "code": "SIRKI",
-              "name": "Sirki"
+              "code": "SALORA",
+              "name": "Salora"
             },
             {
-              "code": "SUABHODI",
-              "name": "Suabhodi"
+              "code": "BINJHARI",
+              "name": "Binjhari"
+            },
+            {
+              "code": "BARELI",
+              "name": "Bareli"
+            },
+            {
+              "code": "BINJHARA",
+              "name": "Binjhara"
+            },
+            {
+              "code": "DHURENA",
+              "name": "Dhurena"
             }
           ]
         },
@@ -2757,10 +2836,6 @@
             {
               "code": "PODI_UPORADA",
               "name": "Podi-Uporada"
-            },
-            {
-              "code": "DHORAMUDA",
-              "name": "Dhoramuda"
             },
             {
               "code": "BANGO",
@@ -2793,6 +2868,10 @@
             {
               "code": "GUDRUMUDA",
               "name": "Gudrumuda"
+            },
+            {
+              "code": "DHAURAMUDA",
+              "name": "Dhauramuda"
             }
           ]
         },
@@ -2803,10 +2882,6 @@
             {
               "code": "HARDIBAZAAR",
               "name": "Hardibazaar"
-            },
-            {
-              "code": "NEVASA",
-              "name": "Nevasa"
             },
             {
               "code": "RAIKI",
@@ -2821,10 +2896,6 @@
               "name": "Chainpur"
             },
             {
-              "code": "TIVASTA",
-              "name": "Tivasta"
-            },
-            {
               "code": "NUNERA",
               "name": "Nunera"
             },
@@ -2835,6 +2906,22 @@
             {
               "code": "DHAURABHATHA",
               "name": "Dhaurabhatha"
+            },
+            {
+              "code": "NEWSA",
+              "name": "Newsa"
+            },
+            {
+              "code": "SUABHODI",
+              "name": "Suabhodi"
+            },
+            {
+              "code": "TIVARTA",
+              "name": "Tivarta"
+            },
+            {
+              "code": "RANGOLE",
+              "name": "Rangole"
             }
           ]
         },
@@ -2871,10 +2958,6 @@
               "name": "Nonwirra"
             },
             {
-              "code": "DHAURABHATHA",
-              "name": "Dhaurabhatha"
-            },
-            {
               "code": "DONGAAMA",
               "name": "Dongaama"
             },
@@ -2889,10 +2972,6 @@
           "tehsilName": "Pali",
           "villages": [
             {
-              "code": "SHIFT",
-              "name": "Shift"
-            },
-            {
               "code": "SAILA",
               "name": "Saila"
             },
@@ -2901,16 +2980,8 @@
               "name": "Kerajhariya"
             },
             {
-              "code": "ELDERWOOD",
-              "name": "Elderwood"
-            },
-            {
               "code": "DAMMIYA",
               "name": "Dammiya"
-            },
-            {
-              "code": "RANGOLE",
-              "name": "Rangole"
             },
             {
               "code": "SARAIPALI",
@@ -2943,16 +3014,28 @@
             {
               "code": "RAHADIH",
               "name": "Rahadih"
+            },
+            {
+              "code": "PALI",
+              "name": "Pali"
+            },
+            {
+              "code": "BUDBUD",
+              "name": "Budbud"
+            },
+            {
+              "code": "NAAN_PULALI",
+              "name": "Naan Pulali"
             }
           ]
         },
         {
-          "tehsilCode": "PULALI",
-          "tehsilName": "Pulali",
+          "tehsilCode": "PASAAN",
+          "tehsilName": "Pasaan",
           "villages": [
             {
-              "code": "NAAN",
-              "name": "Naan"
+              "code": "SIRKI",
+              "name": "Sirki"
             }
           ]
         }
@@ -2986,10 +3069,6 @@
             {
               "code": "SANTPALI",
               "name": "Santpali"
-            },
-            {
-              "code": "KHOGSA",
-              "name": "Khogsa"
             },
             {
               "code": "JAMDARHA",
@@ -3192,16 +3271,12 @@
               "name": "Garhpatni"
             },
             {
-              "code": "CHOTE",
-              "name": "Chote"
+              "code": "CHOTE_TEMRI",
+              "name": "Chote Temri"
             },
             {
-              "code": "BADE",
-              "name": "Bade"
-            },
-            {
-              "code": "TEMRI",
-              "name": "Temri"
+              "code": "BADE_TEMRI",
+              "name": "Bade Temri"
             }
           ]
         },
@@ -3362,10 +3437,6 @@
               "name": "Kasaldih"
             },
             {
-              "code": "GHANSKURA",
-              "name": "Ghanskura"
-            },
-            {
               "code": "BIRBIRA",
               "name": "Birbira"
             },
@@ -3432,6 +3503,10 @@
             {
               "code": "TENDUWAHI",
               "name": "Tenduwahi"
+            },
+            {
+              "code": "BANSKURA",
+              "name": "Banskura"
             }
           ]
         },
@@ -3608,6 +3683,16 @@
               "name": "Jhilmila"
             }
           ]
+        },
+        {
+          "tehsilCode": "KOMAKHAN",
+          "tehsilName": "Komakhan",
+          "villages": [
+            {
+              "code": "KHOGSA",
+              "name": "Khogsa"
+            }
+          ]
         }
       ]
     },
@@ -3617,8 +3702,158 @@
       "tenantId": "cg.korea",
       "tehsils": [
         {
-          "tehsilCode": "BAIKUNTHPUR",
-          "tehsilName": "Baikunthpur",
+          "tehsilCode": "SONHAT",
+          "tehsilName": "Sonhat",
+          "villages": [
+            {
+              "code": "SONHAT",
+              "name": "Sonhat"
+            },
+            {
+              "code": "PONDI",
+              "name": "Pondi"
+            },
+            {
+              "code": "AMHAR",
+              "name": "Amhar"
+            },
+            {
+              "code": "BELIA",
+              "name": "Belia"
+            },
+            {
+              "code": "BHUIHARIPARA",
+              "name": "Bhuiharipara"
+            },
+            {
+              "code": "RAJAULI",
+              "name": "Rajauli"
+            },
+            {
+              "code": "KHODRI",
+              "name": "Khodri"
+            },
+            {
+              "code": "ODARI",
+              "name": "Odari"
+            },
+            {
+              "code": "CHAKDAND",
+              "name": "Chakdand"
+            },
+            {
+              "code": "PARADOL",
+              "name": "Paradol"
+            },
+            {
+              "code": "SALGAWANKALA",
+              "name": "Salgawankala"
+            },
+            {
+              "code": "KAILASHPUR",
+              "name": "Kailashpur"
+            },
+            {
+              "code": "ORGAI",
+              "name": "Orgai"
+            },
+            {
+              "code": "BASHWAHI",
+              "name": "Bashwahi"
+            },
+            {
+              "code": "KACHARDAND",
+              "name": "Kachardand"
+            },
+            {
+              "code": "PUSLA",
+              "name": "Pusla"
+            },
+            {
+              "code": "KUSHMAHA",
+              "name": "Kushmaha"
+            },
+            {
+              "code": "MADHAURA",
+              "name": "Madhaura"
+            },
+            {
+              "code": "KUSHAHA",
+              "name": "Kushaha"
+            },
+            {
+              "code": "BIRAURIDAND",
+              "name": "Birauridand"
+            },
+            {
+              "code": "VIKRAMPUR",
+              "name": "Vikrampur"
+            },
+            {
+              "code": "MADHLA",
+              "name": "Madhla"
+            },
+            {
+              "code": "KATGODI",
+              "name": "Katgodi"
+            },
+            {
+              "code": "MAHUAPARA",
+              "name": "Mahuapara"
+            },
+            {
+              "code": "BHAINSAWAR",
+              "name": "Bhainsawar"
+            },
+            {
+              "code": "BHATTHIPARA",
+              "name": "Bhatthipara"
+            },
+            {
+              "code": "JAMTIKRA",
+              "name": "Jamtikra"
+            },
+            {
+              "code": "DUMMADAND",
+              "name": "Dummadand"
+            },
+            {
+              "code": "KARI",
+              "name": "Kari"
+            },
+            {
+              "code": "TELIMURA",
+              "name": "Telimura"
+            },
+            {
+              "code": "KESHGANWA",
+              "name": "Keshganwa"
+            },
+            {
+              "code": "GHUGHRA",
+              "name": "Ghughra"
+            },
+            {
+              "code": "PIPARDAND",
+              "name": "Pipardand"
+            },
+            {
+              "code": "KEWRABAHRA",
+              "name": "Kewrabahra"
+            },
+            {
+              "code": "BODARA",
+              "name": "Bodara"
+            },
+            {
+              "code": "KACHHAR",
+              "name": "Kachhar"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "BHAIRAMGADH",
+          "tehsilName": "BhairamGadh",
           "villages": [
             {
               "code": "BAIKUNTHPUR",
@@ -3629,8 +3864,8 @@
               "name": "Talwapara"
             },
             {
-              "code": "DHAUNTIRA",
-              "name": "Dhauntira"
+              "code": "DHAURATIKRA",
+              "name": "Dhauratikra"
             },
             {
               "code": "HARRATOLA",
@@ -3673,6 +3908,14 @@
               "name": "Sagarpur"
             },
             {
+              "code": "ODGI",
+              "name": "Odgi"
+            },
+            {
+              "code": "SALKA",
+              "name": "Salka"
+            },
+            {
               "code": "SHIVPUR",
               "name": "Shivpur"
             },
@@ -3689,24 +3932,20 @@
               "name": "Chharcha"
             },
             {
-              "code": "RKEYA",
-              "name": "Rkeya"
+              "code": "RAKEYA",
+              "name": "Rakeya"
             },
             {
               "code": "SITAPUR",
               "name": "Sitapur"
             },
             {
-              "code": "DUDHANIA",
-              "name": "Dudhania"
-            },
-            {
               "code": "CHERWAPARA",
               "name": "Cherwapara"
             },
             {
-              "code": "URUMDUGA",
-              "name": "Urumduga"
+              "code": "UDULDUGA",
+              "name": "Udulduga"
             },
             {
               "code": "AANI",
@@ -3717,170 +3956,12 @@
               "name": "Amgaon"
             },
             {
-              "code": "ODAGI",
-              "name": "Odagi"
-            },
-            {
-              "code": "SALKA",
-              "name": "Salka"
-            },
-            {
               "code": "SARDI",
               "name": "Sardi"
             },
             {
               "code": "KHARWAT",
               "name": "Kharwat"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "SONHAT",
-          "tehsilName": "Sonhat",
-          "villages": [
-            {
-              "code": "SONHAT",
-              "name": "Sonhat"
-            },
-            {
-              "code": "PONDI",
-              "name": "Pondi"
-            },
-            {
-              "code": "AMHAR",
-              "name": "Amhar"
-            },
-            {
-              "code": "BELIA",
-              "name": "Belia"
-            },
-            {
-              "code": "MAHUAVAPARA",
-              "name": "Mahuavapara"
-            },
-            {
-              "code": "BHUIHARIPARA",
-              "name": "Bhuiharipara"
-            },
-            {
-              "code": "RAJAULI",
-              "name": "Rajauli"
-            },
-            {
-              "code": "KHODRI",
-              "name": "Khodri"
-            },
-            {
-              "code": "BHAINSWAR",
-              "name": "Bhainswar"
-            },
-            {
-              "code": "BHATTIPARA",
-              "name": "Bhattipara"
-            },
-            {
-              "code": "JAMTIKARA",
-              "name": "Jamtikara"
-            },
-            {
-              "code": "ODARI",
-              "name": "Odari"
-            },
-            {
-              "code": "CHAKDAND",
-              "name": "Chakdand"
-            },
-            {
-              "code": "PARADOL",
-              "name": "Paradol"
-            },
-            {
-              "code": "DHUMMADAND",
-              "name": "Dhummadand"
-            },
-            {
-              "code": "SALGAWANKALA",
-              "name": "Salgawankala"
-            },
-            {
-              "code": "KARRI",
-              "name": "Karri"
-            },
-            {
-              "code": "KAILASHPUR",
-              "name": "Kailashpur"
-            },
-            {
-              "code": "ORGAI",
-              "name": "Orgai"
-            },
-            {
-              "code": "TELIMUDA",
-              "name": "Telimuda"
-            },
-            {
-              "code": "KESHGAWAN",
-              "name": "Keshgawan"
-            },
-            {
-              "code": "BASHWAHI",
-              "name": "Bashwahi"
-            },
-            {
-              "code": "GHUGHARA",
-              "name": "Ghughara"
-            },
-            {
-              "code": "KACHARDAND",
-              "name": "Kachardand"
-            },
-            {
-              "code": "PUSLA",
-              "name": "Pusla"
-            },
-            {
-              "code": "KUSHMAHA",
-              "name": "Kushmaha"
-            },
-            {
-              "code": "MADHAURA",
-              "name": "Madhaura"
-            },
-            {
-              "code": "KUSHAHA",
-              "name": "Kushaha"
-            },
-            {
-              "code": "BIRAURIDAND",
-              "name": "Birauridand"
-            },
-            {
-              "code": "PEEPARDAAND",
-              "name": "Peepardaand"
-            },
-            {
-              "code": "KEVRABHARA",
-              "name": "Kevrabhara"
-            },
-            {
-              "code": "BODAR",
-              "name": "Bodar"
-            },
-            {
-              "code": "VIKRAMPUR",
-              "name": "Vikrampur"
-            },
-            {
-              "code": "KACHAR",
-              "name": "Kachar"
-            },
-            {
-              "code": "MADHLA",
-              "name": "Madhla"
-            },
-            {
-              "code": "KATGODI",
-              "name": "Katgodi"
             }
           ]
         }
@@ -3898,6 +3979,164 @@
             {
               "code": "LALPUR",
               "name": "Lalpur"
+            },
+            {
+              "code": "MANENDRAGARH",
+              "name": "Manendragarh"
+            },
+            {
+              "code": "CHAINPUR",
+              "name": "Chainpur"
+            },
+            {
+              "code": "CHANWARIDAND",
+              "name": "Chanwaridand"
+            },
+            {
+              "code": "HARRA",
+              "name": "Harra"
+            },
+            {
+              "code": "NAGPUR",
+              "name": "Nagpur"
+            },
+            {
+              "code": "SARAULA",
+              "name": "Saraula"
+            },
+            {
+              "code": "MUKHTIARPARA",
+              "name": "Mukhtiarpara"
+            },
+            {
+              "code": "SALKA",
+              "name": "Salka"
+            },
+            {
+              "code": "SIRIYAKHOH",
+              "name": "Siriyakhoh"
+            },
+            {
+              "code": "BANJI",
+              "name": "Banji"
+            },
+            {
+              "code": "CHIRAIPANI",
+              "name": "Chiraipani"
+            },
+            {
+              "code": "SARBHONKA",
+              "name": "Sarbhonka"
+            },
+            {
+              "code": "SEMRA",
+              "name": "Semra"
+            },
+            {
+              "code": "KHONGAPANI",
+              "name": "Khongapani"
+            },
+            {
+              "code": "JHAGRAKHAND",
+              "name": "Jhagrakhand"
+            },
+            {
+              "code": "NEW_LEDARI",
+              "name": "New Ledari"
+            },
+            {
+              "code": "NARAYANPUR_ALIAS_TENDUDAND",
+              "name": "Narayanpur Alias Tendudand"
+            },
+            {
+              "code": "PURANI_LEDARI",
+              "name": "Purani Ledari"
+            },
+            {
+              "code": "GIDWADAND",
+              "name": "Gidwadand"
+            },
+            {
+              "code": "PARSAGARHI",
+              "name": "Parsagarhi"
+            },
+            {
+              "code": "LAI",
+              "name": "Lai"
+            },
+            {
+              "code": "SENDHA",
+              "name": "Sendha"
+            },
+            {
+              "code": "MORGA",
+              "name": "Morga"
+            },
+            {
+              "code": "DARRITOLA",
+              "name": "Darritola"
+            },
+            {
+              "code": "LOHARI",
+              "name": "Lohari"
+            },
+            {
+              "code": "NAWAPARA",
+              "name": "Nawapara"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "CHIRMIRI",
+          "tehsilName": "Chirmiri",
+          "villages": [
+            {
+              "code": "CHIRMIRI",
+              "name": "Chirmiri"
+            },
+            {
+              "code": "CHITAJHOR",
+              "name": "Chitajhor"
+            },
+            {
+              "code": "KERADOH",
+              "name": "Keradoh"
+            },
+            {
+              "code": "BHANDARDEI",
+              "name": "Bhandardei"
+            },
+            {
+              "code": "BHUKBHUKI",
+              "name": "Bhukbhuki"
+            },
+            {
+              "code": "DUBCHHOLA",
+              "name": "Dubchhola"
+            },
+            {
+              "code": "KOREA_COLLIERY",
+              "name": "Korea Colliery"
+            },
+            {
+              "code": "NORTH_CHIRMIRI",
+              "name": "North Chirmiri"
+            },
+            {
+              "code": "WEST_CHIRMIRI",
+              "name": "West Chirmiri"
+            },
+            {
+              "code": "DOMANHILL_COLLIERY",
+              "name": "Domanhill Colliery"
+            },
+            {
+              "code": "NCPH_COLLIERY",
+              "name": "N.C.P.H. Colliery"
+            },
+            {
+              "code": "KHURASIA_COLLIERY",
+              "name": "Khurasia Colliery"
             }
           ]
         }
@@ -3909,235 +4148,9 @@
       "tenantId": "cg.raigarh",
       "tehsils": [
         {
-          "tehsilCode": "RAIGARH",
-          "tehsilName": "Raigarh",
-          "villages": [
-            {
-              "code": "AAMAPAL",
-              "name": "Aamapal"
-            },
-            {
-              "code": "AMLIBHAINA",
-              "name": "Amlibhaina"
-            },
-            {
-              "code": "BADE_ATARMUDA",
-              "name": "Bade Atarmuda"
-            },
-            {
-              "code": "BADE_RAMPUR",
-              "name": "Bade Rampur"
-            },
-            {
-              "code": "BAIKUNTHPUR",
-              "name": "Baikunthpur"
-            },
-            {
-              "code": "BANJIPALI",
-              "name": "Banjipali"
-            },
-            {
-              "code": "BARMUDA",
-              "name": "Barmuda"
-            },
-            {
-              "code": "BELADULA",
-              "name": "Beladula"
-            },
-            {
-              "code": "BENDRACHUNA",
-              "name": "Bendrachuna"
-            },
-            {
-              "code": "BHAGWANPUR",
-              "name": "Bhagwanpur"
-            },
-            {
-              "code": "BHELWATIKRA",
-              "name": "Bhelwatikra"
-            },
-            {
-              "code": "BOIRDADAR",
-              "name": "Boirdadar"
-            },
-            {
-              "code": "CHHOTE_ATARMUDA",
-              "name": "Chhote Atarmuda"
-            },
-            {
-              "code": "CHHUHIPALI",
-              "name": "Chhuhipali"
-            },
-            {
-              "code": "CHIRAIPANI",
-              "name": "Chiraipani"
-            },
-            {
-              "code": "DAROGAMUDA",
-              "name": "Darogamuda"
-            },
-            {
-              "code": "DUMARPALI",
-              "name": "Dumarpali"
-            },
-            {
-              "code": "GOVERDHANPUR",
-              "name": "Goverdhanpur"
-            },
-            {
-              "code": "JAGATPUR",
-              "name": "Jagatpur"
-            },
-            {
-              "code": "JORAPALI",
-              "name": "Jorapali"
-            },
-            {
-              "code": "KALMI",
-              "name": "Kalmi"
-            },
-            {
-              "code": "KENAPALI",
-              "name": "Kenapali"
-            },
-            {
-              "code": "KHAIRPUR",
-              "name": "Khairpur"
-            },
-            {
-              "code": "KISHANPUR",
-              "name": "Kishanpur"
-            },
-            {
-              "code": "KOHAKUNDA",
-              "name": "Kohakunda"
-            },
-            {
-              "code": "KOKDITARAI",
-              "name": "Kokditarai"
-            },
-            {
-              "code": "KOSAMNARA",
-              "name": "Kosamnara"
-            },
-            {
-              "code": "KOSAMPALI",
-              "name": "Kosampali"
-            },
-            {
-              "code": "LAMIDARHA",
-              "name": "Lamidarha"
-            },
-            {
-              "code": "MITHTHUMUDA",
-              "name": "Miththumuda"
-            },
-            {
-              "code": "NANSINYAN",
-              "name": "Nansinyan"
-            },
-            {
-              "code": "PATELPALI",
-              "name": "Patelpali"
-            },
-            {
-              "code": "PATRAPALI",
-              "name": "Patrapali"
-            },
-            {
-              "code": "RAIGARH",
-              "name": "Raigarh"
-            },
-            {
-              "code": "REGDA",
-              "name": "Regda"
-            },
-            {
-              "code": "SAHDEVPALI",
-              "name": "Sahdevpali"
-            },
-            {
-              "code": "SANGITARAI",
-              "name": "Sangitarai"
-            },
-            {
-              "code": "SARAIPALI",
-              "name": "Saraipali"
-            },
-            {
-              "code": "URDANA",
-              "name": "Urdana"
-            },
-            {
-              "code": "BANGURSIYA",
-              "name": "Bangursiya"
-            },
-            {
-              "code": "BARLIYA",
-              "name": "Barliya"
-            },
-            {
-              "code": "CHAKRADHARPUR",
-              "name": "Chakradharpur"
-            },
-            {
-              "code": "CHHIRPANI",
-              "name": "Chhirpani"
-            },
-            {
-              "code": "CHIRAIPANI",
-              "name": "Chiraipani"
-            },
-            {
-              "code": "DANOT",
-              "name": "Danot"
-            },
-            {
-              "code": "DELARI",
-              "name": "Delari"
-            },
-            {
-              "code": "DHUMABAHAL",
-              "name": "Dhumabahal"
-            },
-            {
-              "code": "GERWANI",
-              "name": "Gerwani"
-            },
-            {
-              "code": "JUNWANI",
-              "name": "Junwani"
-            },
-            {
-              "code": "LAKHA",
-              "name": "Lakha"
-            },
-            {
-              "code": "NAWAGAON",
-              "name": "Nawagaon"
-            },
-            {
-              "code": "PALI",
-              "name": "Pali"
-            },
-            {
-              "code": "SAMBALPURI",
-              "name": "Sambalpuri"
-            },
-            {
-              "code": "SHIVPURI",
-              "name": "Shivpuri"
-            }
-          ]
-        },
-        {
           "tehsilCode": "PUSSORE",
           "tehsilName": "Pussore",
           "villages": [
-            {
-              "code": "GORKA",
-              "name": "Gorka"
-            },
             {
               "code": "CHHATAMUDA",
               "name": "Chhatamuda"
@@ -4225,6 +4238,10 @@
             {
               "code": "TADOLA",
               "name": "Tadola"
+            },
+            {
+              "code": "SAHDEVPALI",
+              "name": "Sahdevpali"
             }
           ]
         },
@@ -4271,10 +4288,6 @@
             {
               "code": "AMLITIKARA",
               "name": "Amlitikara"
-            },
-            {
-              "code": "KHAMHAR",
-              "name": "Khamhar"
             },
             {
               "code": "LAXMINAGAR",
@@ -4411,10 +4424,6 @@
               "name": "Kudhurmauha"
             },
             {
-              "code": "NAWAPARA",
-              "name": "Nawapara"
-            },
-            {
               "code": "NAYARAMPUR",
               "name": "Nayarampur"
             },
@@ -4449,6 +4458,10 @@
             {
               "code": "TUMIDIH",
               "name": "Tumidih"
+            },
+            {
+              "code": "NAWAPARA_DUP1118",
+              "name": "Nawapara"
             }
           ]
         },
@@ -4591,10 +4604,6 @@
             {
               "code": "BARKASPALI",
               "name": "Barkaspali"
-            },
-            {
-              "code": "BARPALI",
-              "name": "Barpali"
             },
             {
               "code": "BARPALI",
@@ -4977,10 +4986,6 @@
               "name": "Tharakpur"
             },
             {
-              "code": "TIALIPARA",
-              "name": "Tialipara"
-            },
-            {
               "code": "TIHALI_RAMPUR",
               "name": "Tihali Rampur"
             },
@@ -4999,6 +5004,236 @@
             {
               "code": "UTTAR_REGAON",
               "name": "Uttar Regaon"
+            },
+            {
+              "code": "BARPALI_434771",
+              "name": "Barpali"
+            },
+            {
+              "code": "TILAIPARA",
+              "name": "Tilaipara"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "RAIGARH_RAIGARH",
+          "tehsilName": "Raigarh",
+          "villages": [
+            {
+              "code": "AAMAPAL",
+              "name": "Aamapal"
+            },
+            {
+              "code": "AMLIBHAINA",
+              "name": "Amlibhaina"
+            },
+            {
+              "code": "BADE_ATARMUDA",
+              "name": "Bade Atarmuda"
+            },
+            {
+              "code": "BADE_RAMPUR",
+              "name": "Bade Rampur"
+            },
+            {
+              "code": "BAIKUNTHPUR",
+              "name": "Baikunthpur"
+            },
+            {
+              "code": "BANJIPALI",
+              "name": "Banjipali"
+            },
+            {
+              "code": "BARMUDA",
+              "name": "Barmuda"
+            },
+            {
+              "code": "BELADULA",
+              "name": "Beladula"
+            },
+            {
+              "code": "BENDRACHUNA",
+              "name": "Bendrachuna"
+            },
+            {
+              "code": "BHAGWANPUR",
+              "name": "Bhagwanpur"
+            },
+            {
+              "code": "BHELWATIKRA",
+              "name": "Bhelwatikra"
+            },
+            {
+              "code": "BOIRDADAR",
+              "name": "Boirdadar"
+            },
+            {
+              "code": "CHHOTE_ATARMUDA",
+              "name": "Chhote Atarmuda"
+            },
+            {
+              "code": "CHHUHIPALI",
+              "name": "Chhuhipali"
+            },
+            {
+              "code": "CHIRAIPANI",
+              "name": "Chiraipani"
+            },
+            {
+              "code": "DAROGAMUDA",
+              "name": "Darogamuda"
+            },
+            {
+              "code": "DUMARPALI",
+              "name": "Dumarpali"
+            },
+            {
+              "code": "GORKA",
+              "name": "Gorka"
+            },
+            {
+              "code": "GOVERDHANPUR",
+              "name": "Goverdhanpur"
+            },
+            {
+              "code": "JAGATPUR",
+              "name": "Jagatpur"
+            },
+            {
+              "code": "JORAPALI",
+              "name": "Jorapali"
+            },
+            {
+              "code": "KALMI",
+              "name": "Kalmi"
+            },
+            {
+              "code": "KENAPALI",
+              "name": "Kenapali"
+            },
+            {
+              "code": "KHAIRPUR",
+              "name": "Khairpur"
+            },
+            {
+              "code": "KISHANPUR",
+              "name": "Kishanpur"
+            },
+            {
+              "code": "KOHAKUNDA",
+              "name": "Kohakunda"
+            },
+            {
+              "code": "KOKDITARAI",
+              "name": "Kokditarai"
+            },
+            {
+              "code": "KOSAMNARA",
+              "name": "Kosamnara"
+            },
+            {
+              "code": "KOSAMPALI",
+              "name": "Kosampali"
+            },
+            {
+              "code": "LAMIDARHA",
+              "name": "Lamidarha"
+            },
+            {
+              "code": "MITHTHUMUDA",
+              "name": "Miththumuda"
+            },
+            {
+              "code": "NANSINYAN",
+              "name": "Nansinyan"
+            },
+            {
+              "code": "PATELPALI",
+              "name": "Patelpali"
+            },
+            {
+              "code": "PATRAPALI",
+              "name": "Patrapali"
+            },
+            {
+              "code": "RAIGARH",
+              "name": "Raigarh"
+            },
+            {
+              "code": "REGDA",
+              "name": "Regda"
+            },
+            {
+              "code": "SANGITARAI",
+              "name": "Sangitarai"
+            },
+            {
+              "code": "SARAIPALI",
+              "name": "Saraipali"
+            },
+            {
+              "code": "URDANA",
+              "name": "Urdana"
+            },
+            {
+              "code": "BANGURSIYA",
+              "name": "Bangursiya"
+            },
+            {
+              "code": "BARLIYA",
+              "name": "Barliya"
+            },
+            {
+              "code": "CHAKRADHARPUR",
+              "name": "Chakradharpur"
+            },
+            {
+              "code": "CHHIRPANI",
+              "name": "Chhirpani"
+            },
+            {
+              "code": "CHIRIPANI",
+              "name": "Chiripani"
+            },
+            {
+              "code": "DANOT",
+              "name": "Danot"
+            },
+            {
+              "code": "DELARI",
+              "name": "Delari"
+            },
+            {
+              "code": "DHUMABAHAL",
+              "name": "Dhumabahal"
+            },
+            {
+              "code": "GERWANI",
+              "name": "Gerwani"
+            },
+            {
+              "code": "JUNWANI",
+              "name": "Junwani"
+            },
+            {
+              "code": "LAKHA",
+              "name": "Lakha"
+            },
+            {
+              "code": "NAWAGAON",
+              "name": "Nawagaon"
+            },
+            {
+              "code": "PALI",
+              "name": "Pali"
+            },
+            {
+              "code": "SAMBALPURI",
+              "name": "Sambalpuri"
+            },
+            {
+              "code": "SHIVPURI",
+              "name": "Shivpuri"
             }
           ]
         }
@@ -5052,10 +5287,6 @@
           "tehsilName": "Sarangarh",
           "villages": [
             {
-              "code": "BARDARHA",
-              "name": "Bardarha"
-            },
-            {
               "code": "BASIN_BAHRA",
               "name": "Basin Bahra"
             },
@@ -5070,10 +5301,6 @@
             {
               "code": "BHOJPUR",
               "name": "Bhojpur"
-            },
-            {
-              "code": "BIJEPUR",
-              "name": "Bijepur"
             },
             {
               "code": "CHANDAI",
@@ -5094,10 +5321,6 @@
             {
               "code": "JHARAPALI",
               "name": "Jharapali"
-            },
-            {
-              "code": "JHARPIPALI",
-              "name": "Jharpipali"
             },
             {
               "code": "JUNADIH",
@@ -5146,6 +5369,10 @@
             {
               "code": "VISHALPUR",
               "name": "Vishalpur"
+            },
+            {
+              "code": "JHARPIDIH",
+              "name": "Jharpidih"
             }
           ]
         },
@@ -5202,6 +5429,16 @@
               "name": "Sursi"
             }
           ]
+        },
+        {
+          "tehsilCode": "SARANGARH_BILAIGARH_RAIGARH",
+          "tehsilName": "Raigarh",
+          "villages": [
+            {
+              "code": "BIJEPUR",
+              "name": "Bijepur"
+            }
+          ]
         }
       ]
     },
@@ -5243,16 +5480,22 @@
               "name": "Sirmunda"
             },
             {
-              "code": "BOIRDIH",
-              "name": "Boirdih"
-            },
-            {
               "code": "HATHIKANHAR",
               "name": "Hathikanhar"
             },
             {
               "code": "MALDONGARI",
               "name": "Maldongari"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "MOHLA",
+          "tehsilName": "Mohla",
+          "villages": [
+            {
+              "code": "BOIRDIH",
+              "name": "Boirdih"
             }
           ]
         }
@@ -5509,10 +5752,6 @@
               "name": "Boirdih"
             },
             {
-              "code": "GHUSPAL",
-              "name": "Ghuspal"
-            },
-            {
               "code": "KUMARRA_CHHARIYA",
               "name": "Kumarra Chhariya"
             },
@@ -5523,6 +5762,10 @@
             {
               "code": "BHANDARPUR",
               "name": "Bhandarpur"
+            },
+            {
+              "code": "GHUPASAAL",
+              "name": "Ghupasaal"
             }
           ]
         },
@@ -5687,64 +5930,6 @@
           ]
         },
         {
-          "tehsilCode": "MURMUNDA",
-          "tehsilName": "Murmunda",
-          "villages": [
-            {
-              "code": "MURMUNDA",
-              "name": "Murmunda"
-            },
-            {
-              "code": "BHANDARPUR",
-              "name": "Bhandarpur"
-            },
-            {
-              "code": "JAAMRI",
-              "name": "Jaamri"
-            },
-            {
-              "code": "JATKANHAR",
-              "name": "Jatkanhar"
-            },
-            {
-              "code": "MEDHA",
-              "name": "Medha"
-            },
-            {
-              "code": "MUDHPAR",
-              "name": "Mudhpar"
-            },
-            {
-              "code": "PINKAPAR",
-              "name": "Pinkapar"
-            },
-            {
-              "code": "PIPARIYA",
-              "name": "Pipariya"
-            },
-            {
-              "code": "MAATEKATA",
-              "name": "Maatekata"
-            },
-            {
-              "code": "PATPAR",
-              "name": "Patpar"
-            },
-            {
-              "code": "KHALLARI",
-              "name": "Khallari"
-            },
-            {
-              "code": "MEREGAON",
-              "name": "Meregaon"
-            },
-            {
-              "code": "GAAJMARRA",
-              "name": "Gaajmarra"
-            }
-          ]
-        },
-        {
           "tehsilCode": "RAJNANDGAON",
           "tehsilName": "Rajnandgaon",
           "villages": [
@@ -5845,12 +6030,26 @@
               "name": "Farhad"
             }
           ]
+        },
+        {
+          "tehsilCode": "LALBAHADUR_NAGAR",
+          "tehsilName": "Lalbahadur Nagar",
+          "villages": [
+            {
+              "code": "PINKAPAR",
+              "name": "Pinkapar"
+            },
+            {
+              "code": "PATPAR",
+              "name": "Patpar"
+            }
+          ]
         }
       ]
     },
     {
       "districtCode": "JANJGIR_CHAMPA",
-      "regionalOffice": "JanjgirChampa",
+      "regionalOffice": "Janjgir Champa",
       "tenantId": "cg.janjgirchampa",
       "tehsils": [
         {
@@ -5940,10 +6139,6 @@
               "name": "Kosmanda"
             },
             {
-              "code": "BAHERADIH",
-              "name": "Baheradih"
-            },
-            {
               "code": "SEONI",
               "name": "Seoni"
             },
@@ -5962,9 +6157,125 @@
           ]
         },
         {
-          "tehsilCode": "SARAGAON",
+          "tehsilCode": "AKALTARA",
+          "tehsilName": "Akaltara",
+          "villages": [
+            {
+              "code": "PARSAHI",
+              "name": "Parsahi"
+            },
+            {
+              "code": "KHATOLA",
+              "name": "Khatola"
+            },
+            {
+              "code": "BARGAWAN",
+              "name": "Bargawan"
+            },
+            {
+              "code": "KHOND",
+              "name": "Khond"
+            },
+            {
+              "code": "KHISORA",
+              "name": "Khisora"
+            },
+            {
+              "code": "LILWADIH",
+              "name": "Lilwadih"
+            },
+            {
+              "code": "AMARTAL",
+              "name": "Amartal"
+            },
+            {
+              "code": "KIRARI",
+              "name": "Kirari"
+            },
+            {
+              "code": "TARAUD",
+              "name": "Taraud"
+            },
+            {
+              "code": "ROGDA",
+              "name": "Rogda"
+            },
+            {
+              "code": "MURALIDIH",
+              "name": "Muralidih"
+            },
+            {
+              "code": "PAKARIA",
+              "name": "Pakaria"
+            },
+            {
+              "code": "LATIA",
+              "name": "Latia"
+            },
+            {
+              "code": "BUCHIHARDI",
+              "name": "Buchihardi."
+            },
+            {
+              "code": "GODADIH",
+              "name": "Godadih"
+            },
+            {
+              "code": "ARASMETA",
+              "name": "Arasmeta"
+            },
+            {
+              "code": "AMORA",
+              "name": "Amora"
+            },
+            {
+              "code": "GHAGHRAVOD",
+              "name": "Ghaghravod"
+            },
+            {
+              "code": "SONSARI",
+              "name": "Sonsari"
+            },
+            {
+              "code": "NARIYARA",
+              "name": "Nariyara"
+            },
+            {
+              "code": "JHILMILA",
+              "name": "Jhilmila"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "BALODA",
+          "tehsilName": "Baloda",
+          "villages": [
+            {
+              "code": "BALODA",
+              "name": "Baloda"
+            },
+            {
+              "code": "CHARPARA",
+              "name": "Charpara"
+            },
+            {
+              "code": "BELANDIYADIH",
+              "name": "Belandiyadih"
+            },
+            {
+              "code": "JHARRADIH",
+              "name": "Jharradih"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "JANJGIR_CHAMPA_SARAGAON",
           "tehsilName": "Saragaon",
           "villages": [
+            {
+              "code": "BAHERADIH",
+              "name": "Baheradih"
+            },
             {
               "code": "JATA",
               "name": "Jata"
@@ -6024,11 +6335,23 @@
             {
               "code": "CHORIYA",
               "name": "Choriya"
+            },
+            {
+              "code": "SARHAR",
+              "name": "Sarhar"
+            },
+            {
+              "code": "BHAGODIH",
+              "name": "Bhagodih"
+            },
+            {
+              "code": "MUKTARAJA",
+              "name": "Muktaraja"
             }
           ]
         },
         {
-          "tehsilCode": "JANJGIR_CHAMPA_NAVAGARH",
+          "tehsilCode": "NAVAGARH",
           "tehsilName": "Navagarh",
           "villages": [
             {
@@ -6060,10 +6383,6 @@
               "name": "Navagarh"
             },
             {
-              "code": "KOTIYA",
-              "name": "Kotiya"
-            },
-            {
               "code": "DHARASHIV",
               "name": "Dharashiv"
             },
@@ -6078,21 +6397,17 @@
             {
               "code": "KIRIT",
               "name": "Kirit"
-            },
-            {
-              "code": "NEGURDIH",
-              "name": "Negurdih"
-            },
-            {
-              "code": "PENDRI",
-              "name": "Pendri."
             }
           ]
         },
         {
-          "tehsilCode": "RAHOD",
-          "tehsilName": "Rahod",
+          "tehsilCode": "PAMGARH",
+          "tehsilName": "Pamgarh",
           "villages": [
+            {
+              "code": "PENDRI",
+              "name": "Pendri."
+            },
             {
               "code": "MEHANDI",
               "name": "Mehandi"
@@ -6126,12 +6441,16 @@
               "name": "Rahod"
             },
             {
-              "code": "KOHKA",
-              "name": "Kohka"
+              "code": "SIGALDEEP",
+              "name": "Sigaldeep"
             },
             {
-              "code": "SINGALDIP",
-              "name": "Singaldip"
+              "code": "GHARDEHI",
+              "name": "Ghardehi"
+            },
+            {
+              "code": "KOHKA",
+              "name": "Kohka"
             },
             {
               "code": "HADHA",
@@ -6150,6 +6469,124 @@
               "name": "Devri"
             },
             {
+              "code": "CHANDIPARA",
+              "name": "Chandipara"
+            },
+            {
+              "code": "ROJHANDIH",
+              "name": "Rojhandih"
+            },
+            {
+              "code": "PAMGARH",
+              "name": "Pamgarh"
+            },
+            {
+              "code": "DONGAKHAHRAUD",
+              "name": "Dongakhahraud"
+            },
+            {
+              "code": "KUTRABOD",
+              "name": "Kutrabod"
+            },
+            {
+              "code": "BARGAON",
+              "name": "Bargaon"
+            },
+            {
+              "code": "CHEUDIH",
+              "name": "Cheudih"
+            },
+            {
+              "code": "KONAR",
+              "name": "Konar"
+            },
+            {
+              "code": "KOSA",
+              "name": "Kosa"
+            },
+            {
+              "code": "MULMULA",
+              "name": "Mulmula"
+            },
+            {
+              "code": "MASTURIDIH",
+              "name": "Masturidih"
+            },
+            {
+              "code": "NANDELI",
+              "name": "Nandeli"
+            },
+            {
+              "code": "TAWANDIH",
+              "name": "Tawandih"
+            },
+            {
+              "code": "JHILMILI",
+              "name": "Jhilmili"
+            },
+            {
+              "code": "BHAISO",
+              "name": "Bhaiso"
+            },
+            {
+              "code": "TIWARI_PARA",
+              "name": "Tiwari Para"
+            },
+            {
+              "code": "MANJHA_PARA",
+              "name": "Manjha Para"
+            },
+            {
+              "code": "SUKULU_PARA",
+              "name": "Sukulu Para"
+            },
+            {
+              "code": "BHADRIYA_PARA",
+              "name": "Bhadriya Para"
+            },
+            {
+              "code": "JARHA_PARA",
+              "name": "Jarha Para"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "SHIVRINARAYAN",
+          "tehsilName": "Shivrinarayan",
+          "villages": [
+            {
+              "code": "KOTIYA",
+              "name": "Kotiya"
+            },
+            {
+              "code": "NEGURDIH",
+              "name": "Negurdih"
+            },
+            {
+              "code": "TUSMA",
+              "name": "Tusma"
+            },
+            {
+              "code": "BHOGHAPARASHIVRINARAYAN",
+              "name": "Bhoghapara(Shivrinarayan)"
+            },
+            {
+              "code": "MAHANT_PARASHIVRINARAYAN",
+              "name": "Mahant Para(Shivrinarayan)"
+            },
+            {
+              "code": "DURAPA",
+              "name": "Durapa"
+            },
+            {
+              "code": "MUDHPAR",
+              "name": "Mudhpar"
+            },
+            {
+              "code": "SINGHUL",
+              "name": "Singhul."
+            },
+            {
               "code": "KAMTA",
               "name": "Kamta"
             },
@@ -6158,50 +6595,12 @@
               "name": "Vorda"
             },
             {
-              "code": "RINGNI",
-              "name": "Ringni"
+              "code": "RINGANI",
+              "name": "Ringani"
             },
             {
               "code": "BELHA",
               "name": "Belha"
-            },
-            {
-              "code": "TIWARIPARA_KHAROD",
-              "name": "Tiwaripara(Kharod)"
-            },
-            {
-              "code": "MANJHAPARA_KHAROD",
-              "name": "Manjhapara(Kharod)"
-            },
-            {
-              "code": "SUKULPARA_KHAROD",
-              "name": "Sukulpara(Kharod)"
-            },
-            {
-              "code": "BHADRIYAPARA_KHAROD",
-              "name": "Bhadriyapara(Kharod)"
-            },
-            {
-              "code": "JARHAPARA_KHAROD",
-              "name": "Jarhapara.(Kharod)"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "JANJGIR_CHAMPA_BARADWAR",
-          "tehsilName": "Baradwar",
-          "villages": [
-            {
-              "code": "SARHAR",
-              "name": "Sarhar"
-            },
-            {
-              "code": "BHAGODIH",
-              "name": "Bhagodih"
-            },
-            {
-              "code": "MUKTARAJA",
-              "name": "Muktaraja"
             }
           ]
         }
@@ -6209,7 +6608,7 @@
     },
     {
       "districtCode": "SAKTI",
-      "regionalOffice": "JanjgirChampa",
+      "regionalOffice": "Janjgir Champa",
       "tenantId": "cg.janjgirchampa",
       "tehsils": [
         {
@@ -6397,36 +6796,8 @@
               "name": "Bhadripali"
             },
             {
-              "code": "LAVSARA",
-              "name": "Lavsara"
-            },
-            {
-              "code": "BELHADIH",
-              "name": "Belhadih"
-            },
-            {
-              "code": "RANIGAON",
-              "name": "Ranigaon"
-            },
-            {
-              "code": "DERAGARH",
-              "name": "Deragarh"
-            },
-            {
-              "code": "PASID",
-              "name": "Pasid"
-            },
-            {
-              "code": "SARAIPALI",
-              "name": "Saraipali"
-            },
-            {
-              "code": "KHUNTADAHRA",
-              "name": "Khuntadahra"
-            },
-            {
-              "code": "BHURSIDIH",
-              "name": "Bhursidih."
+              "code": "PORTHA",
+              "name": "Portha"
             }
           ]
         },
@@ -6509,286 +6880,6 @@
           ]
         },
         {
-          "tehsilCode": "SAKTI_BARADWAR",
-          "tehsilName": "Baradwar",
-          "villages": [
-            {
-              "code": "PALADI",
-              "name": "Paladi"
-            },
-            {
-              "code": "PALADI_KHURD",
-              "name": "Paladi Khurd"
-            },
-            {
-              "code": "DURAPA",
-              "name": "Durapa"
-            },
-            {
-              "code": "SARWANI",
-              "name": "Sarwani"
-            },
-            {
-              "code": "BARADWAR",
-              "name": "Baradwar"
-            },
-            {
-              "code": "SAKRELI",
-              "name": "Sakreli"
-            },
-            {
-              "code": "DUMRAPARA",
-              "name": "Dumrapara."
-            }
-          ]
-        },
-        {
-          "tehsilCode": "ADBHAR",
-          "tehsilName": "Adbhar",
-          "villages": [
-            {
-              "code": "DHIMANI",
-              "name": "Dhimani"
-            },
-            {
-              "code": "BUNDELI",
-              "name": "Bundeli"
-            },
-            {
-              "code": "BANDORA",
-              "name": "Bandora"
-            },
-            {
-              "code": "ADBHAR",
-              "name": "Adbhar"
-            },
-            {
-              "code": "HARDI",
-              "name": "Hardi"
-            },
-            {
-              "code": "BANJARI",
-              "name": "Banjari"
-            },
-            {
-              "code": "SANJARI",
-              "name": "Sanjari"
-            },
-            {
-              "code": "CHARODA",
-              "name": "Charoda."
-            }
-          ]
-        },
-        {
-          "tehsilCode": "SHIVRINARAYAN",
-          "tehsilName": "Shivrinarayan",
-          "villages": [
-            {
-              "code": "TUSMA",
-              "name": "Tusma"
-            },
-            {
-              "code": "BHOGHAPARA_SHIVRINARAYAN",
-              "name": "Bhoghapara(Shivrinarayan)"
-            },
-            {
-              "code": "MAHANT_PARA_SHIVRINARAYAN",
-              "name": "Mahant Para(Shivrinarayan)"
-            },
-            {
-              "code": "DURAPA",
-              "name": "Durapa"
-            },
-            {
-              "code": "MUDHPAR",
-              "name": "Mudhpar"
-            },
-            {
-              "code": "SINGHUL",
-              "name": "Singhul."
-            }
-          ]
-        },
-        {
-          "tehsilCode": "AKALTARA",
-          "tehsilName": "Akaltara",
-          "villages": [
-            {
-              "code": "GODADIH",
-              "name": "Godadih"
-            },
-            {
-              "code": "ARSAMETA",
-              "name": "Arsameta"
-            },
-            {
-              "code": "KONAR",
-              "name": "Konar"
-            },
-            {
-              "code": "KOSA",
-              "name": "Kosa"
-            },
-            {
-              "code": "AMORA",
-              "name": "Amora"
-            },
-            {
-              "code": "GHAGHRAVOD",
-              "name": "Ghaghravod"
-            },
-            {
-              "code": "SONSARI",
-              "name": "Sonsari"
-            },
-            {
-              "code": "MULMULA",
-              "name": "Mulmula"
-            },
-            {
-              "code": "MASTURDIH",
-              "name": "Masturdih"
-            },
-            {
-              "code": "NANDELI",
-              "name": "Nandeli"
-            },
-            {
-              "code": "NARIYARA",
-              "name": "Nariyara"
-            },
-            {
-              "code": "TAVANDIH",
-              "name": "Tavandih"
-            },
-            {
-              "code": "JHILMILA",
-              "name": "Jhilmila"
-            },
-            {
-              "code": "JHILMILI",
-              "name": "Jhilmili"
-            },
-            {
-              "code": "BHAINSO",
-              "name": "Bhainso."
-            },
-            {
-              "code": "PARSAHI",
-              "name": "Parsahi"
-            },
-            {
-              "code": "KHATOLA",
-              "name": "Khatola"
-            },
-            {
-              "code": "BARGAWA",
-              "name": "Bargawa"
-            },
-            {
-              "code": "KHOND",
-              "name": "Khond"
-            },
-            {
-              "code": "KHISORA",
-              "name": "Khisora"
-            },
-            {
-              "code": "LILWADIH",
-              "name": "Lilwadih"
-            },
-            {
-              "code": "AMARTAL",
-              "name": "Amartal"
-            },
-            {
-              "code": "KIRARI",
-              "name": "Kirari"
-            },
-            {
-              "code": "TAROD",
-              "name": "Tarod"
-            },
-            {
-              "code": "ROGDA",
-              "name": "Rogda"
-            },
-            {
-              "code": "MURLIDIH_PAKRIYA_LATIA",
-              "name": "Murlidih Pakriya Latia."
-            },
-            {
-              "code": "PAKRIYA",
-              "name": "Pakriya"
-            },
-            {
-              "code": "LATIA",
-              "name": "Latia."
-            }
-          ]
-        },
-        {
-          "tehsilCode": "BALODA",
-          "tehsilName": "Baloda",
-          "villages": [
-            {
-              "code": "BALODA",
-              "name": "Baloda"
-            },
-            {
-              "code": "CHARPARA",
-              "name": "Charpara"
-            },
-            {
-              "code": "BELANDIYADIH",
-              "name": "Belandiyadih"
-            },
-            {
-              "code": "JHARRADIH",
-              "name": "Jharradih"
-            },
-            {
-              "code": "BUCHIHARDI",
-              "name": "Buchihardi."
-            }
-          ]
-        },
-        {
-          "tehsilCode": "PAMGARH",
-          "tehsilName": "Pamgarh",
-          "villages": [
-            {
-              "code": "CHANDIPARA",
-              "name": "Chandipara"
-            },
-            {
-              "code": "ROJHANDIH",
-              "name": "Rojhandih"
-            },
-            {
-              "code": "PAMGARH",
-              "name": "Pamgarh"
-            },
-            {
-              "code": "DONGAKHAHRAUD",
-              "name": "Dongakhahraud"
-            },
-            {
-              "code": "KUTRABOD",
-              "name": "Kutrabod"
-            },
-            {
-              "code": "BARGAON",
-              "name": "Bargaon"
-            },
-            {
-              "code": "CHEUDIH",
-              "name": "Cheudih"
-            }
-          ]
-        },
-        {
           "tehsilCode": "JAIJEPUR",
           "tehsilName": "Jaijepur",
           "villages": [
@@ -6835,6 +6926,112 @@
             {
               "code": "JARVE",
               "name": "Jarve."
+            }
+          ]
+        },
+        {
+          "tehsilCode": "ADBHAAR",
+          "tehsilName": "Adbhaar",
+          "villages": [
+            {
+              "code": "DHIMANI",
+              "name": "Dhimani"
+            },
+            {
+              "code": "BUNDELI",
+              "name": "Bundeli"
+            },
+            {
+              "code": "BANDORA",
+              "name": "Bandora"
+            },
+            {
+              "code": "ADBHAR",
+              "name": "Adbhar"
+            },
+            {
+              "code": "HARDI",
+              "name": "Hardi"
+            },
+            {
+              "code": "BANJARI",
+              "name": "Banjari"
+            },
+            {
+              "code": "SANJARI",
+              "name": "Sanjari"
+            },
+            {
+              "code": "CHARODA",
+              "name": "Charoda."
+            }
+          ]
+        },
+        {
+          "tehsilCode": "BARADWAR",
+          "tehsilName": "Baradwar",
+          "villages": [
+            {
+              "code": "PALADI",
+              "name": "Paladi"
+            },
+            {
+              "code": "PALADI_KHURD",
+              "name": "Paladi Khurd"
+            },
+            {
+              "code": "SARWANI",
+              "name": "Sarwani"
+            },
+            {
+              "code": "BARADWAR",
+              "name": "Baradwar"
+            },
+            {
+              "code": "SAKRELI",
+              "name": "Sakreli"
+            },
+            {
+              "code": "DUMRAPARA",
+              "name": "Dumrapara."
+            },
+            {
+              "code": "LAVSARA",
+              "name": "Lavsara"
+            },
+            {
+              "code": "BELHADIH",
+              "name": "Belhadih"
+            },
+            {
+              "code": "RANIGAON",
+              "name": "Ranigaon"
+            },
+            {
+              "code": "PASID",
+              "name": "Pasid"
+            },
+            {
+              "code": "SARAIPALI",
+              "name": "Saraipali"
+            },
+            {
+              "code": "KHUNTADAHRA",
+              "name": "Khuntadahra"
+            },
+            {
+              "code": "BHURSIDIH",
+              "name": "Bhursidih."
+            }
+          ]
+        },
+        {
+          "tehsilCode": "SAKTI_SARAGAON",
+          "tehsilName": "Saragaon",
+          "villages": [
+            {
+              "code": "DURAPA",
+              "name": "Durapa"
             }
           ]
         }
@@ -6918,10 +7115,6 @@
               "name": "Bhejapadar"
             },
             {
-              "code": "SUB_NAPAL",
-              "name": "Sub-Napal"
-            },
-            {
               "code": "BIJAPUT",
               "name": "Bijaput"
             },
@@ -6952,10 +7145,6 @@
             {
               "code": "KHIDKHAD",
               "name": "Khidkhad"
-            },
-            {
-              "code": "KUMHARI",
-              "name": "Kumhari"
             },
             {
               "code": "BAMHANI",
@@ -7078,6 +7267,20 @@
               "name": "Halbakchora"
             },
             {
+              "code": "UPANAPAL",
+              "name": "Upanapal"
+            },
+            {
+              "code": "KUMHALI",
+              "name": "Kumhali"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "BAKAWAND",
+          "tehsilName": "Bakawand",
+          "villages": [
+            {
               "code": "BELPUTI",
               "name": "Belputi"
             },
@@ -7174,9 +7377,25 @@
           ]
         },
         {
-          "tehsilCode": "PHARSGAON",
-          "tehsilName": "Pharsgaon",
+          "tehsilCode": "PHARSAGAON",
+          "tehsilName": "Pharsagaon",
           "villages": [
+            {
+              "code": "PASANGI",
+              "name": "Pasangi"
+            },
+            {
+              "code": "BANGAON",
+              "name": "Bangaon"
+            },
+            {
+              "code": "KARRABADAGAON",
+              "name": "Karrabadagaon"
+            },
+            {
+              "code": "CHICHADI",
+              "name": "Chichadi"
+            },
             {
               "code": "PHARSGAON",
               "name": "Pharsgaon"
@@ -7196,35 +7415,7 @@
             {
               "code": "PATLA",
               "name": "Patla"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "PHARSAGAON",
-          "tehsilName": "Pharsagaon",
-          "villages": [
-            {
-              "code": "PASANGI",
-              "name": "Pasangi"
             },
-            {
-              "code": "BANGAON",
-              "name": "Bangaon"
-            },
-            {
-              "code": "KARRABADAGAON",
-              "name": "Karrabadagaon"
-            },
-            {
-              "code": "CHICHADI",
-              "name": "Chichadi"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "FARASGAON",
-          "tehsilName": "Farasgaon",
-          "villages": [
             {
               "code": "JUGADAI",
               "name": "Jugadai"
@@ -7232,10 +7423,6 @@
             {
               "code": "PANDEYAATHGAON",
               "name": "Pandeyaathgaon"
-            },
-            {
-              "code": "BARKAI",
-              "name": "Barkai"
             },
             {
               "code": "KOTVEL",
@@ -7268,10 +7455,6 @@
               "name": "Batrali"
             },
             {
-              "code": "SARGIPAL",
-              "name": "Sargipal"
-            },
-            {
               "code": "TUMASKONADI",
               "name": "Tumaskonadi"
             },
@@ -7290,6 +7473,26 @@
             {
               "code": "VYALPUR",
               "name": "Vyalpur"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "KONDAGAON_BADERAJPUR",
+          "tehsilName": "Baderajpur",
+          "villages": [
+            {
+              "code": "SARGIPAL",
+              "name": "Sargipal"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "MAKDI",
+          "tehsilName": "Makdi",
+          "villages": [
+            {
+              "code": "BARKAI",
+              "name": "Barkai"
             }
           ]
         }
@@ -7341,7 +7544,13 @@
             {
               "code": "MANGALNAR",
               "name": "Mangalnar"
-            },
+            }
+          ]
+        },
+        {
+          "tehsilCode": "GANGALUR",
+          "tehsilName": "Gangalur",
+          "villages": [
             {
               "code": "PUSNAR",
               "name": "Pusnar"
@@ -7390,12 +7599,18 @@
               "name": "Sunamguda"
             },
             {
-              "code": "DHONDRA",
-              "name": "Dhondra"
-            },
-            {
               "code": "FANDIGUDA",
               "name": "Fandiguda"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "SUKMA_BADERAJPUR",
+          "tehsilName": "Baderajpur",
+          "villages": [
+            {
+              "code": "DHONDRA",
+              "name": "Dhondra"
             }
           ]
         }
@@ -7495,126 +7710,44 @@
               "name": "Uslapur"
             },
             {
-              "code": "KURUD",
-              "name": "Kurud"
-            },
-            {
-              "code": "BHATAGAO",
-              "name": "Bhatagao"
-            },
-            {
-              "code": "RAKHI",
-              "name": "Rakhi"
-            },
-            {
-              "code": "CHARMUDIYA",
-              "name": "Charmudiya"
-            },
-            {
-              "code": "BHOTHLI",
-              "name": "Bhothli"
-            },
-            {
-              "code": "KUHKUHA",
-              "name": "Kuhkuha"
-            },
-            {
-              "code": "BHARDA",
-              "name": "Bharda"
-            },
-            {
               "code": "NAWAGAO",
               "name": "Nawagao"
             },
             {
-              "code": "UMARDAA",
-              "name": "Umardaa"
+              "code": "BANJARI",
+              "name": "Banjari"
             },
             {
-              "code": "CHHARRA",
-              "name": "Chharra"
+              "code": "AMADI",
+              "name": "Amadi"
             },
             {
-              "code": "KANHARPURI",
-              "name": "Kanharpuri"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "SIHAWA",
-          "tehsilName": "Sihawa",
-          "villages": [
-            {
-              "code": "NAGARI",
-              "name": "Nagari"
+              "code": "RAWA",
+              "name": "Rawa"
             },
             {
-              "code": "GOREGAO",
-              "name": "Goregao"
+              "code": "TARSIWA",
+              "name": "Tarsiwa"
             },
             {
-              "code": "AMALI",
-              "name": "Amali"
+              "code": "BHANPURI",
+              "name": "Bhanpuri"
             },
             {
-              "code": "SAMBALPUR",
-              "name": "Sambalpur"
+              "code": "POTIYADIH",
+              "name": "Potiyadih"
             },
             {
-              "code": "CHIPLIPARA",
-              "name": "Chiplipara"
+              "code": "PARASTARAI",
+              "name": "Parastarai"
             },
             {
-              "code": "BHILBHADAR",
-              "name": "Bhilbhadar"
+              "code": "KHARTULI",
+              "name": "Khartuli"
             },
             {
-              "code": "DOGARDULA",
-              "name": "Dogardula"
-            },
-            {
-              "code": "HARDIBHAT",
-              "name": "Hardibhat"
-            },
-            {
-              "code": "BHITARRAS",
-              "name": "Bhitarras"
-            },
-            {
-              "code": "SIHAWA",
-              "name": "Sihawa"
-            },
-            {
-              "code": "SIRSIDA",
-              "name": "Sirsida"
-            },
-            {
-              "code": "BODSEMRA",
-              "name": "Bodsemra"
-            },
-            {
-              "code": "BIRANPUR",
-              "name": "Biranpur"
-            },
-            {
-              "code": "MODE",
-              "name": "Mode"
-            },
-            {
-              "code": "SAKARA",
-              "name": "Sakara"
-            },
-            {
-              "code": "CHURIYARA",
-              "name": "Churiyara"
-            },
-            {
-              "code": "CHIPLI",
-              "name": "Chipli"
-            },
-            {
-              "code": "DEVPUR",
-              "name": "Devpur."
+              "code": "LOHARSI",
+              "name": "Loharsi."
             }
           ]
         },
@@ -7775,19 +7908,75 @@
             {
               "code": "BHENDRA",
               "name": "Bhendra."
+            },
+            {
+              "code": "MOKHA",
+              "name": "Mokha"
+            },
+            {
+              "code": "AMLIDIH",
+              "name": "Amlidih"
+            },
+            {
+              "code": "MADAIBHAT",
+              "name": "Madaibhat"
+            },
+            {
+              "code": "BAGTARAI",
+              "name": "Bagtarai"
+            },
+            {
+              "code": "KURRA_446823",
+              "name": "Kurra"
             }
           ]
         },
         {
-          "tehsilCode": "DARBA",
-          "tehsilName": "Darba",
+          "tehsilCode": "KURUD",
+          "tehsilName": "Kurud",
           "villages": [
+            {
+              "code": "KURUD",
+              "name": "Kurud"
+            },
+            {
+              "code": "RAKHI",
+              "name": "Rakhi"
+            },
+            {
+              "code": "CHARMUDIYA",
+              "name": "Charmudiya"
+            },
+            {
+              "code": "BHOTHLI",
+              "name": "Bhothli"
+            },
+            {
+              "code": "KUHKUHA",
+              "name": "Kuhkuha"
+            },
+            {
+              "code": "BHARDA",
+              "name": "Bharda"
+            },
+            {
+              "code": "UMARDAA",
+              "name": "Umardaa"
+            },
+            {
+              "code": "CHHARRA",
+              "name": "Chharra"
+            },
+            {
+              "code": "KANHARPURI",
+              "name": "Kanharpuri"
+            },
             {
               "code": "DARBA",
               "name": "Darba"
             },
             {
-              "code": "BHARDA",
+              "code": "BHARDA_DUP1572",
               "name": "Bharda"
             },
             {
@@ -7879,70 +8068,90 @@
               "name": "Nawagao"
             },
             {
-              "code": "BANJARI",
-              "name": "Banjari"
-            },
-            {
               "code": "ATUNG",
               "name": "Atung."
+            },
+            {
+              "code": "BHATAGAO",
+              "name": "Bhatagao"
             }
           ]
         },
         {
-          "tehsilCode": "AMADI",
-          "tehsilName": "Amadi",
+          "tehsilCode": "NAGRI",
+          "tehsilName": "Nagri",
           "villages": [
             {
-              "code": "AMADI",
-              "name": "Amadi"
+              "code": "NAGARI",
+              "name": "Nagari"
             },
             {
-              "code": "MOKHA",
-              "name": "Mokha"
+              "code": "GOREGAO",
+              "name": "Goregao"
             },
             {
-              "code": "AMLIDIH",
-              "name": "Amlidih"
+              "code": "AMALI",
+              "name": "Amali"
             },
             {
-              "code": "MADAIBHAT",
-              "name": "Madaibhat"
+              "code": "SAMBALPUR",
+              "name": "Sambalpur"
             },
             {
-              "code": "BAGTARAI",
-              "name": "Bagtarai"
+              "code": "CHIPLIPARA",
+              "name": "Chiplipara"
             },
             {
-              "code": "KURRA",
-              "name": "Kurra"
+              "code": "BHILBHADAR",
+              "name": "Bhilbhadar"
             },
             {
-              "code": "RAWA",
-              "name": "Rawa"
+              "code": "DOGARDULA",
+              "name": "Dogardula"
             },
             {
-              "code": "TARSIWA",
-              "name": "Tarsiwa"
+              "code": "HARDIBHAT",
+              "name": "Hardibhat"
             },
             {
-              "code": "BHANPURI",
-              "name": "Bhanpuri"
+              "code": "BHITARRAS",
+              "name": "Bhitarras"
             },
             {
-              "code": "POTIYADIH",
-              "name": "Potiyadih"
+              "code": "SIHAWA",
+              "name": "Sihawa"
             },
             {
-              "code": "PARASTARAI",
-              "name": "Parastarai"
+              "code": "SIRSIDA",
+              "name": "Sirsida"
             },
             {
-              "code": "KHARTULI",
-              "name": "Khartuli"
+              "code": "BODSEMRA",
+              "name": "Bodsemra"
             },
             {
-              "code": "LOHARSI",
-              "name": "Loharsi."
+              "code": "BIRANPUR",
+              "name": "Biranpur"
+            },
+            {
+              "code": "MODE",
+              "name": "Mode"
+            },
+            {
+              "code": "SAKARA",
+              "name": "Sakara"
+            },
+            {
+              "code": "CHURIYARA",
+              "name": "Churiyara"
+            },
+            {
+              "code": "CHIPLI",
+              "name": "Chipli"
+            },
+            {
+              "code": "DEVPUR",
+              "name": "Devpur."
             }
           ]
         }
@@ -8000,10 +8209,6 @@
             {
               "code": "RISALI",
               "name": "Risali"
-            },
-            {
-              "code": "MARODA",
-              "name": "Maroda"
             },
             {
               "code": "JORATARAI",
@@ -8130,18 +8335,6 @@
               "name": "Khursul"
             },
             {
-              "code": "GANIYARI",
-              "name": "Ganiyari"
-            },
-            {
-              "code": "PIPARCHHEDI",
-              "name": "Piparchhedi"
-            },
-            {
-              "code": "RASAMADA",
-              "name": "Rasamada"
-            },
-            {
               "code": "SILODA",
               "name": "Siloda"
             },
@@ -8156,10 +8349,6 @@
             {
               "code": "ANJORA_KHA",
               "name": "Anjora (Kha)"
-            },
-            {
-              "code": "THANOD",
-              "name": "Thanod"
             },
             {
               "code": "BIREJHAR",
@@ -8182,10 +8371,6 @@
               "name": "Hanoda"
             },
             {
-              "code": "KODIYA",
-              "name": "Kodiya"
-            },
-            {
               "code": "KHAMHARIYA",
               "name": "Khamhariya"
             },
@@ -8204,19 +8389,37 @@
             {
               "code": "DUMARDIH",
               "name": "Dumardih"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "BHILAI",
-          "tehsilName": "Bhilai",
-          "villages": [
+            },
+            {
+              "code": "MADODA",
+              "name": "Madoda"
+            },
+            {
+              "code": "GANIYARI_442580",
+              "name": "Ganiyari"
+            },
+            {
+              "code": "PIPERCHHEDI",
+              "name": "Piperchhedi"
+            },
+            {
+              "code": "RASMEDA",
+              "name": "Rasmeda"
+            },
+            {
+              "code": "THANAUD",
+              "name": "Thanaud"
+            },
+            {
+              "code": "KAUDIYA",
+              "name": "Kaudiya"
+            },
             {
               "code": "KURUD",
               "name": "Kurud"
             },
             {
-              "code": "KHAMHARIYA",
+              "code": "KHAMHARIYA_442591",
               "name": "Khamhariya"
             },
             {
@@ -8224,12 +8427,12 @@
               "name": "Kohka"
             },
             {
-              "code": "JUNVANI",
-              "name": "Junvani"
+              "code": "JUNWANI",
+              "name": "Junwani"
             },
             {
-              "code": "AAMDI",
-              "name": "Aamdi"
+              "code": "AMDI",
+              "name": "Amdi"
             },
             {
               "code": "SUPELA",
@@ -8252,12 +8455,12 @@
               "name": "Khursipar"
             },
             {
-              "code": "RUABHANDHA",
-              "name": "Ruabhandha"
+              "code": "RUABANDHA",
+              "name": "Ruabandha"
             },
             {
-              "code": "NAVAGAON",
-              "name": "Navagaon"
+              "code": "NAWAGAON",
+              "name": "Nawagaon"
             },
             {
               "code": "BORIYA",
@@ -8268,24 +8471,26 @@
               "name": "Soth"
             },
             {
-              "code": "PURENA",
-              "name": "Purena"
-            },
-            {
               "code": "BAWLI",
               "name": "Bawli"
             },
             {
-              "code": "HINGANA",
-              "name": "Hingana"
+              "code": "HINGNA",
+              "name": "Hingna"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "BHILAI",
+          "tehsilName": "Bhilai",
+          "villages": [
+            {
+              "code": "PURENA",
+              "name": "Purena"
             },
             {
               "code": "CHARODA",
               "name": "Charoda"
-            },
-            {
-              "code": "BHILAI",
-              "name": "Bhilai"
             },
             {
               "code": "AKLORDIH",
@@ -8314,10 +8519,6 @@
             {
               "code": "DEVBALODA",
               "name": "Devbaloda"
-            },
-            {
-              "code": "SIRSAKLA",
-              "name": "Sirsakla"
             },
             {
               "code": "URLA",
@@ -8362,6 +8563,14 @@
             {
               "code": "SURDUNG",
               "name": "Surdung"
+            },
+            {
+              "code": "BHILAI_3",
+              "name": "Bhilai-3"
+            },
+            {
+              "code": "SIRSAKALA",
+              "name": "Sirsakala"
             }
           ]
         },
@@ -8403,7 +8612,7 @@
             },
             {
               "code": "MAHAKA_KHURD",
-              "name": "Mahaka khurd"
+              "name": "Mahaka Khurd"
             },
             {
               "code": "PAHANDOR",
@@ -8412,10 +8621,6 @@
             {
               "code": "KARSA",
               "name": "Karsa"
-            },
-            {
-              "code": "PACHPEDI",
-              "name": "Pachpedi"
             },
             {
               "code": "AUNDHI",
@@ -8522,7 +8727,11 @@
               "name": "Sonpur"
             },
             {
-              "code": "KHAMHARIYA",
+              "code": "PANCHPEDI",
+              "name": "Panchpedi"
+            },
+            {
+              "code": "KHAMHARIYA_442646",
               "name": "Khamhariya"
             }
           ]
@@ -8536,100 +8745,12 @@
               "name": "Khapri"
             },
             {
-              "code": "PACHDEVRI",
-              "name": "Pachdevri"
-            },
-            {
-              "code": "SANKRA",
-              "name": "Sankra"
-            },
-            {
-              "code": "DHABA",
-              "name": "Dhaba"
-            },
-            {
-              "code": "MURRA",
-              "name": "Murra"
-            },
-            {
-              "code": "NANDAURI",
-              "name": "Nandauri"
-            },
-            {
-              "code": "RIGANI",
-              "name": "Rigani"
-            },
-            {
-              "code": "CHETUA",
-              "name": "Chetua"
-            },
-            {
-              "code": "MOHADI",
-              "name": "Mohadi"
-            },
-            {
-              "code": "LIMTARA",
-              "name": "Limtara"
-            },
-            {
-              "code": "SURJIDIH",
-              "name": "Surjidih"
-            },
-            {
-              "code": "KADRAKA",
-              "name": "Kadraka"
-            },
-            {
-              "code": "BORAI",
-              "name": "Borai"
-            },
-            {
-              "code": "ACHHOTI",
-              "name": "Achhoti"
-            },
-            {
-              "code": "MURMUNDA",
-              "name": "Murmunda"
-            },
-            {
               "code": "MUDPAR",
               "name": "Mudpar"
             },
             {
-              "code": "OKHARA",
-              "name": "Okhara"
-            },
-            {
-              "code": "NARDHA",
-              "name": "Nardha"
-            },
-            {
-              "code": "KHERDHA",
-              "name": "Kherdha"
-            },
-            {
-              "code": "SEMRIYA",
-              "name": "Semriya"
-            },
-            {
-              "code": "BAGDUMAR",
-              "name": "Bagdumar"
-            },
-            {
-              "code": "AHERI",
-              "name": "Aheri"
-            },
-            {
               "code": "BIREBHAT",
               "name": "Birebhat"
-            },
-            {
-              "code": "SEWTI",
-              "name": "Sewti"
-            },
-            {
-              "code": "POTIYA",
-              "name": "Potiya"
             },
             {
               "code": "DHAMDHA",
@@ -8702,10 +8823,6 @@
               "name": "Pitoura"
             },
             {
-              "code": "DEURKALA",
-              "name": "Deurkala"
-            },
-            {
               "code": "POTIYA",
               "name": "Potiya"
             },
@@ -8716,6 +8833,104 @@
             {
               "code": "SANDI",
               "name": "Sandi"
+            },
+            {
+              "code": "PACHDEVRI",
+              "name": "Pachdevri"
+            },
+            {
+              "code": "SANKRA",
+              "name": "Sankra"
+            },
+            {
+              "code": "DHABA",
+              "name": "Dhaba"
+            },
+            {
+              "code": "MURRA",
+              "name": "Murra"
+            },
+            {
+              "code": "NANDAURI",
+              "name": "Nandauri"
+            },
+            {
+              "code": "RIGNI",
+              "name": "Rigni"
+            },
+            {
+              "code": "CHETUA",
+              "name": "Chetua"
+            },
+            {
+              "code": "MOHADI",
+              "name": "Mohadi"
+            },
+            {
+              "code": "LIMTARA",
+              "name": "Limtara"
+            },
+            {
+              "code": "SURJIDIH",
+              "name": "Surjidih"
+            },
+            {
+              "code": "KADRAKA",
+              "name": "Kadraka"
+            },
+            {
+              "code": "BORAI",
+              "name": "Borai"
+            },
+            {
+              "code": "ACHHOTI",
+              "name": "Achhoti"
+            },
+            {
+              "code": "MURMUNDA",
+              "name": "Murmunda"
+            },
+            {
+              "code": "OKHARA",
+              "name": "Okhara"
+            },
+            {
+              "code": "NARDHA",
+              "name": "Nardha"
+            },
+            {
+              "code": "KHERDHA",
+              "name": "Kherdha"
+            },
+            {
+              "code": "SEMRIYA",
+              "name": "Semriya"
+            },
+            {
+              "code": "BAGDUMAR",
+              "name": "Bagdumar"
+            },
+            {
+              "code": "AHERI",
+              "name": "Aheri"
+            },
+            {
+              "code": "DEURJHAL",
+              "name": "Deurjhal"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "BORI",
+          "tehsilName": "Bori",
+          "villages": [
+            {
+              "code": "SEWTI",
+              "name": "Sewti"
+            },
+            {
+              "code": "POTIYA",
+              "name": "Potiya"
             }
           ]
         }
@@ -8741,10 +8956,6 @@
             {
               "code": "MOHBHATTHA",
               "name": "Mohbhattha"
-            },
-            {
-              "code": "SINGHORI",
-              "name": "Singhori"
             },
             {
               "code": "KOBIYA",
@@ -8791,10 +9002,6 @@
               "name": "Mohtara"
             },
             {
-              "code": "BHOINA_BHATHA",
-              "name": "Bhoina Bhatha"
-            },
-            {
               "code": "GANGPUR",
               "name": "Gangpur"
             },
@@ -8803,20 +9010,8 @@
               "name": "Sirvabhandha"
             },
             {
-              "code": "BAHUNAWAAGAON",
-              "name": "Bahunawaagaon"
-            },
-            {
-              "code": "MURKI",
-              "name": "Murki"
-            },
-            {
               "code": "HATHMUDI",
               "name": "Hathmudi"
-            },
-            {
-              "code": "KATELI",
-              "name": "Kateli"
             },
             {
               "code": "OTEBANDH",
@@ -8827,20 +9022,8 @@
               "name": "Khilora"
             },
             {
-              "code": "FARI",
-              "name": "Fari"
-            },
-            {
               "code": "TILAIKUNDA",
               "name": "Tilaikunda"
-            },
-            {
-              "code": "BIJABHATHA",
-              "name": "Bijabhatha"
-            },
-            {
-              "code": "BORBHATTHI",
-              "name": "Borbhatthi"
             },
             {
               "code": "GUNARBOD",
@@ -8857,6 +9040,38 @@
             {
               "code": "MATKA",
               "name": "Matka"
+            },
+            {
+              "code": "SINGHAURI",
+              "name": "Singhauri"
+            },
+            {
+              "code": "BHOYINA_BHATHA",
+              "name": "Bhoyina Bhatha"
+            },
+            {
+              "code": "BAHUNAWAGAON",
+              "name": "Bahunawagaon"
+            },
+            {
+              "code": "BHURKI",
+              "name": "Bhurki"
+            },
+            {
+              "code": "KANTELI",
+              "name": "Kanteli"
+            },
+            {
+              "code": "PHARI",
+              "name": "Phari"
+            },
+            {
+              "code": "BIJABHAT",
+              "name": "Bijabhat"
+            },
+            {
+              "code": "CHORBHATTHI",
+              "name": "Chorbhatthi"
             }
           ]
         },
@@ -8911,10 +9126,6 @@
               "name": "Bahera"
             },
             {
-              "code": "BANSA",
-              "name": "Bansa"
-            },
-            {
               "code": "BORIYA",
               "name": "Boriya"
             },
@@ -8929,36 +9140,10 @@
             {
               "code": "SILGHAT",
               "name": "Silghat"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "MARO",
-          "tehsilName": "Maro",
-          "villages": [
-            {
-              "code": "MARO",
-              "name": "Maro"
             },
             {
-              "code": "DOHTRA",
-              "name": "Dohtra"
-            },
-            {
-              "code": "LALPUR",
-              "name": "Lalpur"
-            },
-            {
-              "code": "JHULNA",
-              "name": "Jhulna"
-            },
-            {
-              "code": "CHAKRAWAY",
-              "name": "Chakraway"
-            },
-            {
-              "code": "GUNJERA",
-              "name": "Gunjera"
+              "code": "BACHEDI",
+              "name": "Bachedi"
             }
           ]
         },
@@ -9005,9 +9190,41 @@
           ]
         },
         {
-          "tehsilCode": "PARPORI",
-          "tehsilName": "Parpori",
+          "tehsilCode": "DEVKAR",
+          "tehsilName": "Devkar",
           "villages": [
+            {
+              "code": "DEVKAR",
+              "name": "Devkar"
+            },
+            {
+              "code": "KHURUSBOD",
+              "name": "Khurusbod"
+            },
+            {
+              "code": "JAMGAON",
+              "name": "Jamgaon"
+            },
+            {
+              "code": "BASIN",
+              "name": "Basin"
+            },
+            {
+              "code": "RAKHI",
+              "name": "Rakhi"
+            },
+            {
+              "code": "AKALWADA",
+              "name": "Akalwada"
+            },
+            {
+              "code": "NAUKESHA",
+              "name": "Naukesha"
+            },
+            {
+              "code": "DEHRI",
+              "name": "Dehri"
+            },
             {
               "code": "PARPODI",
               "name": "Parpodi"
@@ -9025,12 +9242,8 @@
               "name": "Dhaurabhatha"
             },
             {
-              "code": "MURALI",
-              "name": "Murali"
-            },
-            {
-              "code": "BANJARPUR",
-              "name": "Banjarpur"
+              "code": "KURLU",
+              "name": "Kurlu"
             },
             {
               "code": "GATAPAR",
@@ -9047,8 +9260,48 @@
           ]
         },
         {
-          "tehsilCode": "BEMETARA_NAVAGARH",
-          "tehsilName": "Navagarh",
+          "tehsilCode": "BHIMBHORI",
+          "tehsilName": "Bhimbhori",
+          "villages": [
+            {
+              "code": "BANSA",
+              "name": "Bansa"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "NANDGHAT",
+          "tehsilName": "Nandghat",
+          "villages": [
+            {
+              "code": "MARO",
+              "name": "Maro"
+            },
+            {
+              "code": "DOHTRA",
+              "name": "Dohtra"
+            },
+            {
+              "code": "LALPUR",
+              "name": "Lalpur"
+            },
+            {
+              "code": "JHULNA",
+              "name": "Jhulna"
+            },
+            {
+              "code": "CHAKRAWAY",
+              "name": "Chakraway"
+            },
+            {
+              "code": "GUNJERA",
+              "name": "Gunjera"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "NAWAGARH",
+          "tehsilName": "Nawagarh",
           "villages": [
             {
               "code": "NAWAGARH",
@@ -9123,48 +9376,6 @@
               "name": "Salheghori"
             }
           ]
-        },
-        {
-          "tehsilCode": "DEVKAR",
-          "tehsilName": "Devkar",
-          "villages": [
-            {
-              "code": "DEVKAR",
-              "name": "Devkar"
-            },
-            {
-              "code": "KHURUSBOD",
-              "name": "Khurusbod"
-            },
-            {
-              "code": "JAMGAON",
-              "name": "Jamgaon"
-            },
-            {
-              "code": "BASIN",
-              "name": "Basin"
-            },
-            {
-              "code": "RAKHI",
-              "name": "Rakhi"
-            },
-            {
-              "code": "AKALWADA",
-              "name": "Akalwada"
-            },
-            {
-              "code": "BACHEDI",
-              "name": "Bachedi"
-            },
-            {
-              "code": "NAUKESHA",
-              "name": "Naukesha"
-            },
-            {
-              "code": "DEHRI",
-              "name": "Dehri"
-            }
-          ]
         }
       ]
     },
@@ -9177,10 +9388,6 @@
           "tehsilCode": "DANTEWADA",
           "tehsilName": "Dantewada",
           "villages": [
-            {
-              "code": "KARLI",
-              "name": "Karli"
-            },
             {
               "code": "TEKNAR",
               "name": "Teknar"
@@ -9266,24 +9473,6 @@
           ]
         },
         {
-          "tehsilCode": "GEEDAM",
-          "tehsilName": "Geedam",
-          "villages": [
-            {
-              "code": "GEEDAM",
-              "name": "Geedam"
-            },
-            {
-              "code": "HOARNAR",
-              "name": "Hoarnar"
-            },
-            {
-              "code": "HAARAM",
-              "name": "Haaram"
-            }
-          ]
-        },
-        {
           "tehsilCode": "BARSUR",
           "tehsilName": "Barsur",
           "villages": [
@@ -9298,6 +9487,28 @@
             {
               "code": "MUCHNAR",
               "name": "Muchnar"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "GIDAM",
+          "tehsilName": "Gidam",
+          "villages": [
+            {
+              "code": "KARLI",
+              "name": "Karli"
+            },
+            {
+              "code": "GEEDAM",
+              "name": "Geedam"
+            },
+            {
+              "code": "HAARAM",
+              "name": "Haaram"
+            },
+            {
+              "code": "HOARNAR",
+              "name": "Hoarnar"
             }
           ]
         }
@@ -9319,10 +9530,6 @@
             {
               "code": "CHANTAPARA",
               "name": "Chantapara"
-            },
-            {
-              "code": "OLD",
-              "name": "Old"
             },
             {
               "code": "TORWA",
@@ -9385,40 +9592,8 @@
               "name": "Juna Bilaspur"
             },
             {
-              "code": "TORWA",
-              "name": "Torwa"
-            },
-            {
               "code": "JARHABHATHA",
               "name": "Jarhabhatha"
-            },
-            {
-              "code": "KUDUDANDA",
-              "name": "Kududanda"
-            },
-            {
-              "code": "SARKANDA",
-              "name": "Sarkanda"
-            },
-            {
-              "code": "CHANTIDIH",
-              "name": "Chantidih"
-            },
-            {
-              "code": "USLAPUR",
-              "name": "Uslapur"
-            },
-            {
-              "code": "AMERI",
-              "name": "Ameri"
-            },
-            {
-              "code": "BIRKONA",
-              "name": "Birkona"
-            },
-            {
-              "code": "KONI",
-              "name": "Koni"
             },
             {
               "code": "KHAMTARAI",
@@ -9429,32 +9604,12 @@
               "name": "Bahtaraai"
             },
             {
-              "code": "LINGIYADIH",
-              "name": "Lingiyadih"
-            },
-            {
-              "code": "MANGALA",
-              "name": "Mangala"
-            },
-            {
               "code": "PARSADA",
               "name": "Parsada"
             },
             {
               "code": "BANNAKADIH",
               "name": "Bannakadih"
-            },
-            {
-              "code": "NAGPURA",
-              "name": "Nagpura"
-            },
-            {
-              "code": "DEORIKHURD",
-              "name": "Deorikhurd"
-            },
-            {
-              "code": "DOMUHANI",
-              "name": "Domuhani"
             },
             {
               "code": "MAHMAD",
@@ -9473,10 +9628,6 @@
               "name": "Dheka"
             },
             {
-              "code": "MOPKA",
-              "name": "Mopka"
-            },
-            {
               "code": "FADAHAKHAR",
               "name": "Fadahakhar"
             },
@@ -9489,28 +9640,8 @@
               "name": "Tifra"
             },
             {
-              "code": "SENDRI",
-              "name": "Sendri"
-            },
-            {
-              "code": "KACHHAR",
-              "name": "Kachhar"
-            },
-            {
               "code": "RAMAT_LA",
               "name": "Ramat La"
-            },
-            {
-              "code": "SEMERTALA",
-              "name": "Semertala"
-            },
-            {
-              "code": "BAIMA",
-              "name": "Baima"
-            },
-            {
-              "code": "NAGAI",
-              "name": "Nagai"
             },
             {
               "code": "HARDIDIH",
@@ -9553,12 +9684,20 @@
               "name": "Dhuma"
             },
             {
-              "code": "KONI",
-              "name": "Koni"
+              "code": "BIRKONI",
+              "name": "Birkoni"
             },
             {
-              "code": "KONI",
-              "name": "Koni"
+              "code": "SEMARTAL",
+              "name": "Semartal"
+            },
+            {
+              "code": "MATIYARI",
+              "name": "Matiyari"
+            },
+            {
+              "code": "MOHRA",
+              "name": "Mohra"
             }
           ]
         },
@@ -9567,92 +9706,16 @@
           "tehsilName": "Bilha",
           "villages": [
             {
-              "code": "KHAPRAKHOL",
-              "name": "Khaprakhol"
-            },
-            {
-              "code": "MAGARUCHHALA",
-              "name": "Magaruchhala"
-            },
-            {
-              "code": "LIMTARI",
-              "name": "Limtari"
-            },
-            {
-              "code": "NAGARODI",
-              "name": "Nagarodi"
-            },
-            {
-              "code": "KADAR",
-              "name": "Kadar"
-            },
-            {
-              "code": "DHAMANI",
-              "name": "Dhamani"
-            },
-            {
-              "code": "CHAKARBHATHA",
-              "name": "Chakarbhatha"
-            },
-            {
-              "code": "TILSARA",
-              "name": "Tilsara"
-            },
-            {
-              "code": "MUDHIPAR",
-              "name": "Mudhipar"
-            },
-            {
-              "code": "SEWAR",
-              "name": "Sewar"
-            },
-            {
               "code": "PARSADA",
               "name": "Parsada"
-            },
-            {
-              "code": "BHATGAON",
-              "name": "Bhatgaon"
-            },
-            {
-              "code": "PENDRIDIH",
-              "name": "Pendridih"
             },
             {
               "code": "KHAMHARDIH",
               "name": "Khamhardih"
             },
             {
-              "code": "HARDI",
-              "name": "Hardi"
-            },
-            {
               "code": "BOHARDIH",
               "name": "Bohardih"
-            },
-            {
-              "code": "RAHANGI",
-              "name": "Rahangi"
-            },
-            {
-              "code": "FADHA",
-              "name": "Fadha"
-            },
-            {
-              "code": "BODRI_N_P",
-              "name": "Bodri N.P."
-            },
-            {
-              "code": "HARDIKALA",
-              "name": "Hardikala"
-            },
-            {
-              "code": "SILPAHARI",
-              "name": "Silpahari"
-            },
-            {
-              "code": "BODSARA",
-              "name": "Bodsara"
             },
             {
               "code": "UMARIA",
@@ -9660,7 +9723,7 @@
             },
             {
               "code": "KESLA",
-              "name": "Kesla"
+              "name": "Keshla"
             },
             {
               "code": "HIRRI_NIPANIA",
@@ -9669,6 +9732,14 @@
             {
               "code": "PATHARKHAN",
               "name": "Patharkhan"
+            },
+            {
+              "code": "AMERI",
+              "name": "Ameri"
+            },
+            {
+              "code": "BILHA",
+              "name": "Bilha"
             }
           ]
         },
@@ -9743,10 +9814,6 @@
             {
               "code": "BINAURI",
               "name": "Binauri"
-            },
-            {
-              "code": "SAKARI",
-              "name": "Sakari"
             },
             {
               "code": "KATHAKONI",
@@ -9829,8 +9896,16 @@
               "name": "Bhauwakapa"
             },
             {
-              "code": "GHONGHA",
-              "name": "Ghongha"
+              "code": "GHUTKU_DUP2723",
+              "name": "Ghutku"
+            },
+            {
+              "code": "LAMER_438675",
+              "name": "Lamer"
+            },
+            {
+              "code": "GHONGHADIH",
+              "name": "Ghonghadih"
             }
           ]
         },
@@ -9857,10 +9932,6 @@
             {
               "code": "PADARIA",
               "name": "Padaria"
-            },
-            {
-              "code": "BELSARI",
-              "name": "Belsari"
             },
             {
               "code": "NGOI",
@@ -9909,6 +9980,14 @@
             {
               "code": "TIHALDIH",
               "name": "Tihaldih"
+            },
+            {
+              "code": "SAKARI",
+              "name": "Sakari"
+            },
+            {
+              "code": "KAMODA",
+              "name": "Kamoda"
             }
           ]
         },
@@ -9917,20 +9996,12 @@
           "tehsilName": "Masturi",
           "villages": [
             {
-              "code": "LIMTARA",
-              "name": "Limtara"
-            },
-            {
               "code": "DARRIGHAT",
               "name": "Darrighat"
             },
             {
               "code": "LAWAR",
               "name": "Lawar"
-            },
-            {
-              "code": "PODI",
-              "name": "Podi"
             },
             {
               "code": "KARRA",
@@ -9943,10 +10014,6 @@
             {
               "code": "BINEKA",
               "name": "Bineka"
-            },
-            {
-              "code": "BIDIYADIH",
-              "name": "Bidiyadih"
             },
             {
               "code": "DAGANIA",
@@ -10055,6 +10122,10 @@
             {
               "code": "GATAURA",
               "name": "Gataura"
+            },
+            {
+              "code": "KONI",
+              "name": "Koni"
             }
           ]
         },
@@ -10093,6 +10164,78 @@
             {
               "code": "BODRI_MAN_7",
               "name": "Bodri Man 7"
+            },
+            {
+              "code": "NAGPURA",
+              "name": "Nagpura"
+            },
+            {
+              "code": "KHAPRAKHOL",
+              "name": "Khaprakhol"
+            },
+            {
+              "code": "MAGARUCHHALA",
+              "name": "Magaruchhala"
+            },
+            {
+              "code": "LIMTARI",
+              "name": "Limtari"
+            },
+            {
+              "code": "NAGARODI",
+              "name": "Nagarodi"
+            },
+            {
+              "code": "KADAR",
+              "name": "Kadar"
+            },
+            {
+              "code": "DHAMANI",
+              "name": "Dhamani"
+            },
+            {
+              "code": "CHAKARBHATHA",
+              "name": "Chakarbhatha"
+            },
+            {
+              "code": "TILSARA",
+              "name": "Tilsara"
+            },
+            {
+              "code": "MUDHIPAR",
+              "name": "Mudhipar"
+            },
+            {
+              "code": "BHATGAON",
+              "name": "Bhatgaon"
+            },
+            {
+              "code": "PENDRIDIH",
+              "name": "Pendridih"
+            },
+            {
+              "code": "HARDI",
+              "name": "Hardi"
+            },
+            {
+              "code": "RAHANGI",
+              "name": "Rahangi"
+            },
+            {
+              "code": "FADHA",
+              "name": "Fadha"
+            },
+            {
+              "code": "BODRI_NP",
+              "name": "Bodri N.P."
+            },
+            {
+              "code": "SILPAHARI",
+              "name": "Silpahari"
+            },
+            {
+              "code": "BODSARA",
+              "name": "Bodsara"
             }
           ]
         },
@@ -10123,10 +10266,6 @@
             {
               "code": "KOTA",
               "name": "Kota"
-            },
-            {
-              "code": "KOTA_1_2",
-              "name": "Kota 1+2"
             },
             {
               "code": "KHURDUR",
@@ -10165,10 +10304,6 @@
             {
               "code": "CHERKABANDHA",
               "name": "Cherkabandha"
-            },
-            {
-              "code": "AMARMARA",
-              "name": "Amarmara"
             },
             {
               "code": "BHAISAJHAR",
@@ -10217,6 +10352,10 @@
             {
               "code": "RATANPUR_NAGAR_PANCHAYAT",
               "name": "Ratanpur (Nagar) Panchayat)"
+            },
+            {
+              "code": "UMARMARA",
+              "name": "Umarmara"
             }
           ]
         },
@@ -10255,6 +10394,14 @@
             {
               "code": "PAKARIA",
               "name": "Pakaria"
+            },
+            {
+              "code": "HARDIKALA",
+              "name": "Hardikala"
+            },
+            {
+              "code": "BIDIYADIH",
+              "name": "Bidiyadih"
             }
           ]
         },
@@ -10315,14 +10462,6 @@
               "name": "Khajri"
             },
             {
-              "code": "MATIYARI",
-              "name": "Matiyari"
-            },
-            {
-              "code": "MOHRA",
-              "name": "Mohra"
-            },
-            {
               "code": "BAREILLY",
               "name": "Bareilly"
             },
@@ -10341,6 +10480,14 @@
             {
               "code": "KAOUATAL",
               "name": "Kaouatal"
+            },
+            {
+              "code": "USLAPUR",
+              "name": "Uslapur"
+            },
+            {
+              "code": "PODI",
+              "name": "Podi"
             }
           ]
         },
@@ -10351,16 +10498,18 @@
             {
               "code": "SELLER",
               "name": "Seller"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "JARAHAGAON",
-          "tehsilName": "Jarahagaon",
-          "villages": [
+            },
             {
-              "code": "BARELA",
-              "name": "Barela"
+              "code": "BAIMA",
+              "name": "Baima"
+            },
+            {
+              "code": "NAGOI",
+              "name": "Nagoi"
+            },
+            {
+              "code": "SEWAR",
+              "name": "Sewar"
             }
           ]
         }
@@ -10481,14 +10630,6 @@
             },
             {
               "code": "RAMHEPUR",
-              "name": "Ramhepur"
-            },
-            {
-              "code": "RAMHEPUR_437715",
-              "name": "Ramhepur"
-            },
-            {
-              "code": "RAMHEPUR_437668",
               "name": "Ramhepur"
             },
             {
@@ -10620,6 +10761,11 @@
               "name": "Sargaon (Nagar Panchayat)"
             }
           ]
+        },
+        {
+          "tehsilCode": "JARHAGAON",
+          "tehsilName": "Jarhagaon",
+          "villages": []
         }
       ]
     },
@@ -10691,24 +10837,12 @@
               "name": "Latuwa"
             },
             {
-              "code": "PARSABHADER_KUKURDI",
-              "name": "Parsabhader(Kukurdi)"
-            },
-            {
               "code": "SONPURI",
               "name": "Sonpuri"
             },
             {
-              "code": "BHARSELI_RAYATWARI",
-              "name": "Bharseli(Rayatwari)"
-            },
-            {
               "code": "CHHUIA",
               "name": "Chhuia"
-            },
-            {
-              "code": "PARSABHADER_CHARAUTI",
-              "name": "Parsabhader(Charauti)"
             },
             {
               "code": "KOKDI",
@@ -10725,6 +10859,66 @@
             {
               "code": "SUKLABHATA",
               "name": "Suklabhata"
+            },
+            {
+              "code": "PARSABHADERKUKURDI",
+              "name": "Parsabhader(Kukurdi)"
+            },
+            {
+              "code": "BHARSELIRAYATWARI",
+              "name": "Bharseli(Rayatwari)"
+            },
+            {
+              "code": "PARSABHADERCHARAUTI",
+              "name": "Parsabhader(Charauti)"
+            },
+            {
+              "code": "SONADIH",
+              "name": "Sonadih"
+            },
+            {
+              "code": "RASEDA",
+              "name": "Raseda"
+            },
+            {
+              "code": "RASEDI",
+              "name": "Rasedi"
+            },
+            {
+              "code": "RAAVAN",
+              "name": "Raavan"
+            },
+            {
+              "code": "ARJUNI",
+              "name": "Arjuni"
+            },
+            {
+              "code": "BHADRAPALI",
+              "name": "Bhadrapali"
+            },
+            {
+              "code": "KHAIRTAL",
+              "name": "Khairtal"
+            },
+            {
+              "code": "RISDA",
+              "name": "Risda"
+            },
+            {
+              "code": "PURAAN",
+              "name": "Puraan"
+            },
+            {
+              "code": "DHABADIH",
+              "name": "Dhabadih"
+            },
+            {
+              "code": "BHARUWADIH",
+              "name": "Bharuwadih"
+            },
+            {
+              "code": "SEMRADIH",
+              "name": "Semradih"
             }
           ]
         },
@@ -10815,10 +11009,6 @@
               "name": "Kamta"
             },
             {
-              "code": "HARINBHATTA",
-              "name": "Harinbhatta"
-            },
-            {
               "code": "DULDULA",
               "name": "Duldula"
             },
@@ -10829,6 +11019,58 @@
             {
               "code": "CHUTCHUTIYA",
               "name": "Chutchutiya"
+            },
+            {
+              "code": "DAMAKHEDA",
+              "name": "Damakheda"
+            },
+            {
+              "code": "KIRWAI",
+              "name": "Kirwai"
+            },
+            {
+              "code": "DHOBNI",
+              "name": "Dhobni"
+            },
+            {
+              "code": "HATHBAND",
+              "name": "Hathband"
+            },
+            {
+              "code": "SITAPAR",
+              "name": "Sitapar"
+            },
+            {
+              "code": "UDELA",
+              "name": "Udela"
+            },
+            {
+              "code": "DHODHA",
+              "name": "Dhodha"
+            },
+            {
+              "code": "LAVAR",
+              "name": "Lavar"
+            },
+            {
+              "code": "DONGARIA",
+              "name": "Dongaria"
+            },
+            {
+              "code": "MOHABHATTHA",
+              "name": "Mohabhattha"
+            },
+            {
+              "code": "RINGNI",
+              "name": "Ringni"
+            },
+            {
+              "code": "KESDA",
+              "name": "Kesda"
+            },
+            {
+              "code": "NEVDHA",
+              "name": "Nevdha"
             }
           ]
         },
@@ -10879,6 +11121,10 @@
             {
               "code": "LAKADIA",
               "name": "Lakadia"
+            },
+            {
+              "code": "HARINBHATTA",
+              "name": "Harinbhatta"
             }
           ]
         },
@@ -10917,6 +11163,10 @@
             {
               "code": "BAANSURKULEE",
               "name": "Baansurkulee"
+            },
+            {
+              "code": "KORKOTI",
+              "name": "Korkoti"
             }
           ]
         },
@@ -11085,10 +11335,6 @@
               "name": "Tundra"
             },
             {
-              "code": "KORKOTI",
-              "name": "Korkoti"
-            },
-            {
               "code": "AMALIDIH",
               "name": "Amalidih"
             },
@@ -11133,30 +11379,20 @@
               "name": "Barpali"
             },
             {
-              "code": "AMALIDIH",
-              "name": "Amalidih"
-            },
-            {
               "code": "MOHTARA",
               "name": "Mohtara"
             },
             {
               "code": "KOTIYADIH",
               "name": "Kotiyadih"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "GIRODPURI",
-          "tehsilName": "Girodpuri",
-          "villages": [
+            },
+            {
+              "code": "AMALIDIH_444091",
+              "name": "Amalidih"
+            },
             {
               "code": "GIROUD",
               "name": "Giroud"
-            },
-            {
-              "code": "MAHARAJI",
-              "name": "Maharaji"
             },
             {
               "code": "KAUWATAAL",
@@ -11181,44 +11417,13 @@
           ]
         },
         {
-          "tehsilCode": "DAMAKHEDA",
-          "tehsilName": "Damakheda",
-          "villages": [
-            {
-              "code": "DAMAKHEDA",
-              "name": "Damakheda"
-            },
-            {
-              "code": "KIRWAI",
-              "name": "Kirwai"
-            },
-            {
-              "code": "DHOBNI",
-              "name": "Dhobni"
-            }
-          ]
+          "tehsilCode": "GIRODPURI",
+          "tehsilName": "Girodpuri",
+          "villages": []
         },
         {
-          "tehsilCode": "SONADIH",
-          "tehsilName": "Sonadih",
-          "villages": [
-            {
-              "code": "SONADIH",
-              "name": "Sonadih"
-            },
-            {
-              "code": "RASEDA",
-              "name": "Raseda"
-            },
-            {
-              "code": "RASEDI",
-              "name": "Rasedi"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "HIRMI",
-          "tehsilName": "Hirmi",
+          "tehsilCode": "SUHELA",
+          "tehsilName": "Suhela",
           "villages": [
             {
               "code": "HIRMI",
@@ -11231,16 +11436,6 @@
             {
               "code": "KUTHRAUD",
               "name": "Kuthraud"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "RAAVAN",
-          "tehsilName": "Raavan",
-          "villages": [
-            {
-              "code": "RAAVAN",
-              "name": "Raavan"
             },
             {
               "code": "JHIPAN",
@@ -11255,42 +11450,6 @@
               "name": "Ravaan"
             },
             {
-              "code": "ARJUNI",
-              "name": "Arjuni"
-            },
-            {
-              "code": "BHADRAPALI",
-              "name": "Bhadrapali"
-            },
-            {
-              "code": "KHAIRTAL",
-              "name": "Khairtal"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "RISDA",
-          "tehsilName": "Risda",
-          "villages": [
-            {
-              "code": "RISDA",
-              "name": "Risda"
-            },
-            {
-              "code": "PURAAN",
-              "name": "Puraan"
-            },
-            {
-              "code": "DHABADIH",
-              "name": "Dhabadih"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "KHAPARADIH",
-          "tehsilName": "Khaparadih",
-          "villages": [
-            {
               "code": "KHAPARADIH",
               "name": "Khaparadih"
             },
@@ -11299,62 +11458,8 @@
               "name": "Chandi"
             },
             {
-              "code": "BHARUWADIH",
-              "name": "Bharuwadih"
-            },
-            {
-              "code": "SEMRADIH",
-              "name": "Semradih"
-            },
-            {
               "code": "KARHI",
               "name": "Karhi"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "HATHBAND",
-          "tehsilName": "Hathband",
-          "villages": [
-            {
-              "code": "HATHBAND",
-              "name": "Hathband"
-            },
-            {
-              "code": "SITAPAR",
-              "name": "Sitapar"
-            },
-            {
-              "code": "UDELA",
-              "name": "Udela"
-            },
-            {
-              "code": "DHODHA",
-              "name": "Dhodha"
-            },
-            {
-              "code": "LAVAR",
-              "name": "Lavar"
-            },
-            {
-              "code": "DONGARIA",
-              "name": "Dongaria"
-            },
-            {
-              "code": "MOHABHATTHA",
-              "name": "Mohabhattha"
-            },
-            {
-              "code": "RINGNI",
-              "name": "Ringni"
-            },
-            {
-              "code": "KESDA",
-              "name": "Kesda"
-            },
-            {
-              "code": "NEVDHA",
-              "name": "Nevdha"
             }
           ]
         }
@@ -11448,22 +11553,6 @@
             {
               "code": "AJIRMA",
               "name": "Ajirma"
-            },
-            {
-              "code": "SANJAYNAGAR",
-              "name": "Sanjaynagar"
-            },
-            {
-              "code": "MAHAVIR_PUR",
-              "name": "Mahavir Pur"
-            },
-            {
-              "code": "RAVINDRANAGAR",
-              "name": "Ravindranagar"
-            },
-            {
-              "code": "AJABNAGAR",
-              "name": "Ajabnagar"
             }
           ]
         },
@@ -11526,7 +11615,63 @@
           ]
         },
         {
-          "tehsilCode": "SITAPUR",
+          "tehsilCode": "LUNDRA",
+          "tehsilName": "Lundra",
+          "villages": [
+            {
+              "code": "LAMGAOW",
+              "name": "Lamgaow"
+            },
+            {
+              "code": "BATWAHI",
+              "name": "Batwahi"
+            },
+            {
+              "code": "SUMERPUR_ALIAS_CHENDRA",
+              "name": "Sumerpur Alias Chendra"
+            },
+            {
+              "code": "SAYAR_RAI",
+              "name": "Sayar Rai"
+            },
+            {
+              "code": "DARRIDIHA",
+              "name": "Darridiha"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "MAINPAT",
+          "tehsilName": "Mainpat",
+          "villages": [
+            {
+              "code": "KHADGAWA",
+              "name": "Khadgawa"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "SURGUJA_DARIMA",
+          "tehsilName": "Darima",
+          "villages": [
+            {
+              "code": "KATKALA",
+              "name": "Katkala"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "SURGUJA_RAGHUNATHPUR",
+          "tehsilName": "Raghunathpur",
+          "villages": [
+            {
+              "code": "RAGHUNATHPUR",
+              "name": "Raghunathpur"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "SURGUJA_SITAPUR",
           "tehsilName": "Sitapur",
           "villages": [
             {
@@ -11570,50 +11715,12 @@
               "name": "Dholsara"
             },
             {
-              "code": "KHADGAWA",
-              "name": "Khadgawa"
-            },
-            {
               "code": "CHALTA",
               "name": "Chalta"
             },
             {
               "code": "HARRATIKARA",
               "name": "Harratikara"
-            },
-            {
-              "code": "KATKALA",
-              "name": "Katkala"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "RAGHUNATHPUR",
-          "tehsilName": "Raghunathpur",
-          "villages": [
-            {
-              "code": "RAGHUNATHPUR",
-              "name": "Raghunathpur"
-            },
-            {
-              "code": "LAMGAOW",
-              "name": "Lamgaow"
-            },
-            {
-              "code": "BATWAHI",
-              "name": "Batwahi"
-            },
-            {
-              "code": "SUMERPUR_ALIAS_CHENDRA",
-              "name": "Sumerpur Alias Chendra"
-            },
-            {
-              "code": "SAYAR_RAI",
-              "name": "Sayar Rai"
-            },
-            {
-              "code": "DARRIDIHA",
-              "name": "Darridiha"
             }
           ]
         }
@@ -11625,7 +11732,165 @@
       "tenantId": "cg.ambikapur",
       "tehsils": [
         {
-          "tehsilCode": "BALRAMPUR",
+          "tehsilCode": "RAMANUJGANJ",
+          "tehsilName": "Ramanujganj",
+          "villages": [
+            {
+              "code": "RAMANUJGANJ",
+              "name": "Ramanujganj"
+            },
+            {
+              "code": "KRISHNANAGAR",
+              "name": "Krishnanagar"
+            },
+            {
+              "code": "BHAWARMAL",
+              "name": "Bhawarmal"
+            },
+            {
+              "code": "KAMALPUR",
+              "name": "Kamalpur"
+            },
+            {
+              "code": "KANCHANPUR",
+              "name": "Kanchanpur"
+            },
+            {
+              "code": "TAMBESHWARNAGAR",
+              "name": "Tambeshwarnagar"
+            },
+            {
+              "code": "NAWAPARA",
+              "name": "Nawapara"
+            },
+            {
+              "code": "PURANDIH",
+              "name": "Purandih"
+            },
+            {
+              "code": "LURGI",
+              "name": "Lurgi"
+            },
+            {
+              "code": "ARAGAHI",
+              "name": "Aragahi"
+            },
+            {
+              "code": "KANAKPUR_TATU",
+              "name": "Kanakpur ( Tatu)"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "WADAFNAGAR",
+          "tehsilName": "Wadafnagar",
+          "villages": [
+            {
+              "code": "WADAFNAGAR",
+              "name": "Wadafnagar"
+            },
+            {
+              "code": "KOTRAHI",
+              "name": "Kotrahi"
+            },
+            {
+              "code": "RAJKHETA",
+              "name": "Rajkheta"
+            },
+            {
+              "code": "PREMNGAR",
+              "name": "Premngar"
+            },
+            {
+              "code": "EKNARA",
+              "name": "Eknara"
+            },
+            {
+              "code": "RUPPUR",
+              "name": "Ruppur"
+            },
+            {
+              "code": "BASANTPUR",
+              "name": "Basantpur"
+            },
+            {
+              "code": "JAMAI",
+              "name": "Jamai"
+            },
+            {
+              "code": "PASHUPATIPUR",
+              "name": "Pashupatipur"
+            },
+            {
+              "code": "MITHILAPUR",
+              "name": "Mithilapur"
+            },
+            {
+              "code": "PENDARI",
+              "name": "Pendari"
+            },
+            {
+              "code": "BASULPATH",
+              "name": "Basulpath"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "RAJPUR",
+          "tehsilName": "Rajpur",
+          "villages": [
+            {
+              "code": "RAJPUR",
+              "name": "Rajpur"
+            },
+            {
+              "code": "BUDHA_BAGICHA",
+              "name": "Budha Bagicha"
+            },
+            {
+              "code": "CHATAKPUR",
+              "name": "Chatakpur"
+            },
+            {
+              "code": "LADUWA",
+              "name": "Laduwa"
+            },
+            {
+              "code": "MAHUWAPARA",
+              "name": "Mahuwapara"
+            },
+            {
+              "code": "SEMRA",
+              "name": "Semra"
+            },
+            {
+              "code": "BAKASPUR",
+              "name": "Bakaspur"
+            },
+            {
+              "code": "NAWKI",
+              "name": "Nawki"
+            },
+            {
+              "code": "JHINGO",
+              "name": "Jhingo"
+            },
+            {
+              "code": "KOTANAGAHNA",
+              "name": "Kotanagahna"
+            },
+            {
+              "code": "NAWAPARA",
+              "name": "Nawapara"
+            },
+            {
+              "code": "BAGADI",
+              "name": "Bagadi"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "BALRAMPUR_BALRAMPUR",
           "tehsilName": "Balrampur",
           "villages": [
             {
@@ -11699,103 +11964,9 @@
           ]
         },
         {
-          "tehsilCode": "RAMANUJGANJ",
-          "tehsilName": "Ramanujganj",
+          "tehsilCode": "BALRAMPUR_RAGHUNATHPUR",
+          "tehsilName": "Raghunathpur",
           "villages": [
-            {
-              "code": "RAMANUJGANJ",
-              "name": "Ramanujganj"
-            },
-            {
-              "code": "KRISHNANAGAR",
-              "name": "Krishnanagar"
-            },
-            {
-              "code": "BHAWARMAL",
-              "name": "Bhawarmal"
-            },
-            {
-              "code": "KAMALPUR",
-              "name": "Kamalpur"
-            },
-            {
-              "code": "KANCHANPUR",
-              "name": "Kanchanpur"
-            },
-            {
-              "code": "TAMBESHWARNAGAR",
-              "name": "Tambeshwarnagar"
-            },
-            {
-              "code": "NAWAPARA",
-              "name": "Nawapara"
-            },
-            {
-              "code": "PURANDIH",
-              "name": "Purandih"
-            },
-            {
-              "code": "LURGI",
-              "name": "Lurgi"
-            },
-            {
-              "code": "KANAKPUR_ALIAS_TATU",
-              "name": "Kanakpur Alias Tatu"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "WADAFNAGAR",
-          "tehsilName": "Wadafnagar",
-          "villages": [
-            {
-              "code": "WADAFNAGAR",
-              "name": "Wadafnagar"
-            },
-            {
-              "code": "KOTRAHI",
-              "name": "Kotrahi"
-            },
-            {
-              "code": "RAJKHETA",
-              "name": "Rajkheta"
-            },
-            {
-              "code": "PREMNGAR",
-              "name": "Premngar"
-            },
-            {
-              "code": "EKNARA",
-              "name": "Eknara"
-            },
-            {
-              "code": "RUPPUR",
-              "name": "Ruppur"
-            },
-            {
-              "code": "BASANTPUR",
-              "name": "Basantpur"
-            },
-            {
-              "code": "JAMAI",
-              "name": "Jamai"
-            },
-            {
-              "code": "PASHUPATIPUR",
-              "name": "Pashupatipur"
-            },
-            {
-              "code": "MITHILAPUR",
-              "name": "Mithilapur"
-            },
-            {
-              "code": "PENDARI",
-              "name": "Pendari"
-            },
-            {
-              "code": "BASULPATH",
-              "name": "Basulpath"
-            },
             {
               "code": "MADANPUR",
               "name": "Madanpur"
@@ -11803,62 +11974,18 @@
           ]
         },
         {
-          "tehsilCode": "RAJPUR",
-          "tehsilName": "Rajpur",
+          "tehsilCode": "BIHARPUR",
+          "tehsilName": "Biharpur",
           "villages": [
             {
-              "code": "RAJPUR",
-              "name": "Rajpur"
-            },
-            {
-              "code": "BUDHA_BAGICHA",
-              "name": "Budha Bagicha"
-            },
-            {
-              "code": "CHATAKPUR",
-              "name": "Chatakpur"
-            },
-            {
-              "code": "LADUWA",
-              "name": "Laduwa"
-            },
-            {
-              "code": "MAHUWAPARA",
-              "name": "Mahuwapara"
-            },
-            {
-              "code": "SEMRA",
-              "name": "Semra"
-            },
-            {
-              "code": "BAKASPUR",
-              "name": "Bakaspur"
-            },
-            {
-              "code": "NAWKI",
-              "name": "Nawki"
-            },
-            {
-              "code": "JHINGO",
-              "name": "Jhingo"
-            },
-            {
-              "code": "KOTANAGAHNA",
-              "name": "Kotanagahna"
-            },
-            {
-              "code": "NAWAPARA",
-              "name": "Nawapara"
-            },
-            {
-              "code": "BAGADI",
-              "name": "Bagadi"
+              "code": "NAWADIH",
+              "name": "Nawadih"
             }
           ]
         },
         {
-          "tehsilCode": "KUSMI",
-          "tehsilName": "Kusmi",
+          "tehsilCode": "SAMRI",
+          "tehsilName": "Samri",
           "villages": [
             {
               "code": "KUSMI",
@@ -11867,10 +11994,6 @@
             {
               "code": "SAHAPUR",
               "name": "Sahapur"
-            },
-            {
-              "code": "RAMNGAR",
-              "name": "Ramngar"
             },
             {
               "code": "RATASILLI",
@@ -11893,12 +12016,8 @@
               "name": "Semra"
             },
             {
-              "code": "SEMRA_KALA",
-              "name": "Semra Kala"
-            },
-            {
-              "code": "NAWADIH",
-              "name": "Nawadih"
+              "code": "SEMRA_TALA",
+              "name": "Semra Tala"
             },
             {
               "code": "PAKARI_TOLI",
@@ -11923,6 +12042,10 @@
             {
               "code": "GHUTRADIH",
               "name": "Ghutradih"
+            },
+            {
+              "code": "AMTAHI",
+              "name": "Amtahi"
             }
           ]
         }
@@ -11974,10 +12097,6 @@
               "name": "Devipur"
             },
             {
-              "code": "PAMPAPUR",
-              "name": "Pampapur"
-            },
-            {
               "code": "CHANDARPUR",
               "name": "Chandarpur"
             },
@@ -12008,36 +12127,6 @@
             {
               "code": "NAYANPUR",
               "name": "Nayanpur"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "BISHRAMPUR",
-          "tehsilName": "Bishrampur",
-          "villages": [
-            {
-              "code": "BISHRAMPUR",
-              "name": "Bishrampur"
-            },
-            {
-              "code": "SHIVNANDANPUR",
-              "name": "Shivnandanpur"
-            },
-            {
-              "code": "SATPATA",
-              "name": "Satpata"
-            },
-            {
-              "code": "JAYNAGAR",
-              "name": "Jaynagar"
-            },
-            {
-              "code": "KUNJNAGAR",
-              "name": "Kunjnagar"
-            },
-            {
-              "code": "HARRI_TIKARI",
-              "name": "Harri Tikari"
             },
             {
               "code": "DEDARI",
@@ -12124,32 +12213,14 @@
             {
               "code": "JAMI_PAHAD",
               "name": "Jami Pahad"
-            }
-          ]
-        },
-        {
-          "tehsilCode": "JARHI",
-          "tehsilName": "Jarhi",
-          "villages": [
+            },
             {
               "code": "JARHI",
               "name": "Jarhi"
             },
             {
-              "code": "BANSIPUR",
-              "name": "Bansipur"
-            },
-            {
-              "code": "KORANDHA",
-              "name": "Korandha"
-            },
-            {
               "code": "DURTI",
               "name": "Durti"
-            },
-            {
-              "code": "SUNDHOPARA",
-              "name": "Sundhopara"
             },
             {
               "code": "MARHATA",
@@ -12162,6 +12233,14 @@
             {
               "code": "SATIPARA",
               "name": "Satipara"
+            },
+            {
+              "code": "KORANDHA",
+              "name": "Korandha"
+            },
+            {
+              "code": "SUNDHOPARA",
+              "name": "Sundhopara"
             }
           ]
         },
@@ -12260,6 +12339,78 @@
               "name": "Abhaypur"
             }
           ]
+        },
+        {
+          "tehsilCode": "LATORI",
+          "tehsilName": "Latori",
+          "villages": [
+            {
+              "code": "SANJAYNAGAR",
+              "name": "Sanjaynagar"
+            },
+            {
+              "code": "MAHAVIR_PUR",
+              "name": "Mahavir Pur"
+            },
+            {
+              "code": "RAVINDRANAGAR",
+              "name": "Ravindranagar"
+            },
+            {
+              "code": "AJABNAGAR",
+              "name": "Ajabnagar"
+            },
+            {
+              "code": "SHIVNANDANPUR",
+              "name": "Shivnandanpur"
+            },
+            {
+              "code": "SATPATA",
+              "name": "Satpata"
+            },
+            {
+              "code": "JAYNAGAR",
+              "name": "Jaynagar"
+            },
+            {
+              "code": "KUNJNAGAR",
+              "name": "Kunjnagar"
+            },
+            {
+              "code": "HARRI_TIKARI",
+              "name": "Harri Tikari"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "SURJAPUR_BALRAMPUR",
+          "tehsilName": "Balrampur",
+          "villages": [
+            {
+              "code": "BISHRAMPUR",
+              "name": "Bishrampur"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "SURJAPUR_DARIMA",
+          "tehsilName": "Darima",
+          "villages": [
+            {
+              "code": "PAMPAPUR",
+              "name": "Pampapur"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "SURJAPUR_SITAPUR",
+          "tehsilName": "Sitapur",
+          "villages": [
+            {
+              "code": "BANSIPUR",
+              "name": "Bansipur"
+            }
+          ]
         }
       ]
     },
@@ -12283,10 +12434,6 @@
             {
               "code": "HIRAPUR",
               "name": "Hirapur"
-            },
-            {
-              "code": "SEONI",
-              "name": "Seoni"
             },
             {
               "code": "PARRAS",
@@ -12337,10 +12484,6 @@
             {
               "code": "KUSUMCHAKSI",
               "name": "Kusumchaksi"
-            },
-            {
-              "code": "DHOBINA",
-              "name": "Dhobina"
             },
             {
               "code": "KURUBHATA",
@@ -12399,10 +12542,6 @@
               "name": "Dhotimatola"
             },
             {
-              "code": "BHIMATOLA",
-              "name": "Bhimatola"
-            },
-            {
               "code": "JAMRUVA",
               "name": "Jamruva"
             },
@@ -12421,10 +12560,6 @@
             {
               "code": "DALLI_RAJHARA",
               "name": "Dalli Rajhara"
-            },
-            {
-              "code": "CHIKHLAKASA.",
-              "name": "Chikhlakasa."
             },
             {
               "code": "KHAIRWAHI",
@@ -12461,6 +12596,10 @@
             {
               "code": "DONDI",
               "name": "Dondi"
+            },
+            {
+              "code": "DHOBANI",
+              "name": "Dhobani"
             }
           ]
         },
@@ -12515,6 +12654,14 @@
             {
               "code": "DONDI_LOHARA",
               "name": "Dondi Lohara"
+            },
+            {
+              "code": "SEONI",
+              "name": "Seoni"
+            },
+            {
+              "code": "BHIMATOLA",
+              "name": "Bhimatola"
             }
           ]
         },
@@ -12567,10 +12714,6 @@
               "name": "Kanharpuri"
             },
             {
-              "code": "MOKHA",
-              "name": "Mokha"
-            },
-            {
               "code": "DANITOLA",
               "name": "Danitola"
             },
@@ -12595,10 +12738,6 @@
               "name": "Dargahan"
             },
             {
-              "code": "1KHARRA",
-              "name": "1Kharra"
-            },
-            {
               "code": "KULIYA",
               "name": "Kuliya"
             },
@@ -12609,6 +12748,10 @@
             {
               "code": "NAVAGAON",
               "name": "Navagaon"
+            },
+            {
+              "code": "KHARRA",
+              "name": "Kharra"
             }
           ]
         },
@@ -12675,6 +12818,14 @@
             {
               "code": "GUNDERDEHI",
               "name": "Gunderdehi"
+            },
+            {
+              "code": "MOKHA",
+              "name": "Mokha"
+            },
+            {
+              "code": "ARJUNI",
+              "name": "Arjuni"
             }
           ]
         },
@@ -12691,24 +12842,8 @@
               "name": "Dudiya"
             },
             {
-              "code": "KADIYA",
-              "name": "Kadiya"
-            },
-            {
-              "code": "TELITOLI",
-              "name": "Telitoli"
-            },
-            {
-              "code": "MANKI",
-              "name": "Manki"
-            },
-            {
               "code": "BORGAHAN",
               "name": "Borgahan"
-            },
-            {
-              "code": "ARJUNI",
-              "name": "Arjuni"
             },
             {
               "code": "TIKRI",
@@ -12739,8 +12874,165 @@
               "name": "Kandul"
             },
             {
-              "code": "ARJUNDA.",
+              "code": "ARJUNDA",
               "name": "Arjunda."
+            }
+          ]
+        },
+        {
+          "tehsilCode": "MARRI_BANGLA_DEVARI",
+          "tehsilName": "Marri Bangla Devari",
+          "villages": [
+            {
+              "code": "KATHIYA",
+              "name": "Kathiya"
+            },
+            {
+              "code": "TELITOLI",
+              "name": "Telitoli"
+            },
+            {
+              "code": "MANKI",
+              "name": "Manki"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "districtCode": "GAURELA_PENDRA_MARWAHI",
+      "regionalOffice": "Bilaspur",
+      "tenantId": "cg.bilaspur",
+      "tehsils": [
+        {
+          "tehsilCode": "MARWAHI",
+          "tehsilName": "Marwahi",
+          "villages": [
+            {
+              "code": "MARWAHI",
+              "name": "Marwahi"
+            },
+            {
+              "code": "MANORA",
+              "name": "Manora"
+            },
+            {
+              "code": "DHANORA",
+              "name": "Dhanora"
+            },
+            {
+              "code": "LOHARI",
+              "name": "Lohari"
+            },
+            {
+              "code": "CHANADONGRI",
+              "name": "Chanadongri"
+            },
+            {
+              "code": "KARHANIA",
+              "name": "Karhania"
+            },
+            {
+              "code": "CHICHIGOHNA",
+              "name": "Chichigohna"
+            },
+            {
+              "code": "DHUSARIA",
+              "name": "Dhusaria"
+            },
+            {
+              "code": "KUMHARI",
+              "name": "Kumhari"
+            },
+            {
+              "code": "KATRA",
+              "name": "Katra"
+            },
+            {
+              "code": "MADAKOT",
+              "name": "Madakot"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "PENDRA",
+          "tehsilName": "Pendra",
+          "villages": [
+            {
+              "code": "PENDRA",
+              "name": "Pendra"
+            },
+            {
+              "code": "BACHARPAR",
+              "name": "Bacharpar"
+            },
+            {
+              "code": "PATGAWAN",
+              "name": "Patgawan"
+            },
+            {
+              "code": "AMARPUR",
+              "name": "Amarpur"
+            },
+            {
+              "code": "LATKONIKALA",
+              "name": "Latkonikala"
+            },
+            {
+              "code": "BANDHI",
+              "name": "Bandhi"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "PENDRA_ROAD",
+          "tehsilName": "Pendra Road",
+          "villages": [
+            {
+              "code": "GAURELA",
+              "name": "Gaurela"
+            },
+            {
+              "code": "SARBAHARA",
+              "name": "Sarbahara"
+            },
+            {
+              "code": "SEMRA",
+              "name": "Semra"
+            },
+            {
+              "code": "DUMARIA",
+              "name": "Dumaria"
+            },
+            {
+              "code": "GIRWAR",
+              "name": "Girwar"
+            },
+            {
+              "code": "BELGAHNA",
+              "name": "Belgahna"
+            },
+            {
+              "code": "GORAKHPUR",
+              "name": "Gorakhpur"
+            },
+            {
+              "code": "ANJANI",
+              "name": "Anjani"
+            },
+            {
+              "code": "MADNA",
+              "name": "Madna"
+            }
+          ]
+        },
+        {
+          "tehsilCode": "SAKOLA",
+          "tehsilName": "Sakola",
+          "villages": [
+            {
+              "code": "KESLA",
+              "name": "Kesla"
             }
           ]
         }
@@ -12986,40 +13278,6 @@
               "code": "TCP_DUMMY_VILLAGE_36",
               "name": "TCP Dummy Village 36"
             }
-          ]
-        }
-      ]
-    },
-    {
-      "districtCode": "RAJNANDGAON",
-      "regionalOffice": "Rajnandgaon",
-      "tenantId": "cg.rajnandgaon",
-      "tehsils": [
-        {
-          "tehsilCode": "DONGARGARH",
-          "tehsilName": "Dongargarh",
-          "villages": [
-            {
-              "code": "KODATARA",
-              "name": "KODATARA"
-            },
-            { "code": "DONGARGARH", "name": "Dongargarh" },
-            { "code": "CHHIRPANI", "name": "Chhirpani" },
-            { "code": "RAMNAGAR", "name": "Ramnagar" },
-            { "code": "BADHIYATOLA", "name": "Badhiyatola" },
-            { "code": "KALKASA", "name": "Kalkasa" },
-            { "code": "KARVARI", "name": "Karvari" },
-            { "code": "LEDIJOB", "name": "Ledijob" },
-            { "code": "RAJKATTA", "name": "Rajkatta" },
-            { "code": "KURUBHATA", "name": "Kurubhata" },
-            { "code": "RANKA", "name": "Ranka" },
-            { "code": "HARANSINGHI", "name": "Haransinghi" },
-            { "code": "NAGTARAI", "name": "Nagtarai" },
-            { "code": "DHUSERA", "name": "Dhusera" },
-            { "code": "ACHHOLI", "name": "Achholi" },
-            { "code": "BHAISRA", "name": "Bhaisra" },
-            { "code": "CHAUTHNA", "name": "Chauthna" },
-            { "code": "BHARRITOLA", "name": "Bharritola" }
           ]
         }
       ]
