@@ -49482,6 +49482,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -49978,6 +50014,42 @@
 						"type": "SLAB",
 						"valueType": "OBJECT",
 						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
 						"value": [
 							{
 								"min": 1000.01,
@@ -50544,6 +50616,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -51040,6 +51148,42 @@
 						"type": "SLAB",
 						"valueType": "OBJECT",
 						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
 						"value": [
 							{
 								"min": 1000.01,
@@ -51606,6 +51750,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -52102,6 +52282,42 @@
 						"type": "SLAB",
 						"valueType": "OBJECT",
 						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
 						"value": [
 							{
 								"min": 1000.01,
@@ -52668,6 +52884,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -53164,6 +53416,42 @@
 						"type": "SLAB",
 						"valueType": "OBJECT",
 						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
 						"value": [
 							{
 								"min": 1000.01,
@@ -53730,6 +54018,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -54226,6 +54550,42 @@
 						"type": "SLAB",
 						"valueType": "OBJECT",
 						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0,
+								"normal": 0.2,
+								"purchasable": 0
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0,
+								"normal": 0.2,
+								"purchasable": 0
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0,
+								"normal": 0.2,
+								"purchasable": 0
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0,
+								"normal": 0.2,
+								"purchasable": 0
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
 						"value": [
 							{
 								"min": 1000.01,
@@ -54792,6 +55152,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -55323,6 +55719,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -55819,6 +56251,42 @@
 						"type": "SLAB",
 						"valueType": "OBJECT",
 						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
 						"value": [
 							{
 								"min": 1000.01,
@@ -56385,6 +56853,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -56881,6 +57385,42 @@
 						"type": "SLAB",
 						"valueType": "OBJECT",
 						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
 						"value": [
 							{
 								"min": 1000.01,
@@ -57447,6 +57987,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -57943,6 +58519,42 @@
 						"type": "SLAB",
 						"valueType": "OBJECT",
 						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
 						"value": [
 							{
 								"min": 1000.01,
@@ -58509,6 +59121,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -59005,6 +59653,42 @@
 						"type": "SLAB",
 						"valueType": "OBJECT",
 						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
 						"value": [
 							{
 								"min": 1000.01,
@@ -59571,6 +60255,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -60067,6 +60787,42 @@
 						"type": "SLAB",
 						"valueType": "OBJECT",
 						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
 						"value": [
 							{
 								"min": 1000.01,
@@ -60633,6 +61389,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -61129,6 +61921,42 @@
 						"type": "SLAB",
 						"valueType": "OBJECT",
 						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0,
+								"normal": 0.2,
+								"purchasable": 0
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0,
+								"normal": 0.2,
+								"purchasable": 0
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0,
+								"normal": 0.2,
+								"purchasable": 0
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0,
+								"normal": 0.2,
+								"purchasable": 0
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
 						"value": [
 							{
 								"min": 1000.01,
@@ -61695,6 +62523,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -62226,6 +63090,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -62714,6 +63614,42 @@
 									"purchasable": 0
 									}
 								]
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
 							}
 						]
 					},
@@ -63288,6 +64224,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -63776,6 +64748,42 @@
 									"purchasable": 0
 									}
 								]
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
 							}
 						]
 					},
@@ -64350,6 +65358,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -64838,6 +65882,42 @@
 									"purchasable": 0
 									}
 								]
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
 							}
 						]
 					},
@@ -65412,6 +66492,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -65900,6 +67016,42 @@
 									"purchasable": 0
 									}
 								]
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
 							}
 						]
 					},
@@ -66474,6 +67626,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -66962,6 +68150,42 @@
 									"purchasable": 0
 									}
 								]
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
 							}
 						]
 					},
@@ -67536,6 +68760,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -68067,6 +69327,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-AF"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0,
+								"normal": 0.2,
+								"purchasable": 0
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0,
+								"normal": 0.2,
+								"purchasable": 0
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0,
+								"normal": 0.2,
+								"purchasable": 0
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0,
+								"normal": 0.2,
+								"purchasable": 0
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -68555,6 +69851,42 @@
 									"purchasable": 0
 									}
 								]
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
 							}
 						]
 					},
@@ -69129,6 +70461,42 @@
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
 						"proposedSubOccupancy":["G-GIF"],
 						"value": [
 							{
@@ -69617,6 +70985,42 @@
 									"purchasable": 0
 									}
 								]
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-GH"],
+						"value": [
+							{
+								"min": 1000.01,
+								"max": 2000,
+								"minFAR": 0.5,
+								"normal": 1.75,
+								"purchasable": 0.25
+							},
+							{
+								"min": 2000.01,
+								"max": 5000,
+								"minFAR": 0.5,
+								"normal": 2,
+								"purchasable": 0.5
+							},
+							{
+								"min": 5000.01,
+								"max": 10000,
+								"minFAR": 0.5,
+								"normal": 2.5,
+								"purchasable": 0.5
+							},
+							{
+								"min": 10000.01,
+								"max": 999999999,
+								"minFAR": 0.5,
+								"normal": 3,
+								"purchasable": 1
 							}
 						]
 					},
