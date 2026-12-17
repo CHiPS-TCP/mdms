@@ -576,7 +576,7 @@
             "RESIDENTIAL - GROUP HOUSING (A-AF)",
             "CUSTOMARY HOME OCCUPATION",
             "RESIDENTIAL - PLOTTED",
-            "FARMHOUSE",
+            "FARMHOUSE (A-FH)",
             "FOREST REST HOUSE"
           ]
         },
@@ -9343,7 +9343,7 @@
           "plotUse": "RESIDENTIAL_R4",
           "code": "Residential-4 (R4)",
           "subUses": [
-            "FARMHOUSES (NA)",
+            "FARMHOUSES (A-FH)",
             "AFFORDABLE_HOUSING_PROJECTS (NA)",
             "INTEGRATED_TOWNSHIP (A-IT)"
           ]
