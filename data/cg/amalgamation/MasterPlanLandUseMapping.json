@@ -28,6 +28,629 @@
                     "name": "RESIDENTIAL"
                 }
             ]
+        },
+        {
+            "masterPlan": [
+                "JASHPUR MASTER PLAN"
+            ],
+            "landUseZone": [
+                {
+                    "code": "RESIDENTIAL_R1",
+                    "name": "RESIDENTIAL_R1"
+                },
+                {
+                    "code": "RESIDENTIAL_R2",
+                    "name": "RESIDENTIAL_R2"
+                },
+                {
+                    "code": "RESIDENTIAL_R3",
+                    "name": "RESIDENTIAL_R3"
+                },
+                {
+                    "code": "RESIDENTIAL_R4",
+                    "name": "RESIDENTIAL_R4"
+                },
+                {
+                    "code": "RESIDENTIAL_R5",
+                    "name": "RESIDENTIAL_R5"
+                },
+                {
+                    "code": "COMMERCIAL",
+                    "name": "COMMERCIAL"
+                },
+                {
+                    "code": "INDUSTRIAL",
+                    "name": "INDUSTRIAL"
+                },
+                {
+                    "code": "PUBLIC_SEMI_PUBLIC",
+                    "name": "PUBLIC_SEMI_PUBLIC"
+                }
+            ]
+        },
+        {
+            "masterPlan": [
+                "KANKER MASTER PLAN"
+            ],
+            "landUseZone": [
+                {
+                    "code": "RESIDENTIAL_R1",
+                    "name": "RESIDENTIAL_R1"
+                },
+                {
+                    "code": "RESIDENTIAL_R2",
+                    "name": "RESIDENTIAL_R2"
+                },
+                {
+                    "code": "RESIDENTIAL_R3",
+                    "name": "RESIDENTIAL_R3"
+                },
+                {
+                    "code": "RESIDENTIAL_R4",
+                    "name": "RESIDENTIAL_R4"
+                },
+                {
+                    "code": "RESIDENTIAL_R5",
+                    "name": "RESIDENTIAL_R5"
+                },
+                {
+                    "code": "COMMERCIAL",
+                    "name": "COMMERCIAL"
+                },
+                {
+                    "code": "INDUSTRIAL",
+                    "name": "INDUSTRIAL"
+                },
+                {
+                    "code": "PUBLIC_SEMI_PUBLIC",
+                    "name": "PUBLIC_SEMI_PUBLIC"
+                }
+            ]
+        },
+        {
+            "masterPlan": [
+                "KORBA MASTER PLAN"
+            ],
+            "landUseZone": [
+                {
+                    "code": "RESIDENTIAL_R1",
+                    "name": "RESIDENTIAL_R1"
+                },
+                {
+                    "code": "RESIDENTIAL_R2",
+                    "name": "RESIDENTIAL_R2"
+                },
+                {
+                    "code": "RESIDENTIAL_R3",
+                    "name": "RESIDENTIAL_R3"
+                },
+                {
+                    "code": "RESIDENTIAL_R4",
+                    "name": "RESIDENTIAL_R4"
+                },
+                {
+                    "code": "RESIDENTIAL_R5",
+                    "name": "RESIDENTIAL_R5"
+                },
+                {
+                    "code": "COMMERCIAL",
+                    "name": "COMMERCIAL"
+                },
+                {
+                    "code": "INDUSTRIAL",
+                    "name": "INDUSTRIAL"
+                },
+                {
+                    "code": "PUBLIC_SEMI_PUBLIC",
+                    "name": "PUBLIC_SEMI_PUBLIC"
+                }
+            ]
+        },
+        {
+            "masterPlan": [
+                "KAWARDHA MASTER PLAN"
+            ],
+            "landUseZone": [
+                {
+                    "code": "RESIDENTIAL_R1",
+                    "name": "RESIDENTIAL_R1"
+                },
+                {
+                    "code": "RESIDENTIAL_R2",
+                    "name": "RESIDENTIAL_R2"
+                },
+                {
+                    "code": "RESIDENTIAL_R3",
+                    "name": "RESIDENTIAL_R3"
+                },
+                {
+                    "code": "RESIDENTIAL_R4",
+                    "name": "RESIDENTIAL_R4"
+                },
+                {
+                    "code": "RESIDENTIAL_R5",
+                    "name": "RESIDENTIAL_R5"
+                },
+                {
+                    "code": "COMMERCIAL",
+                    "name": "COMMERCIAL"
+                },
+                {
+                    "code": "INDUSTRIAL",
+                    "name": "INDUSTRIAL"
+                },
+                {
+                    "code": "PUBLIC_SEMI_PUBLIC",
+                    "name": "PUBLIC_SEMI_PUBLIC"
+                }
+            ]
+        },
+        {
+            "masterPlan": [
+                "BALODA BAZAR MASTER PLAN"
+            ],
+            "landUseZone": [
+                {
+                    "code": "RESIDENTIAL_R2",
+                    "name": "RESIDENTIAL_R2"
+                },
+                {
+                    "code": "RESIDENTIAL_R3",
+                    "name": "RESIDENTIAL_R3"
+                },
+                {
+                    "code": "RESIDENTIAL_R4",
+                    "name": "RESIDENTIAL_R4"
+                },
+                {
+                    "code": "COMMERCIAL",
+                    "name": "COMMERCIAL"
+                },
+                {
+                    "code": "INDUSTRIAL",
+                    "name": "INDUSTRIAL"
+                },
+                {
+                    "code": "PUBLIC_SEMI_PUBLIC",
+                    "name": "PUBLIC_SEMI_PUBLIC"
+                }
+            ]
+        },
+        {
+            "masterPlan": [
+                "MAHASAMUND MASTER PLAN"
+            ],
+            "landUseZone": [
+                {
+                    "code": "RESIDENTIAL_R1",
+                    "name": "RESIDENTIAL_R1"
+                },
+                {
+                    "code": "RESIDENTIAL_R2",
+                    "name": "RESIDENTIAL_R2"
+                },
+                {
+                    "code": "RESIDENTIAL_R3",
+                    "name": "RESIDENTIAL_R3"
+                },
+                {
+                    "code": "RESIDENTIAL_R4",
+                    "name": "RESIDENTIAL_R4"
+                },
+                {
+                    "code": "RESIDENTIAL_R5",
+                    "name": "RESIDENTIAL_R5"
+                },
+                {
+                    "code": "COMMERCIAL",
+                    "name": "COMMERCIAL"
+                },
+                {
+                    "code": "INDUSTRIAL",
+                    "name": "INDUSTRIAL"
+                },
+                {
+                    "code": "PUBLIC_SEMI_PUBLIC",
+                    "name": "PUBLIC_SEMI_PUBLIC"
+                }
+            ]
+        },
+        {
+            "masterPlan": [
+                "DHAMTARI MASTER PLAN AREA"
+            ],
+            "landUseZone": [
+                {
+                    "code": "RESIDENTIAL_R1",
+                    "name": "RESIDENTIAL_R1"
+                },
+                {
+                    "code": "RESIDENTIAL_R2",
+                    "name": "RESIDENTIAL_R2"
+                },
+                {
+                    "code": "RESIDENTIAL_R3",
+                    "name": "RESIDENTIAL_R3"
+                },
+                {
+                    "code": "RESIDENTIAL_R4",
+                    "name": "RESIDENTIAL_R4"
+                },
+                {
+                    "code": "RESIDENTIAL_R5",
+                    "name": "RESIDENTIAL_R5"
+                },
+                {
+                    "code": "COMMERCIAL",
+                    "name": "COMMERCIAL"
+                },
+                {
+                    "code": "INDUSTRIAL",
+                    "name": "INDUSTRIAL"
+                },
+                {
+                    "code": "PUBLIC_SEMI_PUBLIC",
+                    "name": "PUBLIC_SEMI_PUBLIC"
+                }
+            ]
+        },
+        {
+            "masterPlan": [
+                "RAIPUR MASTER PLAN"
+            ],
+            "landUseZone": [
+                {
+                    "code": "RESIDENTIAL_R1",
+                    "name": "RESIDENTIAL_R1"
+                },
+                {
+                    "code": "RESIDENTIAL_R2",
+                    "name": "RESIDENTIAL_R2"
+                },
+                {
+                    "code": "RESIDENTIAL_R3",
+                    "name": "RESIDENTIAL_R3"
+                },
+                {
+                    "code": "RESIDENTIAL_R4",
+                    "name": "RESIDENTIAL_R4"
+                },
+                {
+                    "code": "RESIDENTIAL_R5",
+                    "name": "RESIDENTIAL_R5"
+                },
+                {
+                    "code": "COMMERCIAL",
+                    "name": "COMMERCIAL"
+                },
+                {
+                    "code": "INDUSTRIAL",
+                    "name": "INDUSTRIAL"
+                },
+                {
+                    "code": "PUBLIC_SEMI_PUBLIC",
+                    "name": "PUBLIC_SEMI_PUBLIC"
+                }
+            ]
+        },
+        {
+            "masterPlan": [
+                "PATAN MASTER PLAN",
+                "BEMETARA MASTER PLAN",
+                "KHAIRAGARH MASTER PLAN",
+                "BALRAMPUR MASTER PLAN",
+                "AHIWARA MASTER PLAN",
+                "PITHORA MASTER PLAN",
+                "NARAYANPUR MASTER PLAN",
+                "KURUD MASTER PLAN",
+                "SUKMA MASTER PLAN",
+                "KASDOL MASTER PLAN",
+                "SARAIPALI MASTER PLAN",
+                "BIJAPUR MASTER PLAN",
+                "BAGBAHARA MASTER PLAN",
+                "KHARSIA MASTER PLAN",
+                "THANKHAMHARIA MASTER PLAN",
+                "BHANUPRATAPPUR MASTER PLAN",
+                "ARANG MASTER PLAN",
+                "MUNGELI MASTER PLAN",
+                "SARANGARH MASTER PLAN"
+            ],
+            "landUseZone": [
+                {
+                    "code": "RESIDENTIAL_R1",
+                    "name": "RESIDENTIAL_R1"
+                },
+                {
+                    "code": "RESIDENTIAL_R2",
+                    "name": "RESIDENTIAL_R2"
+                },
+                {
+                    "code": "RESIDENTIAL_R3",
+                    "name": "RESIDENTIAL_R3"
+                },
+                {
+                    "code": "RESIDENTIAL_R4",
+                    "name": "RESIDENTIAL_R4"
+                },
+                {
+                    "code": "RESIDENTIAL_R5",
+                    "name": "RESIDENTIAL_R5"
+                },
+                {
+                    "code": "COMMERCIAL",
+                    "name": "COMMERCIAL"
+                },
+                {
+                    "code": "INDUSTRIAL",
+                    "name": "INDUSTRIAL"
+                },
+                {
+                    "code": "PUBLIC_SEMI_PUBLIC",
+                    "name": "PUBLIC_SEMI_PUBLIC"
+                }
+            ]
+        },
+        {
+            "masterPlan": [
+                "ABHANPUR MASTER PLAN"
+            ],
+            "landUseZone": [
+                {
+                    "code": "RESIDENTIAL_R1",
+                    "name": "RESIDENTIAL_R1"
+                },
+                {
+                    "code": "RESIDENTIAL_R2",
+                    "name": "RESIDENTIAL_R2"
+                },
+                {
+                    "code": "RESIDENTIAL_R3",
+                    "name": "RESIDENTIAL_R3"
+                },
+                {
+                    "code": "RESIDENTIAL_R4A",
+                    "name": "RESIDENTIAL_R4A"
+                },
+                {
+                    "code": "RESIDENTIAL_R4B",
+                    "name": "RESIDENTIAL_R4B"
+                },
+                {
+                    "code": "RESIDENTIAL_R5",
+                    "name": "RESIDENTIAL_R5"
+                },
+                {
+                    "code": "COMMERCIAL",
+                    "name": "COMMERCIAL"
+                },
+                {
+                    "code": "INDUSTRIAL",
+                    "name": "INDUSTRIAL"
+                },
+                {
+                    "code": "PUBLIC_SEMI_PUBLIC",
+                    "name": "PUBLIC_SEMI_PUBLIC"
+                }
+            ]
+        },
+        {
+            "masterPlan": [
+                "ARPA MASTER PLAN"
+            ],
+            "landUseZone": [
+                {
+                    "code": "COMMERCIAL (RETAIL & WHOLESALE)",
+                    "name": "COMMERCIAL (RETAIL & WHOLESALE)"
+                },
+                {
+                    "code": "PUBLIC SERVICES & FACILITIES",
+                    "name": "PUBLIC SERVICES & FACILITIES"
+                },
+                {
+                    "code": "RESIDENTIAL",
+                    "name": "RESIDENTIAL"
+                },
+                {
+                    "code": "MIXED USE",
+                    "name": "MIXED USE"
+                }
+            ]
+        },
+        {
+            "masterPlan": [
+                "CHAMPA MASTER PLAN"
+            ],
+            "landUseZone": [
+                {
+                    "code": "COMMERCIAL",
+                    "name": "COMMERCIAL"
+                },
+                {
+                    "code": "INDUSTRIAL",
+                    "name": "INDUSTRIAL"
+                },
+                {
+                    "code": "PUBLIC & SEMI-PUBLIC",
+                    "name": "PUBLIC & SEMI-PUBLIC"
+                },
+                {
+                    "code": "RESIDENTIAL",
+                    "name": "RESIDENTIAL"
+                }
+            ]
+        },
+        {
+            "masterPlan": [
+                "DONGARGARH MASTER PLAN"
+            ],
+            "landUseZone": [
+                {
+                    "code": "COMMERCIAL",
+                    "name": "COMMERCIAL"
+                },
+                {
+                    "code": "INDUSTRIAL",
+                    "name": "INDUSTRIAL"
+                },
+                {
+                    "code": "PUBLIC & SEMI-PUBLIC",
+                    "name": "PUBLIC & SEMI-PUBLIC"
+                },
+                {
+                    "code": "RESIDENTIAL",
+                    "name": "RESIDENTIAL"
+                }
+            ]
+        },
+        {
+            "masterPlan": [
+                "JAGDALPUR MASTER PLAN"
+            ],
+            "landUseZone": [
+                {
+                    "code": "COMMERCIAL",
+                    "name": "COMMERCIAL"
+                },
+                {
+                    "code": "INDUSTRIAL",
+                    "name": "INDUSTRIAL"
+                },
+                {
+                    "code": "PUBLIC_SEMI_PUBLIC",
+                    "name": "PUBLIC_SEMI_PUBLIC"
+                },
+                {
+                    "code": "RESIDENTIAL",
+                    "name": "RESIDENTIAL"
+                }
+            ]
+        },
+        {
+            "masterPlan": [
+                "JANJGIR MASTER PLAN"
+            ],
+            "landUseZone": [
+                {
+                    "code": "COMMERCIAL",
+                    "name": "COMMERCIAL"
+                },
+                {
+                    "code": "INDUSTRIAL",
+                    "name": "INDUSTRIAL"
+                },
+                {
+                    "code": "PUBLIC & SEMI-PUBLIC",
+                    "name": "PUBLIC & SEMI-PUBLIC"
+                },
+                {
+                    "code": "RESIDENTIAL",
+                    "name": "RESIDENTIAL"
+                }
+            ]
+        },
+        {
+            "masterPlan": [
+                "KONDAGAON MASTER PLAN"
+            ],
+            "landUseZone": [
+                {
+                    "code": "COMMERCIAL",
+                    "name": "COMMERCIAL"
+                },
+                {
+                    "code": "INDUSTRIAL",
+                    "name": "INDUSTRIAL"
+                },
+                {
+                    "code": "PUBLIC & SEMI-PUBLIC",
+                    "name": "PUBLIC & SEMI-PUBLIC"
+                },
+                {
+                    "code": "RESIDENTIAL",
+                    "name": "RESIDENTIAL"
+                }
+            ]
+        },
+        {
+            "masterPlan": [
+                "RAJNANDGAON MASTER PLAN"
+            ],
+            "landUseZone": [
+                {
+                    "code": "COMMERCIAL",
+                    "name": "COMMERCIAL"
+                },
+                {
+                    "code": "INDUSTRIAL",
+                    "name": "INDUSTRIAL"
+                },
+                {
+                    "code": "PUBLIC & SEMI-PUBLIC",
+                    "name": "PUBLIC & SEMI-PUBLIC"
+                },
+                {
+                    "code": "RESIDENTIAL",
+                    "name": "RESIDENTIAL"
+                }
+            ]
+        },
+        {
+            "masterPlan": [
+                "RATANPUR MASTER PLAN"
+            ],
+            "landUseZone": [
+                {
+                    "code": "COMMERCIAL",
+                    "name": "COMMERCIAL"
+                },
+                {
+                    "code": "INDUSTRIAL",
+                    "name": "INDUSTRIAL"
+                },
+                {
+                    "code": "PUBLIC/SEMI-PUBLIC",
+                    "name": "PUBLIC/SEMI-PUBLIC"
+                },
+                {
+                    "code": "RESIDENTIAL",
+                    "name": "RESIDENTIAL"
+                }
+            ]
+        },
+        {
+            "masterPlan": [
+                "SIPAT MASTER PLAN"
+            ],
+            "landUseZone": [
+                {
+                    "code": "AGRICULTURAL",
+                    "name": "AGRICULTURAL"
+                },
+                {
+                    "code": "COMMERCIAL",
+                    "name": "COMMERCIAL"
+                },
+                {
+                    "code": "INDUSTRIAL",
+                    "name": "INDUSTRIAL"
+                },
+                {
+                    "code": "PUBLIC & SEMI-PUBLIC",
+                    "name": "PUBLIC & SEMI-PUBLIC"
+                },
+                {
+                    "code": "RECREATIONAL",
+                    "name": "RECREATIONAL"
+                },
+                {
+                    "code": "RESIDENTIAL",
+                    "name": "RESIDENTIAL"
+                },
+                {
+                    "code": "TRAFFIC & TRANSPORT",
+                    "name": "TRAFFIC & TRANSPORT"
+                }
+            ]
         }
     ]
 }

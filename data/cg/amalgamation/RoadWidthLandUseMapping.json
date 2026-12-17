@@ -103,6 +103,5967 @@
           ]
         }
       ]
+    },
+    {
+      "masterPlan": [
+        "JASHPUR MASTER PLAN"
+      ],
+      "landUseMappingData": [
+        {
+          "landUseZone": "RESIDENTIAL_R1",
+          "landPlotUse": [
+            {
+              "minWidth": 6,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R2",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R3",
+          "landPlotUse": [
+            {
+              "minWidth": 6,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R4",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R5",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "COMMERCIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "COMMERCIAL-3 (C3)",
+                  "name": "COMMERCIAL-3 (C3)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "INDUSTRIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                },
+                {
+                  "code": "INDUSTRIAL-2 (I2)",
+                  "name": "INDUSTRIAL-2 (I2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "PUBLIC_SEMI_PUBLIC",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "EDUCATIONAL-3 (E3)",
+                  "name": "EDUCATIONAL-3 (E3)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "KANKER MASTER PLAN"
+      ],
+      "landUseMappingData": [
+        {
+          "landUseZone": "RESIDENTIAL_R1",
+          "landPlotUse": [
+            {
+              "minWidth": 6,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R2",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R3",
+          "landPlotUse": [
+            {
+              "minWidth": 6,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R4",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R5",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "COMMERCIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "COMMERCIAL-3 (C3)",
+                  "name": "COMMERCIAL-3 (C3)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "INDUSTRIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                },
+                {
+                  "code": "INDUSTRIAL-2 (I2)",
+                  "name": "INDUSTRIAL-2 (I2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "PUBLIC_SEMI_PUBLIC",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "EDUCATIONAL-3 (E3)",
+                  "name": "EDUCATIONAL-3 (E3)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "KORBA MASTER PLAN"
+      ],
+      "landUseMappingData": [
+        {
+          "landUseZone": "RESIDENTIAL_R1",
+          "landPlotUse": [
+            {
+              "minWidth": 6,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R2",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R3",
+          "landPlotUse": [
+            {
+              "minWidth": 6,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R4",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R5",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "COMMERCIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "COMMERCIAL-3 (C3)",
+                  "name": "COMMERCIAL-3 (C3)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "INDUSTRIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                },
+                {
+                  "code": "INDUSTRIAL-2 (I2)",
+                  "name": "INDUSTRIAL-2 (I2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "PUBLIC_SEMI_PUBLIC",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "EDUCATIONAL-3 (E3)",
+                  "name": "EDUCATIONAL-3 (E3)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "KAWARDHA MASTER PLAN"
+      ],
+      "landUseMappingData": [
+        {
+          "landUseZone": "RESIDENTIAL_R1",
+          "landPlotUse": [
+            {
+              "minWidth": 6,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R2",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R3",
+          "landPlotUse": [
+            {
+              "minWidth": 6,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R4",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R5",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "COMMERCIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "COMMERCIAL-3 (C3)",
+                  "name": "COMMERCIAL-3 (C3)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "INDUSTRIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                },
+                {
+                  "code": "INDUSTRIAL-2 (I2)",
+                  "name": "INDUSTRIAL-2 (I2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "PUBLIC_SEMI_PUBLIC",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "EDUCATIONAL-3 (E3)",
+                  "name": "EDUCATIONAL-3 (E3)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "BALODA BAZAR MASTER PLAN"
+      ],
+      "landUseMappingData": [
+        {
+          "landUseZone": "RESIDENTIAL_R2",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R3",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 8.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R4",
+          "landPlotUse": [
+            {
+              "minWidth": 6,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "COMMERCIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "COMMERCIAL-3 (C3)",
+                  "name": "COMMERCIAL-3 (C3)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "INDUSTRIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 6,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "PUBLIC_SEMI_PUBLIC",
+          "landPlotUse": [
+            {
+              "minWidth": 6,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "EDUCATIONAL-3 (E3)",
+                  "name": "EDUCATIONAL-3 (E3)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "MAHASAMUND MASTER PLAN"
+      ],
+      "landUseMappingData": [
+        {
+          "landUseZone": "RESIDENTIAL_R1",
+          "landPlotUse": [
+            {
+              "minWidth": 6,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R2",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R3",
+          "landPlotUse": [
+            {
+              "minWidth": 6,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R4",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R5",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "COMMERCIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "COMMERCIAL-3 (C3)",
+                  "name": "COMMERCIAL-3 (C3)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "INDUSTRIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                },
+                {
+                  "code": "INDUSTRIAL-2 (I2)",
+                  "name": "INDUSTRIAL-2 (I2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "PUBLIC_SEMI_PUBLIC",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "EDUCATIONAL-3 (E3)",
+                  "name": "EDUCATIONAL-3 (E3)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "DHAMTARI MASTER PLAN AREA"
+      ],
+      "landUseMappingData": [
+        {
+          "landUseZone": "RESIDENTIAL_R1",
+          "landPlotUse": [
+            {
+              "minWidth": 6,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R2",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R3",
+          "landPlotUse": [
+            {
+              "minWidth": 6,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R4",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R5",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "COMMERCIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "COMMERCIAL-3 (C3)",
+                  "name": "COMMERCIAL-3 (C3)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "INDUSTRIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                },
+                {
+                  "code": "INDUSTRIAL-2 (I2)",
+                  "name": "INDUSTRIAL-2 (I2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "PUBLIC_SEMI_PUBLIC",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "EDUCATIONAL-3 (E3)",
+                  "name": "EDUCATIONAL-3 (E3)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "RAIPUR MASTER PLAN"
+      ],
+      "landUseMappingData": [
+        {
+          "landUseZone": "RESIDENTIAL_R1",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "SPORT & LEISURE- (SL)",
+                  "name": "SPORT & LEISURE- (SL)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "EDUCATIONAL-3 (E3)",
+                  "name": "EDUCATIONAL-3 (E3)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "SPORT & LEISURE- (SL)",
+                  "name": "SPORT & LEISURE- (SL)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "HOSPITALITY (HP)",
+                  "name": "HOSPITALITY (HP)"
+                },
+                {
+                  "code": "TRANSPORT- (TR)",
+                  "name": "TRANSPORT- (TR)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R2",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "COMMERCIAL-3 (C3)",
+                  "name": "COMMERCIAL-3 (C3)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "EDUCATIONAL-3 (E3)",
+                  "name": "EDUCATIONAL-3 (E3)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "SPORT & LEISURE- (SL)",
+                  "name": "SPORT & LEISURE- (SL)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                },
+                {
+                  "code": "TRANSPORT- (TR)",
+                  "name": "TRANSPORT- (TR)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "HOSPITALITY (HP)",
+                  "name": "HOSPITALITY (HP)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R3",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R4",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "COMMERCIAL-3 (C3)",
+                  "name": "COMMERCIAL-3 (C3)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "EDUCATIONAL-3 (E3)",
+                  "name": "EDUCATIONAL-3 (E3)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "SPORT & LEISURE- (SL)",
+                  "name": "SPORT & LEISURE- (SL)"
+                },
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                },
+                {
+                  "code": "TRANSPORT- (TR)",
+                  "name": "TRANSPORT- (TR)"
+                },
+                {
+                  "code": "HOSPITALITY (HP)",
+                  "name": "HOSPITALITY (HP)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R5",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "EDUCATIONAL-3 (E3)",
+                  "name": "EDUCATIONAL-3 (E3)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "COMMERCIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "COMMERCIAL-3 (C3)",
+                  "name": "COMMERCIAL-3 (C3)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                },
+                {
+                  "code": "SPORT & LEISURE- (SL)",
+                  "name": "SPORT & LEISURE- (SL)"
+                },
+                {
+                  "code": "TRANSPORT- (TR)",
+                  "name": "TRANSPORT- (TR)"
+                },
+                {
+                  "code": "HOSPITALITY (HP)",
+                  "name": "HOSPITALITY (HP)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "INDUSTRIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                },
+                {
+                  "code": "INDUSTRIAL-2 (I2)",
+                  "name": "INDUSTRIAL-2 (I2)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "COMMERCIAL-3 (C3)",
+                  "name": "COMMERCIAL-3 (C3)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "TRANSPORT- (TR)",
+                  "name": "TRANSPORT- (TR)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "PUBLIC_SEMI_PUBLIC",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                },
+                {
+                  "code": "SPORT & LEISURE- (SL)",
+                  "name": "SPORT & LEISURE- (SL)"
+                },
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "EDUCATIONAL-3 (E3)",
+                  "name": "EDUCATIONAL-3 (E3)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                },
+                {
+                  "code": "SPORT & LEISURE- (SL)",
+                  "name": "SPORT & LEISURE- (SL)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "PATAN MASTER PLAN",
+        "BEMETARA MASTER PLAN",
+        "KHAIRAGARH MASTER PLAN",
+        "BALRAMPUR MASTER PLAN",
+        "AHIWARA MASTER PLAN",
+        "PITHORA MASTER PLAN",
+        "NARAYANPUR MASTER PLAN",
+        "KURUD MASTER PLAN",
+        "SUKMA MASTER PLAN",
+        "KASDOL MASTER PLAN",
+        "SARAIPALI MASTER PLAN",
+        "BIJAPUR MASTER PLAN",
+        "BAGBAHARA MASTER PLAN",
+        "KHARSIA MASTER PLAN",
+        "THANKHAMHARIA MASTER PLAN",
+        "BHANUPRATAPPUR MASTER PLAN",
+        "ARANG MASTER PLAN",
+        "MUNGELI MASTER PLAN",
+        "SARANGARH MASTER PLAN"
+      ],
+      "landUseMappingData": [
+        {
+          "landUseZone": "RESIDENTIAL_R1",
+          "landPlotUse": [
+            {
+              "minWidth": 6,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R2",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R3",
+          "landPlotUse": [
+            {
+              "minWidth": 6,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R4",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R5",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "COMMERCIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "COMMERCIAL-3 (C3)",
+                  "name": "COMMERCIAL-3 (C3)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "INDUSTRIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                },
+                {
+                  "code": "INDUSTRIAL-2 (I2)",
+                  "name": "INDUSTRIAL-2 (I2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "PUBLIC_SEMI_PUBLIC",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "EDUCATIONAL-3 (E3)",
+                  "name": "EDUCATIONAL-3 (E3)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "ABHANPUR MASTER PLAN"
+      ],
+      "landUseMappingData": [
+        {
+          "landUseZone": "RESIDENTIAL_R1",
+          "landPlotUse": [
+            {
+              "minWidth": 6,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R2",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R3",
+          "landPlotUse": [
+            {
+              "minWidth": 6,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R4A",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R4B",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL_R5",
+          "landPlotUse": [
+            {
+              "minWidth": 9,
+              "maxWidth": 11.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "COMMERCIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                },
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL-2 (C2)",
+                  "name": "COMMERCIAL-2 (C2)"
+                },
+                {
+                  "code": "COMMERCIAL-3 (C3)",
+                  "name": "COMMERCIAL-3 (C3)"
+                },
+                {
+                  "code": "COMMERCIAL-1 (C1)",
+                  "name": "COMMERCIAL-1 (C1)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "INDUSTRIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL-1 (I1)",
+                  "name": "INDUSTRIAL-1 (I1)"
+                },
+                {
+                  "code": "INDUSTRIAL-2 (I2)",
+                  "name": "INDUSTRIAL-2 (I2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "PUBLIC_SEMI_PUBLIC",
+          "landPlotUse": [
+            {
+              "minWidth": 12,
+              "maxWidth": 17.999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 18,
+              "maxWidth": 29.999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                }
+              ]
+            },
+            {
+              "minWidth": 30,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "EDUCATIONAL-2 (E2)",
+                  "name": "EDUCATIONAL-2 (E2)"
+                },
+                {
+                  "code": "EDUCATIONAL-3 (E3)",
+                  "name": "EDUCATIONAL-3 (E3)"
+                },
+                {
+                  "code": "HEALTH-1 (H1)",
+                  "name": "HEALTH-1 (H1)"
+                },
+                {
+                  "code": "HEALTH-2 (H2)",
+                  "name": "HEALTH-2 (H2)"
+                },
+                {
+                  "code": "ASSEMBLY-1 (A1)",
+                  "name": "ASSEMBLY-1 (A1)"
+                },
+                {
+                  "code": "ASSEMBLY-2 (A2)",
+                  "name": "ASSEMBLY-2 (A2)"
+                },
+                {
+                  "code": "EDUCATIONAL-1 (E1)",
+                  "name": "EDUCATIONAL-1 (E1)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "ARPA MASTER PLAN"
+      ],
+      "landUseMappingData": [
+        {
+          "landUseZone": "COMMERCIAL (RETAIL & WHOLESALE)",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL- (C)",
+                  "name": "COMMERCIAL- (C)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "PUBLIC SERVICES & FACILITIES",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "MIXED USE",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "ASSEMBLY- (A)",
+                  "name": "ASSEMBLY- (A)"
+                },
+                {
+                  "code": "COMMERCIAL- (C)",
+                  "name": "COMMERCIAL- (C)"
+                },
+                {
+                  "code": "EDUCATIONAL- (E)",
+                  "name": "EDUCATIONAL- (E)"
+                },
+                {
+                  "code": "HEALTH- (H)",
+                  "name": "HEALTH- (H)"
+                },
+                {
+                  "code": "HOSPITALITY (HP)",
+                  "name": "HOSPITALITY (HP)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "CHAMPA MASTER PLAN"
+      ],
+      "landUseMappingData": [
+        {
+          "landUseZone": "COMMERCIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL- (C)",
+                  "name": "COMMERCIAL- (C)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "INDUSTRIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL- (I)",
+                  "name": "INDUSTRIAL- (I)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "PUBLIC & SEMI-PUBLIC",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "ASSEMBLY- (A)",
+                  "name": "ASSEMBLY- (A)"
+                },
+                {
+                  "code": "EDUCATIONAL- (E)",
+                  "name": "EDUCATIONAL- (E)"
+                },
+                {
+                  "code": "HEALTH- (H)",
+                  "name": "HEALTH- (H)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "SPORT & LEISURE- (SL)",
+                  "name": "SPORT & LEISURE- (SL)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "DONGARGARH MASTER PLAN"
+      ],
+      "landUseMappingData": [
+        {
+          "landUseZone": "COMMERCIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL- (C)",
+                  "name": "COMMERCIAL- (C)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "INDUSTRIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL- (I)",
+                  "name": "INDUSTRIAL- (I)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "PUBLIC & SEMI-PUBLIC",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "ASSEMBLY- (A)",
+                  "name": "ASSEMBLY- (A)"
+                },
+                {
+                  "code": "EDUCATIONAL- (E)",
+                  "name": "EDUCATIONAL- (E)"
+                },
+                {
+                  "code": "HEALTH- (H)",
+                  "name": "HEALTH- (H)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "JAGDALPUR MASTER PLAN"
+      ],
+      "landUseMappingData": [
+        {
+          "landUseZone": "COMMERCIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL- (C)",
+                  "name": "COMMERCIAL- (C)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "INDUSTRIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL- (I)",
+                  "name": "INDUSTRIAL- (I)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "PUBLIC_SEMI_PUBLIC",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "ASSEMBLY- (A)",
+                  "name": "ASSEMBLY- (A)"
+                },
+                {
+                  "code": "EDUCATIONAL- (E)",
+                  "name": "EDUCATIONAL- (E)"
+                },
+                {
+                  "code": "HEALTH- (H)",
+                  "name": "HEALTH- (H)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "JANJGIR MASTER PLAN"
+      ],
+      "landUseMappingData": [
+        {
+          "landUseZone": "COMMERCIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL- (C)",
+                  "name": "COMMERCIAL- (C)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "INDUSTRIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL- (I)",
+                  "name": "INDUSTRIAL- (I)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "PUBLIC & SEMI-PUBLIC",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "ASSEMBLY- (A)",
+                  "name": "ASSEMBLY- (A)"
+                },
+                {
+                  "code": "EDUCATIONAL- (E)",
+                  "name": "EDUCATIONAL- (E)"
+                },
+                {
+                  "code": "HEALTH- (H)",
+                  "name": "HEALTH- (H)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "KONDAGAON MASTER PLAN"
+      ],
+      "landUseMappingData": [
+        {
+          "landUseZone": "COMMERCIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL- (C)",
+                  "name": "COMMERCIAL- (C)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "INDUSTRIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL- (I)",
+                  "name": "INDUSTRIAL- (I)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "PUBLIC & SEMI-PUBLIC",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "ASSEMBLY- (A)",
+                  "name": "ASSEMBLY- (A)"
+                },
+                {
+                  "code": "EDUCATIONAL- (E)",
+                  "name": "EDUCATIONAL- (E)"
+                },
+                {
+                  "code": "HEALTH- (H)",
+                  "name": "HEALTH- (H)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "RAJNANDGAON MASTER PLAN"
+      ],
+      "landUseMappingData": [
+        {
+          "landUseZone": "COMMERCIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL- (C)",
+                  "name": "COMMERCIAL- (C)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "INDUSTRIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL- (I)",
+                  "name": "INDUSTRIAL- (I)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "PUBLIC & SEMI-PUBLIC",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "ASSEMBLY- (A)",
+                  "name": "ASSEMBLY- (A)"
+                },
+                {
+                  "code": "EDUCATIONAL- (E)",
+                  "name": "EDUCATIONAL- (E)"
+                },
+                {
+                  "code": "HEALTH- (H)",
+                  "name": "HEALTH- (H)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "RATANPUR MASTER PLAN"
+      ],
+      "landUseMappingData": [
+        {
+          "landUseZone": "COMMERCIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL- (C)",
+                  "name": "COMMERCIAL- (C)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "INDUSTRIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "INDUSTRIAL- (I)",
+                  "name": "INDUSTRIAL- (I)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "PUBLIC/SEMI-PUBLIC",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "ASSEMBLY- (A)",
+                  "name": "ASSEMBLY- (A)"
+                },
+                {
+                  "code": "EDUCATIONAL- (E)",
+                  "name": "EDUCATIONAL- (E)"
+                },
+                {
+                  "code": "HEALTH- (H)",
+                  "name": "HEALTH- (H)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "SIPAT MASTER PLAN"
+      ],
+      "landUseMappingData": [
+        {
+          "landUseZone": "AGRICULTURAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "AGRICULTURE- (AG)",
+                  "name": "AGRICULTURE- (AG)"
+                },
+                {
+                  "code": "COMMERCIAL- (C)",
+                  "name": "COMMERCIAL- (C)"
+                },
+                {
+                  "code": "EDUCATIONAL- (E)",
+                  "name": "EDUCATIONAL- (E)"
+                },
+                {
+                  "code": "INDUSTRIAL- (I)",
+                  "name": "INDUSTRIAL- (I)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "SPORT & LEISURE- (SL)",
+                  "name": "SPORT & LEISURE- (SL)"
+                },
+                {
+                  "code": "TRANSPORT- (TR)",
+                  "name": "TRANSPORT- (TR)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "COMMERCIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "ASSEMBLY- (A)",
+                  "name": "ASSEMBLY- (A)"
+                },
+                {
+                  "code": "COMMERCIAL- (C)",
+                  "name": "COMMERCIAL- (C)"
+                },
+                {
+                  "code": "EDUCATIONAL- (E)",
+                  "name": "EDUCATIONAL- (E)"
+                },
+                {
+                  "code": "HEALTH- (H)",
+                  "name": "HEALTH- (H)"
+                },
+                {
+                  "code": "HOSPITALITY (HP)",
+                  "name": "HOSPITALITY (HP)"
+                },
+                {
+                  "code": "INDUSTRIAL- (I)",
+                  "name": "INDUSTRIAL- (I)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "SPORT & LEISURE- (SL)",
+                  "name": "SPORT & LEISURE- (SL)"
+                },
+                {
+                  "code": "TRANSPORT- (TR)",
+                  "name": "TRANSPORT- (TR)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "INDUSTRIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "AGRICULTURE- (AG)",
+                  "name": "AGRICULTURE- (AG)"
+                },
+                {
+                  "code": "ASSEMBLY- (A)",
+                  "name": "ASSEMBLY- (A)"
+                },
+                {
+                  "code": "COMMERCIAL- (C)",
+                  "name": "COMMERCIAL- (C)"
+                },
+                {
+                  "code": "EDUCATIONAL- (E)",
+                  "name": "EDUCATIONAL- (E)"
+                },
+                {
+                  "code": "HEALTH- (H)",
+                  "name": "HEALTH- (H)"
+                },
+                {
+                  "code": "HOSPITALITY (HP)",
+                  "name": "HOSPITALITY (HP)"
+                },
+                {
+                  "code": "INDUSTRIAL- (I)",
+                  "name": "INDUSTRIAL- (I)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "SPORT & LEISURE- (SL)",
+                  "name": "SPORT & LEISURE- (SL)"
+                },
+                {
+                  "code": "TRANSPORT- (TR)",
+                  "name": "TRANSPORT- (TR)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "PUBLIC & SEMI-PUBLIC",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "ASSEMBLY- (A)",
+                  "name": "ASSEMBLY- (A)"
+                },
+                {
+                  "code": "COMMERCIAL- (C)",
+                  "name": "COMMERCIAL- (C)"
+                },
+                {
+                  "code": "EDUCATIONAL- (E)",
+                  "name": "EDUCATIONAL- (E)"
+                },
+                {
+                  "code": "HEALTH- (H)",
+                  "name": "HEALTH- (H)"
+                },
+                {
+                  "code": "HOSPITALITY (HP)",
+                  "name": "HOSPITALITY (HP)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "SPORT & LEISURE- (SL)",
+                  "name": "SPORT & LEISURE- (SL)"
+                },
+                {
+                  "code": "TRANSPORT- (TR)",
+                  "name": "TRANSPORT- (TR)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RECREATIONAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "AGRICULTURE- (AG)",
+                  "name": "AGRICULTURE- (AG)"
+                },
+                {
+                  "code": "ASSEMBLY- (A)",
+                  "name": "ASSEMBLY- (A)"
+                },
+                {
+                  "code": "COMMERCIAL- (C)",
+                  "name": "COMMERCIAL- (C)"
+                },
+                {
+                  "code": "EDUCATIONAL- (E)",
+                  "name": "EDUCATIONAL- (E)"
+                },
+                {
+                  "code": "HOSPITALITY (HP)",
+                  "name": "HOSPITALITY (HP)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "SPORT & LEISURE- (SL)",
+                  "name": "SPORT & LEISURE- (SL)"
+                },
+                {
+                  "code": "TRANSPORT- (TR)",
+                  "name": "TRANSPORT- (TR)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "RESIDENTIAL",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "ASSEMBLY- (A)",
+                  "name": "ASSEMBLY- (A)"
+                },
+                {
+                  "code": "COMMERCIAL- (C)",
+                  "name": "COMMERCIAL- (C)"
+                },
+                {
+                  "code": "EDUCATIONAL- (E)",
+                  "name": "EDUCATIONAL- (E)"
+                },
+                {
+                  "code": "HEALTH- (H)",
+                  "name": "HEALTH- (H)"
+                },
+                {
+                  "code": "HOSPITALITY (HP)",
+                  "name": "HOSPITALITY (HP)"
+                },
+                {
+                  "code": "INDUSTRIAL- (I)",
+                  "name": "INDUSTRIAL- (I)"
+                },
+                {
+                  "code": "PARKS- (P)",
+                  "name": "PARKS- (P)"
+                },
+                {
+                  "code": "PUBLIC AMENITIES- (PA)",
+                  "name": "PUBLIC AMENITIES- (PA)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "RELIGIOUS AND CULTURAL- (R&C)",
+                  "name": "RELIGIOUS AND CULTURAL- (R&C)"
+                },
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "SPORT & LEISURE- (SL)",
+                  "name": "SPORT & LEISURE- (SL)"
+                },
+                {
+                  "code": "TRANSPORT- (TR)",
+                  "name": "TRANSPORT- (TR)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "landUseZone": "TRAFFIC & TRANSPORT",
+          "landPlotUse": [
+            {
+              "minWidth": 0,
+              "maxWidth": 99999,
+              "occupancy": [
+                {
+                  "code": "COMMERCIAL- (C)",
+                  "name": "COMMERCIAL- (C)"
+                },
+                {
+                  "code": "HOSPITALITY (HP)",
+                  "name": "HOSPITALITY (HP)"
+                },
+                {
+                  "code": "INDUSTRIAL- (I)",
+                  "name": "INDUSTRIAL- (I)"
+                },
+                {
+                  "code": "PUBLIC INSTITUTIONS- (IT)",
+                  "name": "PUBLIC INSTITUTIONS- (IT)"
+                },
+                {
+                  "code": "RESIDENTIAL- (R)",
+                  "name": "RESIDENTIAL- (R)"
+                },
+                {
+                  "code": "SERVICE ESTABLISHMENT- (SE)",
+                  "name": "SERVICE ESTABLISHMENT- (SE)"
+                },
+                {
+                  "code": "TRANSPORT- (TR)",
+                  "name": "TRANSPORT- (TR)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
