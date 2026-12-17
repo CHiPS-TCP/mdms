@@ -5,20 +5,143 @@
 		{
 			"min": 0,
 			"max": 0,
-			"businessService": "OCC_ZERO"
-
+			"businessService": "OCC_ZERO",
+			"tenantId": [
+				"cg.tcp",
+				"cg.ambikapur",
+				"cg.balod",
+				"cg.balodabazar",
+				"cg.dantewada",
+				"cg.dhamtari",
+				"cg.jagdalpur",
+				"cg.janjgirchampa",
+				"cg.jashpur",
+				"cg.kanker",
+				"cg.kawardha",
+				"cg.korba",
+				"cg.korea",
+				"cg.mahasamund",
+				"cg.raigarh",
+				"cg.rajnandgaon",
+				"cg.ambikapurmc",
+				"cg.bhilaicharodamc",
+				"cg.bhilaimc",
+				"cg.bilaspurmc",
+				"cg.birgaonmc",
+				"cg.chirmirimc",
+				"cg.dhamtarimc",
+				"cg.durgmc",
+				"cg.jagdalpurmc",
+				"cg.korbamc",
+				"cg.raigarhmc",
+				"cg.raipurmc",
+				"cg.rajnandgaonmc",
+				"cg.risalimc"
+			]
+		},
+		{
+			"min": 0,
+			"max": 0,
+			"businessService": "OCC_ZERO_OTHER",
+			"tenantId": [
+				"cg.bilaspur",
+				"cg.durg",
+				"cg.raipur"
+			]
 		},
 		{
 			"min": 1,
 			"max": 10,
-			"businessService": "OCC_UNDER"
-
+			"businessService": "OCC_UNDER",
+			"tenantId": [
+				"cg.tcp",
+				"cg.ambikapur",
+				"cg.balod",
+				"cg.balodabazar",
+				"cg.dantewada",
+				"cg.dhamtari",
+				"cg.jagdalpur",
+				"cg.janjgirchampa",
+				"cg.jashpur",
+				"cg.kanker",
+				"cg.kawardha",
+				"cg.korba",
+				"cg.korea",
+				"cg.mahasamund",
+				"cg.raigarh",
+				"cg.rajnandgaon",
+				"cg.ambikapurmc",
+				"cg.bhilaicharodamc",
+				"cg.bhilaimc",
+				"cg.bilaspurmc",
+				"cg.birgaonmc",
+				"cg.chirmirimc",
+				"cg.dhamtarimc",
+				"cg.durgmc",
+				"cg.jagdalpurmc",
+				"cg.korbamc",
+				"cg.raigarhmc",
+				"cg.raipurmc",
+				"cg.rajnandgaonmc",
+				"cg.risalimc"
+			]
+		},
+		{
+			"min": 1,
+			"max": 10,
+			"businessService": "OCC_UNDER_OTHER",
+			"tenantId": [
+				"cg.bilaspur",
+				"cg.durg",
+				"cg.raipur"
+			]
 		},
 		{
 			"min": 11,
 			"max": 999999,
-			"businessService": "OCC_MORE"
-
+			"businessService": "OCC_MORE",
+			"tenantId": [
+				"cg.tcp",
+				"cg.ambikapur",
+				"cg.balod",
+				"cg.balodabazar",
+				"cg.dantewada",
+				"cg.dhamtari",
+				"cg.jagdalpur",
+				"cg.janjgirchampa",
+				"cg.jashpur",
+				"cg.kanker",
+				"cg.kawardha",
+				"cg.korba",
+				"cg.korea",
+				"cg.mahasamund",
+				"cg.raigarh",
+				"cg.rajnandgaon",
+				"cg.ambikapurmc",
+				"cg.bhilaicharodamc",
+				"cg.bhilaimc",
+				"cg.bilaspurmc",
+				"cg.birgaonmc",
+				"cg.chirmirimc",
+				"cg.dhamtarimc",
+				"cg.durgmc",
+				"cg.jagdalpurmc",
+				"cg.korbamc",
+				"cg.raigarhmc",
+				"cg.raipurmc",
+				"cg.rajnandgaonmc",
+				"cg.risalimc"
+			]
+		},
+		{
+			"min": 11,
+			"max": 999999,
+			"businessService": "OCC_MORE_OTHER",
+			"tenantId": [
+				"cg.bilaspur",
+				"cg.durg",
+				"cg.raipur"
+			]
 		}
 	]
 }
