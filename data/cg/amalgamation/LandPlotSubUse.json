@@ -121,6 +121,2770 @@
           ]
         }
       ]
+    },
+    {
+      "masterPlan": [
+        "JASHPUR MASTER PLAN"
+      ],
+      "plotSubUseData": [
+        {
+          "plotUse": "RESIDENTIAL- (R)",
+          "code": "RESIDENTIAL- (R)",
+          "subUses": [
+            "DETACHED_HOUSING_UNITS (A-R)",
+            "SEMI_DETACHED_HOUSING_UNITS (A-R)",
+            "ROW_HOUSING (A-R)",
+            "APARTMENTS (A-AF)",
+            "HOSTELS (A-H)",
+            "DHARAMSHALAS (A-DNS)",
+            "GROUP_HOUSING (A-AF)",
+            "NIGHT_SHELTERS (A-DNS)",
+            "CRECHES (L-C)",
+            "SERVICE_APARTMENTS (A-SA)",
+            "INTEGRATED_TOWNSHIPS (A-IT)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-1 (C1)",
+          "code": "COMMERCIAL-1 (C1)",
+          "subUses": [
+            "CONVENIENCE_SHOPS (F-C1)",
+            "RESTAURANTS (F-RT)",
+            "VEGETABLE_SHOPS (F-C1)",
+            "MILK_BOOTHS (F-C1)",
+            "BAKERIES (F-C2)",
+            "INTERNET_CENTERS (F-C1)",
+            "COTTAGE_INDUSTRIES (G-CI)",
+            "BANKS (F-C2)",
+            "GUMTIS (F-C1)",
+            "LODGING_AND_BOARDING (A-LB)",
+            "ATMS (F-C1)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-2 (C2)",
+          "code": "COMMERCIAL-2 (C2)",
+          "subUses": [
+            "SHOPPING_CENTERS (F-C2)",
+            "SHOPPING_MALLS (F-SM)",
+            "COMMERCIAL_BUILDINGS (F-C2)",
+            "PETROL_PUMPS (F-PS)",
+            "FUEL_STATIONS (F-PS)",
+            "GUEST_HOUSES (A-LB)",
+            "CITY_CENTERS (F-C2)",
+            "RESEARCH_CENTERS (C-H2)",
+            "HOSPITALS (C-H2)",
+            "TRAUMA_CENTERS (C-H2)",
+            "SPECIALIZED_HOSPITALS (C-H2)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-3 (C3)",
+          "code": "COMMERCIAL-3 (C3)",
+          "subUses": [
+            "WAREHOUSES (F-SWG)",
+            "GODOWNS (F-SWG)",
+            "WHOLESALE_MARKETS (F-C3)",
+            "TIMBER_MARKETS (F-C3)",
+            "STOCKYARDS (F-SWG)",
+            "SPECIALIZED_MARKETS (F-C3)",
+            "SLAUGHTERHOUSES (G-HI)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-1 (E1)",
+          "code": "EDUCATIONAL-1 (E1)",
+          "subUses": [
+            "PRE_PRIMARY_SCHOOLS (B-E1)",
+            "PRIMARY_SCHOOLS (B-E1)",
+            "MIDDLE_SCHOOLS (B-E1)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-2 (E2)",
+          "code": "EDUCATIONAL-2 (E2)",
+          "subUses": [
+            "SECONDARY_SCHOOLS (B-E2)",
+            "HIGHER_SECONDARY_SCHOOLS (B-E2)",
+            "TRAINING_CENTERS_ITI (B-E2)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-3 (E3)",
+          "code": "EDUCATIONAL-3 (E3)",
+          "subUses": [
+            "COLLEGES (B-E3)",
+            "POLYTECHNICS (B-E3)",
+            "UNIVERSITIES (B-E3)",
+            "RESEARCH_INSTITUTES (B-E3)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY-1 (A1)",
+          "code": "ASSEMBLY-1 (A1)",
+          "subUses": [
+            "COMMUNITY_HALLS (D-MCH)",
+            "MARRIAGE_HALLS (D-MCH)",
+            "EXHIBITION_HALLS (D-AS1)",
+            "AUDITORIUMS (D-AS1)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY-2 (A2)",
+          "code": "ASSEMBLY-2 (A2)",
+          "subUses": [
+            "THEATERS (D-AS2)",
+            "CINEMA_HALLS (D-CA)",
+            "MULTIPLEXES (D-M)",
+            "CLUBS (D-AS2)",
+            "MUSEUMS (D-AS2)",
+            "PLANETARIUMS (D-AS2)",
+            "CONVENTION_CENTERS (D-AS2)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH-1 (H1)",
+          "code": "HEALTH-1 (H1)",
+          "subUses": [
+            "DISPENSARIES (C-H1)",
+            "CLINICS (C-H1)",
+            "MATERNITY_HOMES (C-H1)",
+            "NURSING_HOMES (C-H1)",
+            "PRIMARY_HEALTH_CENTERS (C-H1)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH-2 (H2)",
+          "code": "HEALTH-2 (H2)",
+          "subUses": [
+            "RESEARCH_CENTERS (C-H2)",
+            "HOSPITALS (C-H2)",
+            "TRAUMA_CENTERS (C-H2)",
+            "SPECIALIZED_HOSPITALS (C-H2)"
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "KANKER MASTER PLAN"
+      ],
+      "plotSubUseData": [
+        {
+          "plotUse": "RESIDENTIAL- (R)",
+          "code": "RESIDENTIAL- (R)",
+          "subUses": [
+            "DETACHED_DWELLING_UNITS (A-R)",
+            "SEMI_DETACHED_HOUSING_UNITS (A-R)",
+            "ROW_HOUSING (A-R)",
+            "APARTMENTS (A-AF)",
+            "HOSTELS (A-H)",
+            "DHARAMSHALAS (A-DNS)",
+            "GROUP_HOUSING (A-AF)",
+            "NIGHT_SHELTERS (A-DNS)",
+            "CRECHES (L-C)",
+            "SERVICE_APARTMENTS (A-SA)",
+            "INTEGRATED_TOWNSHIPS (A-IT)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-1 (C1)",
+          "code": "COMMERCIAL-1 (C1)",
+          "subUses": [
+            "CONVENIENCE_SHOPS (F-C1)",
+            "VEGETABLE_SHOP (F-C1)",
+            "MILK_BOOTH (F-C1)",
+            "INTERNET_CENTER (F-C1)",
+            "COTTAGE_INDUSTRY (G-CI)",
+            "KIOSK (F-C1)",
+            "ATM (F-C1)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-2 (C2)",
+          "code": "COMMERCIAL-2 (C2)",
+          "subUses": [
+            "SHOPPING_CENTER (F-C2)",
+            "SHOPPING_MALL (F-SM)",
+            "COMMERCIAL_BUILDING (F-C2)",
+            "PETROL_PUMPS (F-PS)",
+            "FUEL_STATIONS (F-PS)",
+            "GUEST_HOUSES (A-LB)",
+            "CITY_CENTER (F-C2)",
+            "RESTAURANT (F-RT)",
+            "BAKERY (F-C1)",
+            "BANK (F-C1)",
+            "LODGING_AND_BOARDING (A-LB)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-3 (C3)",
+          "code": "COMMERCIAL-3 (C3)",
+          "subUses": [
+            "WAREHOUSE (F-SWG)",
+            "GODOWN (F-SWG, G-W)",
+            "WHOLESALE_MARKET (F-C3)",
+            "TIMBER_MARKETS (F-C3)",
+            "STOCKYARDS (F-SWG)",
+            "SPECIALIZED_MARKETS (F-C3)",
+            "SLAUGHTERHOUSE (G-HI)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-1 (E1)",
+          "code": "EDUCATIONAL-1 (E1)",
+          "subUses": [
+            "PRE_PRIMARY_SCHOOL (B-E1)",
+            "PRIMARY_SCHOOL (B-E1)",
+            "MIDDLE_SCHOOL (B-E1)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-2 (E2)",
+          "code": "EDUCATIONAL-2 (E2)",
+          "subUses": [
+            "SECONDARY_SCHOOL (B-E2)",
+            "HIGHER_SECONDARY_SCHOOL (B-E2)",
+            "TRAINING_CENTER_ITI (B-E2)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-3 (E3)",
+          "code": "EDUCATIONAL-3 (E3)",
+          "subUses": [
+            "Educational-1 (E1),  Educational-2 (E2),  Educational-3 (E3),  Health-1 (H1), Health-2 (H2), Assembly-1 (A1),  Assembly-2 (A2),",
+            "POLYTECHNIC (B-E3)",
+            "UNIVERSITY (B-E3)",
+            "RESEARCH_INSTITUTE (B-E3)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY-1 (A1)",
+          "code": "ASSEMBLY-1 (A1)",
+          "subUses": [
+            "COMMUNITY_HALL (D-MCH)",
+            "MARRIAGE_HALL (D-MCH)",
+            "EXHIBITION_HALL (D-AS1)",
+            "AUDITORIUM (D-AS1)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY-2 (A2)",
+          "code": "ASSEMBLY-2 (A2)",
+          "subUses": [
+            "THEATER (D-AS2)",
+            "CINEMA_HALL (D-CA)",
+            "MULTIPLEX (D-M)",
+            "CLUB (D-AS2)",
+            "MUSEUM (D-AS2)",
+            "PLANETARIUM (D-AS2)",
+            "CONVENTION_CENTER (D-AS2)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH-1 (H1)",
+          "code": "HEALTH-1 (H1)",
+          "subUses": [
+            "DISPENSARY (C-H1)",
+            "CLINIC (C-H1)",
+            "MATERNITY_HOME (C-H1)",
+            "NURSING_HOME (C-H1)",
+            "PRIMARY_HEALTH_CENTER (C-H1)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH-2 (H2)",
+          "code": "HEALTH-2 (H2)",
+          "subUses": [
+            "RESEARCH_CENTER (C-H2)",
+            "HOSPITAL (C-H2)",
+            "TRAUMA_CENTER (C-H2)",
+            "SPECIALIZED_HOSPITAL (C-H2)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL-1 (I1)",
+          "code": "INDUSTRIAL-1 (I1)",
+          "subUses": [
+            "AUTO_REPAIR_WORKSHOP (F-SE)",
+            "GREEN_CATEGORY_INDUSTRY (G-GI)",
+            "ORANGE_CATEGORY_INDUSTRY (G-OI)",
+            "SERVICE_INDUSTRY (G-SI)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL-2 (I2)",
+          "code": "INDUSTRIAL-2 (I2)",
+          "subUses": [
+            "JUNK_YARD (G-S)",
+            "TEXTILE_UNITS (G-TI)",
+            "ICE_FACTORY (G-GI)",
+            "STONE_CRUSHING (G-PHI)",
+            "MEAT_PROCESSING (G-PHI)",
+            "LEATHER_PROCESSING (G-PHI)",
+            "COLD_STORAGE (F-SWG, G-S)",
+            "FUEL_STORAGE (G-S)",
+            "THERMAL_POWER_PLANT (G-PHI)",
+            "HAZARSDOUS_INDUSTRY (G-HI)"
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "KORBA MASTER PLAN"
+      ],
+      "plotSubUseData": [
+        {
+          "plotUse": "RESIDENTIAL- (R)",
+          "code": "RESIDENTIAL- (R)",
+          "subUses": [
+            "DETACHED_DWELLING_UNITS (A-R)",
+            "SEMI_DETACHED_HOUSING_UNITS (A-R)",
+            "ROW_HOUSING (A-R)",
+            "APARTMENTS (A-AF)",
+            "HOSTELS (A-H)",
+            "DHARAMSHALAS (A-DNS)",
+            "GROUP_HOUSING (A-AF)",
+            "NIGHT_SHELTERS (A-DNS)",
+            "CRECHES (L-C)",
+            "SERVICE_APARTMENTS (A-SA)",
+            "INTEGRATED_TOWNSHIPS (A-IT)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-1 (C1)",
+          "code": "COMMERCIAL-1 (C1)",
+          "subUses": [
+            "CONVENIENCE_SHOPS (F-C1)",
+            "RESTAURANT (F-RT)",
+            "VEGETABLE_SHOP (F-C1)",
+            "MILK_BOOTH (F-C1)",
+            "BAKERY (F-C1)",
+            "INTERNET_CENTER (F-C1)",
+            "COTTAGE_INDUSTRY (G-CI)",
+            "BANK (F-C1)",
+            "GUMTI (F-C1)",
+            "LODGING_AND_BOARDING (A-LB)",
+            "ATM (F-C1)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-2 (C2)",
+          "code": "COMMERCIAL-2 (C2)",
+          "subUses": [
+            "SHOPPING_CENTER (F-C2)",
+            "SHOPPING_MALL (F-SM)",
+            "OPEN_MALL (F-OM)",
+            "COMMERCIAL_BUILDING (F-C2)",
+            "PETROL_PUMPS (F-PS)",
+            "FUEL_STATIONS (F-PS)",
+            "GUEST_HOUSES (A-LB)",
+            "CITY_CENTER (F-C2)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-3 (C3)",
+          "code": "COMMERCIAL-3 (C3)",
+          "subUses": [
+            "WAREHOUSE (F-SWG)",
+            "GODOWN (F-SWG, G-W)",
+            "WHOLESALE_MARKET (F-C3)",
+            "WHOLSESALE_MANDIS (F-C3)",
+            "TIMBER_MARKETS (F-C3)",
+            "STOCKYARDS (F-SWG)",
+            "SPECIALIZED_MARKETS (F-C3)",
+            "SLAUGHTERHOUSE (G-HI)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-1 (E1)",
+          "code": "EDUCATIONAL-1 (E1)",
+          "subUses": [
+            "PRE_PRIMARY_SCHOOL (B-E1)",
+            "PRIMARY_SCHOOL (B-E1)",
+            "MIDDLE_SCHOOL (B-E1)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-2 (E2)",
+          "code": "EDUCATIONAL-2 (E2)",
+          "subUses": [
+            "SECONDARY_SCHOOL (B-E2)",
+            "HIGHER_SECONDARY_SCHOOL (B-E2)",
+            "TRAINING_CENTER_ITI (B-E2)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-3 (E3)",
+          "code": "EDUCATIONAL-3 (E3)",
+          "subUses": [
+            "COLLEGE (B-E3)",
+            "POLYTECHNIC (B-E3)",
+            "UNIVERSITY (B-E3)",
+            "RESEARCH_INSTITUTE (B-E3)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY-1 (A1)",
+          "code": "ASSEMBLY-1 (A1)",
+          "subUses": [
+            "COMMUNITY_HALL (D-MCH)",
+            "MARRIAGE_HALL (D-MCH)",
+            "EXHIBITION_HALL (D-AS1)",
+            "AUDITORIUM (D-AS1)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY-2 (A2)",
+          "code": "ASSEMBLY-2 (A2)",
+          "subUses": [
+            "THEATER (D-AS2)",
+            "CINEMA_HALL (D-CA)",
+            "MULTIPLEX (D-M)",
+            "CLUB (D-AS2)",
+            "MUSEUM (D-AS2)",
+            "PLANETARIUM (D-AS2)",
+            "CONVENTION_CENTER (D-AS2)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH-1 (H1)",
+          "code": "HEALTH-1 (H1)",
+          "subUses": [
+            "DISPENSARY (C-H1)",
+            "CLINIC (C-H1)",
+            "MATERNITY_HOME (C-H1)",
+            "NURSING_HOME (C-H1)",
+            "PRIMARY_HEALTH_CENTER (C-H1)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH-2 (H2)",
+          "code": "HEALTH-2 (H2)",
+          "subUses": [
+            "RESEARCH_CENTER (C-H2)",
+            "HOSPITAL (C-H2)",
+            "TRAUMA_CENTER (C-H2)",
+            "SPECIALIZED_HOSPITAL (C-H2)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL-1 (I1)",
+          "code": "INDUSTRIAL-1 (I1)",
+          "subUses": [
+            "GREEN_CATEGORY_INDUSTRY (G-GI)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL-2 (I2)",
+          "code": "INDUSTRIAL-2 (I2)",
+          "subUses": [
+            "RED_CATEGORY_INDUSTRY (G-OI)",
+            "JUNK_YARD (G-S)",
+            "TEXTILE_UNITS (G-TI)",
+            "ICE_FACTORY (G-GI)",
+            "STONE_CRUSHING (G-PHI)",
+            "MEAT_PROCESSING (G-PHI)",
+            "LEATHER_PROCESSING (G-PHI)",
+            "COLD_STORAGE (F-SWG, G-S)",
+            "FUEL_STORAGE (G-S)",
+            "THERMAL_POWER_PLANT (G-PHI)",
+            "HAZARSDOUS_INDUSTRY (G-HI)",
+            "CHEMICAL_INDUSTRY (G-HI)",
+            "HOUSING_UNITS_FOR_INDUSTRIAL_WORKERS (A-AF)"
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "KAWARDHA MASTER PLAN"
+      ],
+      "plotSubUseData": [
+        {
+          "plotUse": "RESIDENTIAL- (R)",
+          "code": "RESIDENTIAL- (R)",
+          "subUses": [
+            "DETACHED_DWELLING_UNITS (A-R)",
+            "SEMI_DETACHED_HOUSING_UNITS (A-R)",
+            "ROW_HOUSING (A-R)",
+            "APARTMENTS (A-AF)",
+            "HOSTELS (A-H)",
+            "DHARAMSHALAS (A-DNS)",
+            "GROUP_HOUSING (A-AF)",
+            "NIGHT_SHELTERS (A-DNS)",
+            "CRECHES (L-C)",
+            "SERVICE_APARTMENTS (A-SA)",
+            "INTEGRATED_TOWNSHIPS (A-IT)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-1 (C1)",
+          "code": "COMMERCIAL-1 (C1)",
+          "subUses": [
+            "CONVENIENCE_SHOPS (F-C1)",
+            "RESTAURANT (F-RT)",
+            "VEGETABLE_SHOP (F-C1)",
+            "MILK_BOOTH (F-C1)",
+            "BAKERY (F-C1)",
+            "INTERNET_CENTER (F-C1)",
+            "COTTAGE_INDUSTRY (G-CI)",
+            "BANK (F-C1)",
+            "GUMTI (F-C1)",
+            "LODGING_AND_BOARDING (A-LB)",
+            "ATM (F-C1)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-2 (C2)",
+          "code": "COMMERCIAL-2 (C2)",
+          "subUses": [
+            "SHOPPING_CENTER (F-C2)",
+            "SHOPPING_MALL (F-SM)",
+            "OPEN_MALL (F-OM)",
+            "COMMERCIAL_BUILDING (F-C2)",
+            "PETROL_PUMPS (F-PS)",
+            "FUEL_STATIONS (F-PS)",
+            "GUEST_HOUSES (A-LB)",
+            "CITY_CENTER (F-C2)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-3 (C3)",
+          "code": "COMMERCIAL-3 (C3)",
+          "subUses": [
+            "WAREHOUSE (F-SWG)",
+            "GODOWN (F-SWG, G-W)",
+            "WHOLESALE_MARKET (F-C3)",
+            "WHOLSESALE_MANDIS (F-C3)",
+            "TIMBER_MARKETS (F-C3)",
+            "STOCKYARDS (F-SWG)",
+            "SPECIALIZED_MARKETS (F-C3)",
+            "SLAUGHTERHOUSE (G-HI)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-1 (E1)",
+          "code": "EDUCATIONAL-1 (E1)",
+          "subUses": [
+            "PRE_PRIMARY_SCHOOL (B-E1)",
+            "PRIMARY_SCHOOL (B-E1)",
+            "MIDDLE_SCHOOL (B-E1)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-2 (E2)",
+          "code": "EDUCATIONAL-2 (E2)",
+          "subUses": [
+            "SECONDARY_SCHOOL (B-E2)",
+            "HIGHER_SECONDARY_SCHOOL (B-E2)",
+            "TRAINING_CENTER_ITI (B-E2)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-3 (E3)",
+          "code": "EDUCATIONAL-3 (E3)",
+          "subUses": [
+            "COLLEGE (B-E3)",
+            "POLYTECHNIC (B-E3)",
+            "UNIVERSITY (B-E3)",
+            "RESEARCH_INSTITUTE (B-E3)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY-1 (A1)",
+          "code": "ASSEMBLY-1 (A1)",
+          "subUses": [
+            "COMMUNITY_HALL (D-MCH)",
+            "MARRIAGE_HALL (D-MCH)",
+            "EXHIBITION_HALL (D-AS1)",
+            "AUDITORIUM (D-AS1)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY-2 (A2)",
+          "code": "ASSEMBLY-2 (A2)",
+          "subUses": [
+            "THEATER (D-AS2)",
+            "CINEMA_HALL (D-CA)",
+            "MULTIPLEX (D-M)",
+            "CLUB (D-AS2)",
+            "MUSEUM (D-AS2)",
+            "PLANETARIUM (D-AS2)",
+            "CONVENTION_CENTER (D-AS2)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH-1 (H1)",
+          "code": "HEALTH-1 (H1)",
+          "subUses": [
+            "DISPENSARY (C-H1)",
+            "CLINIC (C-H1)",
+            "MATERNITY_HOME (C-H1)",
+            "NURSING_HOME (C-H1)",
+            "PRIMARY_HEALTH_CENTER (C-H1)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH-2 (H2)",
+          "code": "HEALTH-2 (H2)",
+          "subUses": [
+            "RESEARCH_CENTER (C-H2)",
+            "HOSPITAL (C-H2)",
+            "TRAUMA_CENTER (C-H2)",
+            "SPECIALIZED_HOSPITAL (C-H2)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL-1 (I1)",
+          "code": "INDUSTRIAL-1 (I1)",
+          "subUses": [
+            "GREEN_CATEGORY_INDUSTRY (G-GI)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL-2 (I2)",
+          "code": "INDUSTRIAL-2 (I2)",
+          "subUses": [
+            "RED_CATEGORY_INDUSTRY (G-OI)",
+            "JUNK_YARD (G-S)",
+            "TEXTILE_UNITS (G-TI)",
+            "ICE_FACTORY (G-GI)",
+            "STONE_CRUSHING (G-PHI)",
+            "MEAT_PROCESSING (G-PHI)",
+            "LEATHER_PROCESSING (G-PHI)",
+            "COLD_STORAGE (F-SWG, G-S)",
+            "FUEL_STORAGE (G-S)",
+            "THERMAL_POWER_PLANT (G-PHI)",
+            "HAZARSDOUS_INDUSTRY (G-HI)",
+            "CHEMICAL_INDUSTRY (G-HI)",
+            "HOUSING_UNITS_FOR_INDUSTRIAL_WORKERS (A-AF)"
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "BALODA BAZAR MASTER PLAN"
+      ],
+      "plotSubUseData": [
+        {
+          "plotUse": "RESIDENTIAL- (R)",
+          "code": "RESIDENTIAL- (R)",
+          "subUses": [
+            "DETACHED_DWELLING_UNITS (A-R)",
+            "SEMI_DETACHED_HOUSING_UNITS (A-R)",
+            "ROW_HOUSING (A-R)",
+            "APARTMENTS (A-AF)",
+            "HOSTELS (A-H)",
+            "DHARAMSHALAS (A-DNS)",
+            "GROUP_HOUSING (A-AF)",
+            "NIGHT_SHELTERS (A-DNS)",
+            "CRECHES (L-C)",
+            "SERVICE_APARTMENTS (A-SA)",
+            "INTEGRATED_TOWNSHIPS (A-IT)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-1 (C1)",
+          "code": "COMMERCIAL-1 (C1)",
+          "subUses": [
+            "CONVENIENCE_SHOPS (F-C1)",
+            "VEGETABLE_SHOP (F-C1)",
+            "MILK_BOOTH (F-C1)",
+            "INTERNET_CENTER (F-C1)",
+            "COTTAGE_INDUSTRY (G-CI)",
+            "KIOSK (F-C1)",
+            "GUMTI (F-C1)",
+            "ATM (F-C1)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-2 (C2)",
+          "code": "COMMERCIAL-2 (C2)",
+          "subUses": [
+            "SHOPPING_CENTER (F-C2)",
+            "SHOPPING_MALL (F-SM)",
+            "COMMERCIAL_BUILDING (F-C2)",
+            "PETROL_PUMP (F-PS)",
+            "FUEL_STATION (F-PS)",
+            "GUEST_HOUSE (A-LB)",
+            "CITY_CENTER (F-C2)",
+            "RESTAURANT (F-RT)",
+            "BAKERY (F-C1)",
+            "BANK (F-C1)",
+            "LODGING_AND_BOARDING (A-LB)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-3 (C3)",
+          "code": "COMMERCIAL-3 (C3)",
+          "subUses": [
+            "WAREHOUSE (F-SWG)",
+            "GODOWN (F-SWG)",
+            "WHOLESALE_MARKET (F-C3)",
+            "TIMBER_MARKETS (F-C3)",
+            "STOCKYARDS (F-SWG)",
+            "SPECIALIZED_MARKETS (F-C3)",
+            "SLAUGHTERHOUSE (G-HI)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-1 (E1)",
+          "code": "EDUCATIONAL-1 (E1)",
+          "subUses": [
+            "PRE_PRIMARY_SCHOOL (B-E1)",
+            "PRIMARY_SCHOOL (B-E1)",
+            "MIDDLE_SCHOOL (B-E1)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-2 (E2)",
+          "code": "EDUCATIONAL-2 (E2)",
+          "subUses": [
+            "SECONDARY_SCHOOL (B-E2)",
+            "HIGHER_SECONDARY_SCHOOL (B-E2)",
+            "TRAINING_CENTER_ITI (B-E2)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-3 (E3)",
+          "code": "EDUCATIONAL-3 (E3)",
+          "subUses": [
+            "COLLEGE (B-E3)",
+            "POLYTECHNIC (B-E3)",
+            "UNIVERSITY (B-E3)",
+            "RESEARCH_INSTITUTE (B-E3)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY-1 (A1)",
+          "code": "ASSEMBLY-1 (A1)",
+          "subUses": [
+            "COMMUNITY_HALL (D-MCH)",
+            "MARRIAGE_HALL (D-MCH)",
+            "EXHIBITION_HALL (D-AS1)",
+            "AUDITORIUM (D-AS1)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY-2 (A2)",
+          "code": "ASSEMBLY-2 (A2)",
+          "subUses": [
+            "THEATER (D-AS2)",
+            "CINEMA_HALL (D-CA)",
+            "MULTIPLEX (D-M)",
+            "CLUB (D-AS2)",
+            "MUSEUM (D-AS2)",
+            "PLANETARIUM (D-AS2)",
+            "CONVENTION_CENTER (D-AS2)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH-1 (H1)",
+          "code": "HEALTH-1 (H1)",
+          "subUses": [
+            "DISPENSARY (C-H1)",
+            "CLINIC (C-H1)",
+            "MATERNITY_HOME (C-H1)",
+            "NURSING_HOME (C-H1)",
+            "PRIMARY_HEALTH_CENTER (C-H1)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH-2 (H2)",
+          "code": "HEALTH-2 (H2)",
+          "subUses": [
+            "RESEARCH_CENTER (C-H2)",
+            "HOSPITAL (C-H2)",
+            "TRAUMA_CENTER (C-H2)",
+            "SPECIALIZED_HOSPITAL (C-H2)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL-1 (I1)",
+          "code": "INDUSTRIAL-1 (I1)",
+          "subUses": [
+            "GREEN_CATEGORY_INDUSTRY (G-GI)",
+            "ORANGE_CATEGORY_INDUSTRY (G-OI)",
+            "SERVICE_INDUSTRY (G-SI)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL-2 (I2)",
+          "code": "INDUSTRIAL-2 (I2)",
+          "subUses": [
+            "JUNK_YARD (G-S)",
+            "TEXTILE_UNITS (G-TI)",
+            "ICE_FACTORY (G-GI)",
+            "STONE_CRUSHING (G-PHI)",
+            "GRAVEL_SOIL (G-PHI)",
+            "MEAT_PROCESSING_UNIT (G-PHI)",
+            "LEATHER_PROCESSING (G-PHI)",
+            "COLD_STORAGE (F-SWG)",
+            "FUEL_STORAGE (G-S)",
+            "FLAMMABLE_MATERIAL_STORAGE (I-1)",
+            "THERMAL_POWER_PLANT (G-PHI)",
+            "HYDEL_POWER_PLANT (G-PHI)",
+            "GAS_BASED_POWER_PLANT (G-PHI)",
+            "STORAGE_OF_POLLUTING_AND_HAZARDOUS_MATERIAL (I-2)",
+            "HAZARSDOUS_INDUSTRY (G-HI)",
+            "CHEMICAL_INDUSTRY (G-HI)",
+            "HOUSING_UNITS_FOR_INDUSTRIAL_WORKERS (A-AF)"
+          ]
+        },
+        {
+          "plotUse": "TRANSPORT- (TR)",
+          "code": "TRANSPORT- (TR)",
+          "subUses": [
+            "ROAD (NA)"
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "MAHASAMUND MASTER PLAN"
+      ],
+      "plotSubUseData": [
+        {
+          "plotUse": "RESIDENTIAL- (R)",
+          "code": "RESIDENTIAL- (R)",
+          "subUses": [
+            "DETACHED_DWELLING_UNITS (A-R)",
+            "SEMI_DETACHED_HOUSING_UNITS (A-R)",
+            "ROW_HOUSING (A-R)",
+            "APARTMENTS (A-AF)",
+            "HOSTELS (A-H)",
+            "DHARAMSHALAS (A-DNS)",
+            "GROUP_HOUSING (A-AF)",
+            "NIGHT_SHELTERS (A-DNS)",
+            "CRECHES (L-C)",
+            "SERVICE_APARTMENTS (A-SA)",
+            "INTEGRATED_TOWNSHIPS (A-IT)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-1 (C1)",
+          "code": "COMMERCIAL-1 (C1)",
+          "subUses": [
+            "CONVENIENCE_SHOPS (F-C1)",
+            "VEGETABLE_SHOP (F-C1)",
+            "MILK_BOOTH (F-C1)",
+            "INTERNET_CENTER (F-C1)",
+            "COTTAGE_INDUSTRY (G-CI)",
+            "KIOSK",
+            "GUMTI (F-C1)",
+            "ATM (F-C1)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-2 (C2)",
+          "code": "COMMERCIAL-2 (C2)",
+          "subUses": [
+            "SHOPPING_CENTER (F-C2)",
+            "SHOPPING_MALL (F-SM)",
+            "COMMERCIAL_BUILDING (F-C2)",
+            "PETROL_PUMP (F-PS)",
+            "FUEL_STATION (F-PS)",
+            "GUEST_HOUSE (A-LB)",
+            "CITY_CENTER (F-C2)",
+            "RESTAURANT (F-RT)",
+            "BAKERY (F-C1)",
+            "BANK (F-C1)",
+            "LODGING_AND_BOARDING (A-LB)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-3 (C3)",
+          "code": "COMMERCIAL-3 (C3)",
+          "subUses": [
+            "WAREHOUSE (F-SWG)",
+            "GODOWN (F-SWG)",
+            "WHOLESALE_MARKET (F-C3)",
+            "TIMBER_MARKETS (F-C3)",
+            "STOCKYARDS (F-SWG)",
+            "SPECIALIZED_MARKETS (F-C3)",
+            "SLAUGHTERHOUSE (G-HI)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-1 (E1)",
+          "code": "EDUCATIONAL-1 (E1)",
+          "subUses": [
+            "PRE_PRIMARY_SCHOOL (B-E1)",
+            "PRIMARY_SCHOOL (B-E1)",
+            "MIDDLE_SCHOOL (B-E1)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-2 (E2)",
+          "code": "EDUCATIONAL-2 (E2)",
+          "subUses": [
+            "SECONDARY_SCHOOL (B-E2)",
+            "HIGHER_SECONDARY_SCHOOL (B-E2)",
+            "TRAINING_CENTER_ITI (B-E2)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-3 (E3)",
+          "code": "EDUCATIONAL-3 (E3)",
+          "subUses": [
+            "COLLEGE (B-E3)",
+            "POLYTECHNIC (B-E3)",
+            "UNIVERSITY (B-E3)",
+            "RESEARCH_INSTITUTE (B-E3)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY-1 (A1)",
+          "code": "ASSEMBLY-1 (A1)",
+          "subUses": [
+            "COMMUNITY_HALL (D-MCH)",
+            "MARRIAGE_HALL (D-MCH)",
+            "EXHIBITION_HALL (D-AS1)",
+            "AUDITORIUM (D-AS1)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY-2 (A2)",
+          "code": "ASSEMBLY-2 (A2)",
+          "subUses": [
+            "THEATER (D-AS2)",
+            "CINEMA_HALL (D-CA)",
+            "MULTIPLEX (D-M)",
+            "CLUB (D-AS2)",
+            "MUSEUM (D-AS2)",
+            "PLANETARIUM (D-AS2)",
+            "CONVENTION_CENTER (D-AS2)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH-1 (H1)",
+          "code": "HEALTH-1 (H1)",
+          "subUses": [
+            "DISPENSARY (C-H1)",
+            "CLINIC (C-H1)",
+            "MATERNITY_HOME (C-H1)",
+            "NURSING_HOME (C-H1)",
+            "PRIMARY_HEALTH_CENTER (C-H1)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH-2 (H2)",
+          "code": "HEALTH-2 (H2)",
+          "subUses": [
+            "RESEARCH_CENTER (C-H2)",
+            "HOSPITAL (C-H2)",
+            "TRAUMA_CENTER (C-H2)",
+            "SPECIALIZED_HOSPITAL (C-H2)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL-1 (I1)",
+          "code": "INDUSTRIAL-1 (I1)",
+          "subUses": [
+            "GREEN_CATEGORY_INDUSTRY (G-GI)",
+            "ORANGE_CATEGORY_INDUSTRY (G-OI)",
+            "SERVICE_INDUSTRY (G-SI)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL-2 (I2)",
+          "code": "INDUSTRIAL-2 (I2)",
+          "subUses": [
+            "JUNK_YARD (G-S)",
+            "TEXTILE_UNITS (G-TI)",
+            "ICE_FACTORY (G-GI)",
+            "STONE_CRUSHING (G-PHI)",
+            "GRAVEL_AND_SOIL_PROCESSING_UNIT (G-PHI)",
+            "MEAT_PROCESSING_UNIT (G-PHI)",
+            "LEATHER_PROCESSING_UNIT (G-PHI)",
+            "COLD_STORAGE (F-SWG)",
+            "FUEL_STORAGE (G-S)",
+            "FLAMMABLE_MATERIAL_STORAGE (I-1)",
+            "THERMAL_POWER_PLANT (G-PHI)",
+            "HYDEL_POWER_PLANT (G-PHI)",
+            "GAS_BASED_POWER_PLANT (G-PHI)",
+            "STORAGE_OF_POLLUTING_AND_HAZARDOUS_MATERIAL (I-2)",
+            "HAZARSDOUS_INDUSTRY (G-HI)",
+            "CHEMICAL_INDUSTRY (G-HI)",
+            "HOUSING_UNITS_FOR_INDUSTRIAL_WORKERS (A-AF)"
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "DHAMTARI MASTER PLAN AREA"
+      ],
+      "plotSubUseData": [
+        {
+          "plotUse": "RESIDENTIAL- (R)",
+          "code": "RESIDENTIAL- (R)",
+          "subUses": [
+            "DETACHED_DWELLING_UNITS (A-R)",
+            "SEMI_DETACHED_HOUSING_UNITS (A-R)",
+            "ROW_HOUSING (A-R)",
+            "APARTMENTS (A-AF)",
+            "HOSTELS (A-H)",
+            "DHARAMSHALAS (A-DNS)",
+            "GROUP_HOUSING (A-AF)",
+            "NIGHT_SHELTERS (A-DNS)",
+            "CRECHES (L-C)",
+            "SERVICE_APARTMENTS (A-SA)",
+            "INTEGRATED_TOWNSHIPS (A-IT)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-1 (C1)",
+          "code": "COMMERCIAL-1 (C1)",
+          "subUses": [
+            "CONVENIENCE_SHOPS (F-C1)",
+            "RESTAURANT (F-RT)",
+            "VEGETABLE_SHOP (F-C1)",
+            "MILK_BOOTH (F-C1)",
+            "BAKERY (F-C1)",
+            "INTERNET_CENTER (F-C1)",
+            "COTTAGE_INDUSTRY (G-CI)",
+            "BANK (F-C1)",
+            "GUMTI (F-C1)",
+            "LODGING_AND_BOARDING (A-LB)",
+            "ATM (F-C1)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-2 (C2)",
+          "code": "COMMERCIAL-2 (C2)",
+          "subUses": [
+            "SHOPPING_CENTER (F-C2)",
+            "SHOPPING_MALL (F-SM)",
+            "OPEN_MALL (F-OM)",
+            "COMMERCIAL_BUILDING (F-C2)",
+            "PETROL_PUMPS (F-PS)",
+            "FUEL_STATIONS (F-PS)",
+            "GUEST_HOUSES (A-LB)",
+            "CITY_CENTER (F-C2)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-3 (C3)",
+          "code": "COMMERCIAL-3 (C3)",
+          "subUses": [
+            "WAREHOUSE (F-SWG)",
+            "GODOWN (F-SWG, G-W)",
+            "WHOLESALE_MARKET (F-C3)",
+            "WHOLSESALE_MANDIS (F-C3)",
+            "TIMBER_MARKETS (F-C3)",
+            "STOCKYARDS (F-SWG)",
+            "SPECIALIZED_MARKETS (F-C3)",
+            "SLAUGHTERHOUSE (G-HI)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-1 (E1)",
+          "code": "EDUCATIONAL-1 (E1)",
+          "subUses": [
+            "PRE_PRIMARY_SCHOOL (B-E1)",
+            "PRIMARY_SCHOOL (B-E1)",
+            "MIDDLE_SCHOOL (B-E1)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-2 (E2)",
+          "code": "EDUCATIONAL-2 (E2)",
+          "subUses": [
+            "SECONDARY_SCHOOL (B-E2)",
+            "HIGHER_SECONDARY_SCHOOL (B-E2)",
+            "TRAINING_CENTER_ITI (B-E2)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-3 (E3)",
+          "code": "EDUCATIONAL-3 (E3)",
+          "subUses": [
+            "COLLEGE (B-E3)",
+            "POLYTECHNIC (B-E3)",
+            "UNIVERSITY (B-E3)",
+            "RESEARCH_INSTITUTE (B-E3)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY-1 (A1)",
+          "code": "ASSEMBLY-1 (A1)",
+          "subUses": [
+            "COMMUNITY_HALL (D-MCH)",
+            "MARRIAGE_HALL (D-MCH)",
+            "EXHIBITION_HALL (D-AS1)",
+            "AUDITORIUM (D-AS1)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY-2 (A2)",
+          "code": "ASSEMBLY-2 (A2)",
+          "subUses": [
+            "THEATER (D-AS2)",
+            "CINEMA_HALL (D-CA)",
+            "MULTIPLEX (D-M)",
+            "CLUB (D-AS2)",
+            "MUSEUM (D-AS2)",
+            "PLANETARIUM (D-AS2)",
+            "CONVENTION_CENTER (D-AS2)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH-1 (H1)",
+          "code": "HEALTH-1 (H1)",
+          "subUses": [
+            "DISPENSARY (C-H1)",
+            "CLINIC (C-H1)",
+            "MATERNITY_HOME (C-H1)",
+            "NURSING_HOME (C-H1)",
+            "PRIMARY_HEALTH_CENTER (C-H1)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH-2 (H2)",
+          "code": "HEALTH-2 (H2)",
+          "subUses": [
+            "RESEARCH_CENTER (C-H2)",
+            "HOSPITAL (C-H2)",
+            "TRAUMA_CENTER (C-H2)",
+            "SPECIALIZED_HOSPITAL (C-H2)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL-1 (I1)",
+          "code": "INDUSTRIAL-1 (I1)",
+          "subUses": [
+            "GREEN_CATEGORY_INDUSTRY (G-GI)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL-2 (I2)",
+          "code": "INDUSTRIAL-2 (I2)",
+          "subUses": [
+            "RED_CATEGORY_INDUSTRY (G-OI)",
+            "JUNK_YARD (G-S)",
+            "TEXTILE_UNITS (G-TI)",
+            "ICE_FACTORY (G-GI)",
+            "STONE_CRUSHING (G-PHI)",
+            "MEAT_PROCESSING (G-PHI)",
+            "LEATHER_PROCESSING (G-PHI)",
+            "COLD_STORAGE (F-SWG, G-S)",
+            "FUEL_STORAGE (G-S)",
+            "THERMAL_POWER_PLANT (G-PHI)",
+            "HAZARSDOUS_INDUSTRY (G-HI)",
+            "CHEMICAL_INDUSTRY (G-HI)",
+            "HOUSING_UNITS_FOR_INDUSTRIAL_WORKERS (A-AF)"
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "RAIPUR MASTER PLAN"
+      ],
+      "plotSubUseData": [
+        {
+          "plotUse": "RESIDENTIAL- (R)",
+          "code": "RESIDENTIAL- (R)",
+          "subUses": [
+            "DETACHED_DWELLING_UNITS (A-R)",
+            "SEMI_DETACHED_HOUSING_UNITS (A-R)",
+            "ROW_HOUSING (A-R)",
+            "APARTMENTS (A-AF)",
+            "HOSTELS (A-H)",
+            "DHARAMSHALAS (A-DNS)",
+            "GROUP_HOUSING (A-AF)",
+            "NIGHT_SHELTERS (A-DNS)",
+            "CRECHES (L-C)",
+            "SERVICE_APARTMENTS (A-SA)",
+            "INTEGRATED_TOWNSHIPS (A-IT)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-1 (C1)",
+          "code": "COMMERCIAL-1 (C1)",
+          "subUses": [
+            "CONVENIENCE_SHOPS (F-C1)",
+            "RESTAURANT (F-RT)",
+            "VEGETABLE_SHOP (F-C1)",
+            "MILK_BOOTH (F-C1)",
+            "BAKERY (F-C1)",
+            "INTERNET_CENTER (F-C1)",
+            "COTTAGE_INDUSTRY (G-CI)",
+            "BANK (F-C1)",
+            "GUMTI (F-C1)",
+            "LODGING_AND_BOARDING (A-LB)",
+            "ATM (F-C1)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-2 (C2)",
+          "code": "COMMERCIAL-2 (C2)",
+          "subUses": [
+            "SHOPPING_CENTER (F-C2)",
+            "SHOPPING_MALL (F-SM)",
+            "OPEN_MALL (F-OM)",
+            "COMMERCIAL_BUILDING (F-C2)",
+            "PETROL_PUMPS (F-PS)",
+            "FUEL_STATIONS (F-PS)",
+            "GUEST_HOUSES (A-LB)",
+            "CITY_CENTER (F-C2)",
+            "multiplexes (D-M)and miniplexes (NA)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-3 (C3)",
+          "code": "COMMERCIAL-3 (C3)",
+          "subUses": [
+            "WAREHOUSE (F-SWG)",
+            "GODOWN (F-SWG, G-W)",
+            "WHOLESALE_MARKET (F-C3)",
+            "WHOLSESALE_MANDIS (F-C3)",
+            "TIMBER_MARKETS (F-C3)",
+            "STOCKYARDS (F-SWG)",
+            "SPECIALIZED_MARKETS (F-C3)",
+            "SLAUGHTERHOUSE (G-HI)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-1 (E1)",
+          "code": "EDUCATIONAL-1 (E1)",
+          "subUses": [
+            "PRE_PRIMARY_SCHOOL (B-E1)",
+            "PRIMARY_SCHOOL (B-E1)",
+            "MIDDLE_SCHOOL (B-E1)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-2 (E2)",
+          "code": "EDUCATIONAL-2 (E2)",
+          "subUses": [
+            "SECONDARY_SCHOOL (B-E2)",
+            "HIGHER_SECONDARY_SCHOOL (B-E2)",
+            "TRAINING_CENTER_ITI (B-E2)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-3 (E3)",
+          "code": "EDUCATIONAL-3 (E3)",
+          "subUses": [
+            "COLLEGE (B-E3)",
+            "POLYTECHNIC (B-E3)",
+            "UNIVERSITY (B-E3)",
+            "RESEARCH_INSTITUTE (B-E3)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY-1 (A1)",
+          "code": "ASSEMBLY-1 (A1)",
+          "subUses": [
+            "COMMUNITY_HALL (D-MCH)",
+            "MARRIAGE_HALL (D-MCH)",
+            "EXHIBITION_HALL (D-AS1)",
+            "AUDITORIUM (D-AS1)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY-2 (A2)",
+          "code": "ASSEMBLY-2 (A2)",
+          "subUses": [
+            "THEATER (D-AS2)",
+            "CINEMA_HALL (D-CA)",
+            "MULTIPLEX (D-M)",
+            "CLUB (D-AS2)",
+            "MUSEUM (D-AS2)",
+            "PLANETARIUM (D-AS2)",
+            "CONVENTION_CENTER (D-AS2)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH-1 (H1)",
+          "code": "HEALTH-1 (H1)",
+          "subUses": [
+            "DISPENSARY (C-H1)",
+            "CLINIC (C-H1)",
+            "MATERNITY_HOME (C-H1)",
+            "NURSING_HOME (C-H1)",
+            "PRIMARY_HEALTH_CENTER (C-H1)",
+            "pathology labs (C-H1)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH-2 (H2)",
+          "code": "HEALTH-2 (H2)",
+          "subUses": [
+            "RESEARCH_CENTER (C-H2)",
+            "HOSPITAL (C-H2)",
+            "TRAUMA_CENTER (C-H2)",
+            "SPECIALIZED_HOSPITAL (C-H2)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL-1 (I1)",
+          "code": "INDUSTRIAL-1 (I1)",
+          "subUses": [
+            "radiology centers (NA)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL-2 (I2)",
+          "code": "INDUSTRIAL-2 (I2)",
+          "subUses": [
+            "GREEN_CATEGORY_INDUSTRY (G-GI)",
+            "RED_CATEGORY_INDUSTRY (G-OI)",
+            "JUNK_YARD (G-S)",
+            "TEXTILE_UNITS (G-TI)",
+            "ICE_FACTORY (G-GI)",
+            "STONE_CRUSHING (G-PHI)",
+            "MEAT_PROCESSING (G-PHI)",
+            "LEATHER_PROCESSING (G-PHI)",
+            "COLD_STORAGE (F-SWG, G-S)",
+            "FUEL_STORAGE (G-S)",
+            "THERMAL_POWER_PLANT (G-PHI)",
+            "HAZARSDOUS_INDUSTRY (G-HI)"
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "PATAN MASTER PLAN",
+        "BEMETARA MASTER PLAN",
+        "KHAIRAGARH MASTER PLAN",
+        "BALRAMPUR MASTER PLAN",
+        "AHIWARA MASTER PLAN",
+        "PITHORA MASTER PLAN",
+        "NARAYANPUR MASTER PLAN",
+        "KURUD MASTER PLAN",
+        "SUKMA MASTER PLAN",
+        "KASDOL MASTER PLAN",
+        "SARAIPALI MASTER PLAN",
+        "BIJAPUR MASTER PLAN",
+        "BAGBAHARA MASTER PLAN",
+        "KHARSIA MASTER PLAN",
+        "THANKHAMHARIA MASTER PLAN",
+        "BHANUPRATAPPUR MASTER PLAN",
+        "ARANG MASTER PLAN",
+        "ABHANPUR MASTER PLAN",
+        "MUNGELI MASTER PLAN",
+        "SARANGARH MASTER PLAN"
+      ],
+      "plotSubUseData": [
+        {
+          "plotUse": "RESIDENTIAL- (R)",
+          "code": "RESIDENTIAL- (R)",
+          "subUses": [
+            "DETACHED_DWELLING_UNITS (A-R)",
+            "SEMI_DETACHED_HOUSING_UNITS (A-R)",
+            "ROW_HOUSING (A-R)",
+            "APARTMENTS (A-AF)",
+            "HOSTELS (A-H)",
+            "DHARAMSHALAS (A-DNS)",
+            "GROUP_HOUSING (A-AF)",
+            "NIGHT_SHELTERS (A-DNS)",
+            "CRECHES (L-C)",
+            "SERVICE_APARTMENTS (A-SA)",
+            "INTEGRATED_TOWNSHIPS (A-IT)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-1 (C1)",
+          "code": "COMMERCIAL-1 (C1)",
+          "subUses": [
+            "CONVENIENCE_SHOPS (F-C1)",
+            "VEGETABLE_SHOP (F-C1)",
+            "MILK_BOOTH (F-C1)",
+            "INTERNET_CENTER (F-C1)",
+            "COTTAGE_INDUSTRY (G-CI)",
+            "KIOSK (F-C1)",
+            "ATM (F-C1)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-2 (C2)",
+          "code": "COMMERCIAL-2 (C2)",
+          "subUses": [
+            "SHOPPING_CENTER (F-C2)",
+            "SHOPPING_MALL (F-SM)",
+            "COMMERCIAL_BUILDING (F-C2)",
+            "PETROL_PUMPS (F-PS)",
+            "FUEL_STATIONS (F-PS)",
+            "GUEST_HOUSES (A-LB)",
+            "CITY_CENTER (F-C2)",
+            "RESTAURANT (F-RT)",
+            "BAKERY (F-C1)",
+            "BANK (F-C1)",
+            "LODGING_AND_BOARDING (A-LB)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL-3 (C3)",
+          "code": "COMMERCIAL-3 (C3)",
+          "subUses": [
+            "WAREHOUSE (F-SWG)",
+            "GODOWN (F-SWG, G-W)",
+            "WHOLESALE_MARKET (F-C3)",
+            "TIMBER_MARKETS (F-C3)",
+            "STOCKYARDS (F-SWG)",
+            "SPECIALIZED_MARKETS (F-C3)",
+            "SLAUGHTERHOUSE (G-HI)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-1 (E1)",
+          "code": "EDUCATIONAL-1 (E1)",
+          "subUses": [
+            "PRE_PRIMARY_SCHOOL (B-E1)",
+            "PRIMARY_SCHOOL (B-E1)",
+            "MIDDLE_SCHOOL (B-E1)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-2 (E2)",
+          "code": "EDUCATIONAL-2 (E2)",
+          "subUses": [
+            "SECONDARY_SCHOOL (B-E2)",
+            "HIGHER_SECONDARY_SCHOOL (B-E2)",
+            "TRAINING_CENTER_ITI (B-E2)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL-3 (E3)",
+          "code": "EDUCATIONAL-3 (E3)",
+          "subUses": [
+            "COLLEGE (B-E3)",
+            "POLYTECHNIC (B-E3)",
+            "UNIVERSITY (B-E3)",
+            "RESEARCH_INSTITUTE (B-E3)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY-1 (A1)",
+          "code": "ASSEMBLY-1 (A1)",
+          "subUses": [
+            "COMMUNITY_HALL (D-MCH)",
+            "MARRIAGE_HALL (D-MCH)",
+            "EXHIBITION_HALL (D-AS1)",
+            "AUDITORIUM (D-AS1)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY-2 (A2)",
+          "code": "ASSEMBLY-2 (A2)",
+          "subUses": [
+            "THEATER (D-AS2)",
+            "CINEMA_HALL (D-CA)",
+            "MULTIPLEX (D-M)",
+            "CLUB (D-AS2)",
+            "MUSEUM (D-AS2)",
+            "PLANETARIUM (D-AS2)",
+            "CONVENTION_CENTER (D-AS2)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH-1 (H1)",
+          "code": "HEALTH-1 (H1)",
+          "subUses": [
+            "DISPENSARY (C-H1)",
+            "CLINIC (C-H1)",
+            "MATERNITY_HOME (C-H1)",
+            "NURSING_HOME (C-H1)",
+            "PRIMARY_HEALTH_CENTER (C-H1)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH-2 (H2)",
+          "code": "HEALTH-2 (H2)",
+          "subUses": [
+            "RESEARCH_CENTER (C-H2)",
+            "HOSPITAL (C-H2)",
+            "TRAUMA_CENTER (C-H2)",
+            "SPECIALIZED_HOSPITAL (C-H2)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL-1 (I1)",
+          "code": "INDUSTRIAL-1 (I1)",
+          "subUses": [
+            "AUTO_REPAIR_WORKSHOP (F-SE)",
+            "GREEN_CATEGORY_INDUSTRY (G-GI)",
+            "ORANGE_CATEGORY_INDUSTRY (G-OI)",
+            "SERVICE_INDUSTRY (G-SI)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL-2 (I2)",
+          "code": "INDUSTRIAL-2 (I2)",
+          "subUses": [
+            "JUNK_YARD (G-S)",
+            "TEXTILE_UNITS (G-TI)",
+            "ICE_FACTORY (G-GI)",
+            "STONE_CRUSHING (G-PHI)",
+            "MEAT_PROCESSING (G-PHI)",
+            "LEATHER_PROCESSING (G-PHI)",
+            "COLD_STORAGE (F-SWG, G-S)",
+            "FUEL_STORAGE (G-S)",
+            "THERMAL_POWER_PLANT (G-PHI)",
+            "HAZARSDOUS_INDUSTRY (G-HI)"
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "ARPA MASTER PLAN"
+      ],
+      "plotSubUseData": [
+        {
+          "plotUse": "COMMERCIAL- (C)",
+          "code": "COMMERCIAL- (C)",
+          "subUses": [
+            "RETAIL_SHOPS (F-C1)",
+            "BANK (F-C1)",
+            "COMMERCIAL_OFFICES (F-C2)",
+            "MALLS (F-SM)",
+            "PETROL_PUMP (F-PS)",
+            "RESTAURANT (F-RT)",
+            "WAREHOUSE (F-SWG)",
+            "WHOLESALE_SHOPS (F-C3)",
+            "GAS_REFILLING_STATION (NA)",
+            "LPG_REFILLING_STATION (NA)",
+            "PROFESSIONAL_OFFICES (NA)",
+            "PROFESSIONAL_STUDIOS (NA)",
+            "SHOWROOM (NA)",
+            "STORAGE_FOR_NON_PERISHABLE/NON_FLAMMABLE_GOODS (F-SWG, G-W)",
+            "WHOLESALE_TRADE_ESTABLISHMENTS (F-C3)"
+          ]
+        },
+        {
+          "plotUse": "PUBLIC AMENITIES- (PA)",
+          "code": "PUBLIC AMENITIES- (PA)",
+          "subUses": [
+            "ELECTRIC_SUB_STATIONS (NA)",
+            "FIRE_STATION (L-GO)",
+            "OXIDATION_PONDS (H-A2I)",
+            "PUBLIC_UTILITIES (NA)",
+            "SEWAGE_GROUND (H-A2I)",
+            "SOLID_WASTE_DECOMPOSITION_PLANTS (NA)",
+            "SOLID_WASTE_DISPOSAL_PLANTS (NA)",
+            "TRENCHING_GROUND (H-A2I)",
+            "TRUNK_LINE_CORRIDORS (NA)",
+            "CREMATORIUM (NA)",
+            "CREMATORIUMS (NA)",
+            "PUMP_HOUSES (NA)"
+          ]
+        },
+        {
+          "plotUse": "PUBLIC INSTITUTIONS- (IT)",
+          "code": "PUBLIC INSTITUTIONS- (IT)",
+          "subUses": [
+            "RADIO_STATIONS (C-I)",
+            "TV_STATIONS (C-I)",
+            "GOVERNMENT_OFFICE (C-I)",
+            "LIBRARY (C-I)",
+            "SEMI_GOVT_OFFICE (C-I)",
+            "SOCIAL_INSTITUTIONS (NA)",
+            "TRANSMISSION_TOWERS (C-I)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL- (R)",
+          "code": "RESIDENTIAL- (R)",
+          "subUses": [
+            "DAY_CARE (L-C)",
+            "HOSTEL (A-H)",
+            "OLD_AGE_HOMES (NA)",
+            "ORPHANAGES (NA)",
+            "RESIDENTIAL_FLATS (A-AF)",
+            "RESIDENTIAL_HOUSES (A-R)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY- (A)",
+          "code": "ASSEMBLY- (A)",
+          "subUses": [
+            "ART_GALLERY (D-AS2)",
+            "AUDITORIUM (D-AS1)",
+            "COMMUNITY_HALL (D-MCH)",
+            "CONVENTION_CENTERS (D-AS2)",
+            "CULTURAL_HALL (D-MCH)",
+            "CULTURAL_INSTITUTIONS (D-MCH)",
+            "EXHIBITION_GALLERY (D-AS2)",
+            "CINEMA (D-CA)",
+            "MULTIPLEX (D-M)",
+            "MUSEUM (D-AS2)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL- (E)",
+          "code": "EDUCATIONAL- (E)",
+          "subUses": [
+            "EDUCATIONAL_BUILDING (B-E1)",
+            "EDUCATIONAL_INSTITUTIONS (B-E1)",
+            "SCHOOL (B-E1)",
+            "COLLEGES (B-E3)",
+            "UNIVERSITIES (B-E3)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH- (H)",
+          "code": "HEALTH- (H)",
+          "subUses": [
+            "CLINIC (C-H1)",
+            "HEALTH_CENTER (C-H1)",
+            "HEALTH_INSTITUTIONS (C-H1)",
+            "NURSING_HOME (C-H1)",
+            "HOSPITAL (C-H2)"
+          ]
+        },
+        {
+          "plotUse": "HOSPITALITY (HP)",
+          "code": "HOSPITALITY (HP)",
+          "subUses": [
+            "GUEST_HOUSE (A-LB)",
+            "HOTEL (I-H)",
+            "MOTEL (I-M)"
+          ]
+        },
+        {
+          "plotUse": "PARKS- (P)",
+          "code": "PARKS- (P)",
+          "subUses": [
+            "GARDEN (NA)",
+            "PARK (NA)"
+          ]
+        },
+        {
+          "plotUse": "RELIGIOUS AND CULTURAL- (R&C)",
+          "code": "RELIGIOUS AND CULTURAL- (R&C)",
+          "subUses": [
+            "RELIGIOUS_BUILDING (J-J)",
+            "RELIGIOUS_PLACE (J-J)"
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "CHAMPA MASTER PLAN"
+      ],
+      "plotSubUseData": [
+        {
+          "plotUse": "COMMERCIAL- (C)",
+          "code": "COMMERCIAL- (C)",
+          "subUses": [
+            "CONVENIENCE_SHOP (F-C1)",
+            "LOCAL_SHOP (F-C1)",
+            "RETAIL_SHOPS (F-C1)",
+            "SERVICES_&_AMENITIES (G-SI)",
+            "WEEKLY_MARKET (F-C3)",
+            "COMMERCIAL_OFFICES (F-C2)",
+            "PETROL_PUMP (F-PS)",
+            "GENRAL_MARKETS (F-C3)",
+            "WAREHOUSE (F-SWG)",
+            "WHOLESALE_TRADE (F-C3)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL- (I)",
+          "code": "INDUSTRIAL- (I)",
+          "subUses": [
+            "AGRO_BASED_INDUSTRIES (NA)",
+            "AYURVEDIC_MEDICINE_MANUFACTURING (NA)",
+            "CAN_MANUFACTURING (G-GI)",
+            "MEDIUM_INDUSTRIES (NA)",
+            "OIL_MILLS (NA)",
+            "PULSE_MILLS (G-GI)",
+            "SERVICE_INDUSTRIES (G-SI)",
+            "BREWERIES (G-OI)",
+            "COLD_STORAGE (F-SWG, G-S)",
+            "FOREST_BASED_INDUSTRIES (NA)",
+            "GENERAL_HEAVY_INDUSTRIES (G-OI)",
+            "HAZARDOUS_ADJACENT_INDUSTRIES (G-HI)",
+            "MILK_BOTTLING_PLANTS (H-A1C)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY- (A)",
+          "code": "ASSEMBLY- (A)",
+          "subUses": [
+            "ART_GALLERY (D-AS2)",
+            "AUDITORIUM (D-AS1)",
+            "COMMUNITY_HALL (D-MCH)",
+            "CULTURAL_HALL (D-MCH)",
+            "CULTURAL_INSTITUTIONS (D-MCH)",
+            "EXHIBITION_GALLERY (D-AS2)",
+            "LECTURE_HALLS (D-AS1)",
+            "CLUB (D-AS2)",
+            "MUSEUM (D-AS2)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL- (E)",
+          "code": "EDUCATIONAL- (E)",
+          "subUses": [
+            "EDUCATIONAL_BUILDING (B-E1)",
+            "SCHOOL (B-E1)",
+            "TECHNICAL_INSTITUTES (B-E2)",
+            "COLLEGES (B-E3)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH- (H)",
+          "code": "HEALTH- (H)",
+          "subUses": [
+            "DISPENSARIES (C-H1)",
+            "HEALTH_CENTER (C-H1)",
+            "LABORATORY (C-H2)",
+            "MEDICAL_LABORATORY (C-H2)",
+            "NURSING_HOME (C-H1)",
+            "HOSPITAL (C-H2)"
+          ]
+        },
+        {
+          "plotUse": "PARKS- (P)",
+          "code": "PARKS- (P)",
+          "subUses": [
+            "GARDEN (NA)",
+            "PARK (NA)"
+          ]
+        },
+        {
+          "plotUse": "PUBLIC INSTITUTIONS- (IT)",
+          "code": "PUBLIC INSTITUTIONS- (IT)",
+          "subUses": [
+            "GOVERNMENT_OFFICE (C-I)",
+            "LIBRARY (C-I)",
+            "POLICE_STATION (C-I)",
+            "SEMI_GOVT_OFFICE (C-I)",
+            "SOCIAL_INSTITUTIONS (NA)"
+          ]
+        },
+        {
+          "plotUse": "RELIGIOUS AND CULTURAL- (R&C)",
+          "code": "RELIGIOUS AND CULTURAL- (R&C)",
+          "subUses": [
+            "RELIGIOUS_INSTITUTIONS (J-J)"
+          ]
+        },
+        {
+          "plotUse": "SPORT & LEISURE- (SL)",
+          "code": "SPORT & LEISURE- (SL)",
+          "subUses": [
+            "PLAYGROUND (S-SAS)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL- (R)",
+          "code": "RESIDENTIAL- (R)",
+          "subUses": [
+            "CRECHE (L-C)",
+            "DHARMSHALA (A-DNS)",
+            "HOSTEL (A-H)",
+            "RESIDENTIAL_DWELLINGS (A-R)",
+            "SHELTER_HOMES (A-DNS)"
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "DONGARGARH MASTER PLAN"
+      ],
+      "plotSubUseData": [
+        {
+          "plotUse": "COMMERCIAL- (C)",
+          "code": "COMMERCIAL- (C)",
+          "subUses": [
+            "CONVENIENCE_SHOP (F-C1)",
+            "LOCAL_SHOP (F-C1)",
+            "RETAIL_SHOPS (F-C1)",
+            "WEEKLY_MARKET (F-C3)",
+            "COMMERCIAL_OFFICES (F-C2)",
+            "PETROL_PUMP (F-PS)",
+            "SHOWROOM (NA)",
+            "FORWARDING_AGENCY (NA)",
+            "GENRALMARKET (F-C3)",
+            "WAREHOUSE (F-SWG)",
+            "WHOLESALE_TRADE (F-C3)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL- (I)",
+          "code": "INDUSTRIAL- (I)",
+          "subUses": [
+            "AGRO_BASED_INDUSTRIES (NA)",
+            "AYURVEDIC_MEDICINE_MANUFACTURING (NA)",
+            "DAL_MILLS (NA)",
+            "FOOD_CANNING (G-GI)",
+            "GENERAL_INDUSTRIES (NA)",
+            "LIGHT_INDUSTRIES (G-GI)",
+            "MEDIUM_INDUSTRIES (NA)",
+            "OIL_MILLS (NA)",
+            "POLLUTION_FREE_LIGHT_INDUSTRIES (G-GI)",
+            "PRESS_COMPLEX (NA)",
+            "SERVICE_INDUSTRIES (G-SI)",
+            "COLD_STORAGE (F-SWG, G-S)",
+            "FOREST_BASED_INDUSTRIES (NA)",
+            "LIQUOR_MANUFACTURING (NA)",
+            "MILK_CANNING (H-A1C)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY- (A)",
+          "code": "ASSEMBLY- (A)",
+          "subUses": [
+            "ART_GALLERIES (D-AS2)",
+            "ART_GALLERY (D-AS2)",
+            "AUDITORIUM (D-AS1)",
+            "COMMUNITY_HALL (D-MCH)",
+            "CULTURAL_HALL (D-MCH)",
+            "CULTURAL_INSTITUTIONS (D-MCH)",
+            "EXHIBITION_GALLERY (D-AS2)",
+            "CLUB (D-AS2)",
+            "MUSEUM (D-AS2)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL- (E)",
+          "code": "EDUCATIONAL- (E)",
+          "subUses": [
+            "EDUCATIONAL_INSTITUTIONS (B-E1)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH- (H)",
+          "code": "HEALTH- (H)",
+          "subUses": [
+            "DISPENSARIES (C-H1)",
+            "HEALTH_CENTER (C-H1)",
+            "NURSING_HOME (C-H1)",
+            "HOSPITAL (C-H2)",
+            "RESEARCH_CENTER (C-H2)"
+          ]
+        },
+        {
+          "plotUse": "PUBLIC INSTITUTIONS- (IT)",
+          "code": "PUBLIC INSTITUTIONS- (IT)",
+          "subUses": [
+            "GOVERNMENT_OFFICE (C-I)",
+            "LIBRARY (C-I)",
+            "POLICE_STATION (C-I)",
+            "SEMI_GOVT_OFFICE (C-I)",
+            "SOCIAL_INSTITUTIONS (NA)"
+          ]
+        },
+        {
+          "plotUse": "RELIGIOUS AND CULTURAL- (R&C)",
+          "code": "RELIGIOUS AND CULTURAL- (R&C)",
+          "subUses": [
+            "RELIGIOUS_INSTITUTIONS (J-J)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL- (R)",
+          "code": "RESIDENTIAL- (R)",
+          "subUses": [
+            "CRECHE (L-C)",
+            "DHARMSHALA (A-DNS)",
+            "HOSTEL (A-H)",
+            "RESIDENTIAL_DWELLINGS (A-R)",
+            "SHELTER_HOMES (A-DNS)"
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "JAGDALPUR MASTER PLAN"
+      ],
+      "plotSubUseData": [
+        {
+          "plotUse": "COMMERCIAL- (C)",
+          "code": "COMMERCIAL- (C)",
+          "subUses": [
+            "CONVENIENCE_SHOP (F-C1)",
+            "LOCAL_SHOP (F-C1)",
+            "RETAIL_SHOPS (F-C1)",
+            "COMMERCIAL_ACTIVITIES (F-C2)",
+            "COMMERCIAL_OFFICES (F-C2)",
+            "COMMERCIAL_SHOPPING_COMPLEX (F-C2)",
+            "FINANCIAL_INSTITUTION (F-C1)",
+            "GAS_REFILLING_STATION (NA)",
+            "LPG_REFILLING_STATION (NA)",
+            "NEIGHBOURHOOD_SHOPPING_CENTRE (F-C2)",
+            "RESTAURANT (F-RT)",
+            "SHOWROOM (NA)",
+            "WHOLESALE_COMMERCIAL_ESTABLISHMENT   (F-C3)",
+            "COAL_DEPOT (F-SWG)",
+            "FORWARDING_AGENCY (NA)",
+            "WAREHOUSE (F-SWG)",
+            "WHOLESALE_TRADE_CENTRE (F-C3)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL- (I)",
+          "code": "INDUSTRIAL- (I)",
+          "subUses": [
+            "LIGHT_INDUSTRIES (G-GI)",
+            "MEDIUM_INDUSTRIES (G-OI)",
+            "COLD_STORAGE (F-SWG, G-S)",
+            "HEAVY_INDUSTRIES (G-OI)",
+            "ICE_FACTORY (G-GI)",
+            "LPG_BOTTLING_PLANT (G-S)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY- (A)",
+          "code": "ASSEMBLY- (A)",
+          "subUses": [
+            "ART_GALLERY (D-AS2)",
+            "AUDITORIUM (D-AS1)",
+            "COMMUNITY_HALL (D-MCH)",
+            "CULTURAL_HALL (D-MCH)",
+            "CULTURAL_PROMOTION_CENTRE (D-MCH)",
+            "EXHIBITION_GALLERY (D-AS2)",
+            "MARRIAGE_HALL (D-MCH)",
+            "TOWN_HALL (D-MCH)",
+            "MUSEUM (D-AS2)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL- (E)",
+          "code": "EDUCATIONAL- (E)",
+          "subUses": [
+            "EDUCATIONAL_BUILDING (B-E1)",
+            "EDUCATIONAL_INSTITUTIONS (B-E1)",
+            "SCHOOL (B-E1)",
+            "TECHNICAL_INSTITUTE (B-E2)",
+            "COLLEGE (B-E3)",
+            "SPECIALIZED_EDUCATIONAL_INSTITUTES   (B-E3)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH- (H)",
+          "code": "HEALTH- (H)",
+          "subUses": [
+            "CLINIC (C-H1)",
+            "COMMUNITY_HEALTH_CENTRE (C-H1)",
+            "HEALTH_CENTER (C-H1)",
+            "LABORATORY (C-H2)",
+            "NURSING_HOME (C-H1)",
+            "HOSPITAL (C-H2)",
+            "RESEARCH_AND_DEVELOPMENT_CENTRE (C-H2)"
+          ]
+        },
+        {
+          "plotUse": "PARKS- (P)",
+          "code": "PARKS- (P)",
+          "subUses": [
+            "COMMUNITY_BUILDING (D-MCH)",
+            "PLANT_NURSERY (NA)"
+          ]
+        },
+        {
+          "plotUse": "PUBLIC AMENITIES- (PA)",
+          "code": "PUBLIC AMENITIES- (PA)",
+          "subUses": [
+            "FIRE_STATION (L-GO)",
+            "PUBLIC_SECTOR_UNDERTAKINGS (C-I)",
+            "PUBLIC_UTILITIES (NA)",
+            "TECHNICAL_INSTITUTIONS (B-E2)"
+          ]
+        },
+        {
+          "plotUse": "PUBLIC INSTITUTIONS- (IT)",
+          "code": "PUBLIC INSTITUTIONS- (IT)",
+          "subUses": [
+            "COMMUNITY_WELFARE_CENTRE (D-MCH)",
+            "GOVERNMENT_OFFICE (C-I)",
+            "LIBRARY (C-I)",
+            "POLICE_HEADQUARTERS (C-I)",
+            "POLICE_STATION (C-I)",
+            "POST_OFFICE (C-I)",
+            "SEMI_GOVT_OFFICE (C-I)",
+            "SOCIAL_WELFARE_CENTRE (D-MCH)",
+            "TELEGRAPH_OFFICE (C-I)"
+          ]
+        },
+        {
+          "plotUse": "RELIGIOUS AND CULTURAL- (R&C)",
+          "code": "RELIGIOUS AND CULTURAL- (R&C)",
+          "subUses": [
+            "RELIGIOUS_BUILDING (J-J)",
+            "RELIGIOUS_PLACE (J-J)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL- (R)",
+          "code": "RESIDENTIAL- (R)",
+          "subUses": [
+            "CRÈCHE (L-C)",
+            "DHARMSHALA (A-DNS)",
+            "ELECTRICAL_SUBSTATION (NA)",
+            "FOSTER_HOME (A-DNS)",
+            "GROUP_HOUSING (A-AF)",
+            "HOSTEL (A-H)",
+            "LIVE_WORK_UNITS (A-R)",
+            "MACHINERY_FABRICATION_UNIT (G-GI)",
+            "NIGHT_SHELTER (A-DNS)",
+            "RESIDENTIAL_DWELLINGS (A-R)",
+            "SHELTER_HOME (A-DNS)"
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "JANJGIR MASTER PLAN"
+      ],
+      "plotSubUseData": [
+        {
+          "plotUse": "COMMERCIAL- (C)",
+          "code": "COMMERCIAL- (C)",
+          "subUses": [
+            "CONVENIENCE_SHOP (F-C1)",
+            "LOCAL_SHOP (F-C1)",
+            "RETAIL_SHOPS (F-C1)",
+            "SERVICES_&_AMENITIES (G-SI)",
+            "WEEKLY_MARKET (F-C3)",
+            "COMMERCIAL_OFFICES (F-C2)",
+            "PETROL_PUMP (F-PS)",
+            "GENRAL_MARKETS (F-C3)",
+            "WAREHOUSE (F-SWG)",
+            "WHOLESALE_TRADE (F-C3)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL- (I)",
+          "code": "INDUSTRIAL- (I)",
+          "subUses": [
+            "AGRO_BASED_INDUSTRIES (NA)",
+            "AYURVEDIC_MEDICINE_MANUFACTURING (NA)",
+            "MEDIUM_INDUSTRIES (NA)",
+            "OIL_MILLS (NA)",
+            "PULSE_MILLS (G-GI)",
+            "BREWERIES (G-OI)",
+            "COLD_STORAGE (F-SWG, G-S)",
+            "HAZARDOUS_ADJACENT_INDUSTRIES (G-HI)",
+            "HEAVY_INDUSTRIES (G-OI)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY- (A)",
+          "code": "ASSEMBLY- (A)",
+          "subUses": [
+            "ART_GALLERY (D-AS2)",
+            "AUDITORIUM (D-AS1)",
+            "COMMUNITY_HALL (D-MCH)",
+            "CULTURAL_HALL (D-MCH)",
+            "EXHIBITION_GALLERY (D-AS2)",
+            "MUSEUM (D-AS2)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL- (E)",
+          "code": "EDUCATIONAL- (E)",
+          "subUses": [
+            "EDUCATIONAL_INSTITUTIONS (B-E1)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH- (H)",
+          "code": "HEALTH- (H)",
+          "subUses": [
+            "DISPENSARIES (C-H1)",
+            "HEALTH_CENTER (C-H1)",
+            "LABORATORY (C-H2)",
+            "NURSING_HOME (C-H1)",
+            "HOSPITAL (C-H2)"
+          ]
+        },
+        {
+          "plotUse": "PARKS- (P)",
+          "code": "PARKS- (P)",
+          "subUses": [
+            "GARDEN (NA)",
+            "PARK (NA)"
+          ]
+        },
+        {
+          "plotUse": "PUBLIC INSTITUTIONS- (IT)",
+          "code": "PUBLIC INSTITUTIONS- (IT)",
+          "subUses": [
+            "GOVERNMENT_OFFICE (C-I)",
+            "LIBRARY (C-I)",
+            "POLICE_STATION (C-I)",
+            "SEMI_GOVT_OFFICE (C-I)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL- (R)",
+          "code": "RESIDENTIAL- (R)",
+          "subUses": [
+            "CRÈCHES (L-C)",
+            "DHARMSHALA (A-DNS)",
+            "HOSTEL (A-H)",
+            "RESIDENTIAL_DWELLINGS (A-R)",
+            "SHELTER_HOMES (A-DNS)"
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "KONDAGAON MASTER PLAN"
+      ],
+      "plotSubUseData": [
+        {
+          "plotUse": "COMMERCIAL- (C)",
+          "code": "COMMERCIAL- (C)",
+          "subUses": [
+            "CONVENIENCE_SHOP (F-C1)",
+            "INDUSTRIAL_OFFICE (F-C2)",
+            "INFORMAL_MARKET (F-C3)",
+            "INSTITUTIONAL_OFFICE (C-I)",
+            "LOCAL_SHOP (F-C1)",
+            "MIXED_SHOPS (F-C1)",
+            "SERVICES_&_AMENITIES (G-SI)",
+            "WEEKLY_MARKET (F-C3)",
+            "ALL_ACTIVITIES_UNDER_COMMERCIAL (F-C2)",
+            "BANK (F-C1)",
+            "COMMERCIAL_OFFICE (F-C2)",
+            "DEPARTMENT_STORE (F-C2)",
+            "FINANCIAL_INSTITUTION (F-C1)",
+            "GAS_REFILLING_STATION (NA)",
+            "LPG_REFILLING_STATION (NA)",
+            "NEIGHBORHOOD_COMMERCIAL_CENTER (F-C2)",
+            "PETROL_PUMP (F-PS)",
+            "COAL_DEPOT (F-SWG)",
+            "GENERAL_MARKET (F-C3)",
+            "GRAIN_STORAGE (F-SWG, G-W)",
+            "STORAGE (F-SWG, G-W)",
+            "WHOLESALE_TRADE (F-C3)",
+            "WOOD_DEPOT (F-C3)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL- (I)",
+          "code": "INDUSTRIAL- (I)",
+          "subUses": [
+            "LIGHT_INDUSTRIES (G-GI)",
+            "MEDIUM_INDUSTRIES (NA)",
+            "SERVICE_INSTITUTE (G-SI)",
+            "COLD_STORAGE (F-SWG, G-S)",
+            "HEAVY_INDUSTRIES (G-OI)",
+            "ICE_FACTORY (G-GI)",
+            "POLLUTING_&_HAZARDOUS_INDUSTRIES   (G-HI)",
+            "POWER_PLANT (G-PHI)",
+            "SCRAP_YARD (G-S)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY- (A)",
+          "code": "ASSEMBLY- (A)",
+          "subUses": [
+            "ART_GALLERY (D-AS2)",
+            "AUDITORIUM (D-AS1)",
+            "COMMUNITY_HALL (D-MCH)",
+            "CULTURAL_HALL (D-MCH)",
+            "CULTURAL_INSTITUTIONS (D-MCH)",
+            "EXHIBITION_GALLERY (D-AS2)",
+            "MARRIAGE_HALL (D-MCH)",
+            "CINEMA (D-CA)",
+            "CLUB (D-AS2)",
+            "MULTIPLEX (D-M)",
+            "MUSEUM (D-AS2)",
+            "OPEN_AIR_THEATER (D-AS2)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL- (E)",
+          "code": "EDUCATIONAL- (E)",
+          "subUses": [
+            "EDUCATIONAL_BUILDING (B-E1)",
+            "EDUCATIONAL_INSTITUTIONS (B-E1)",
+            "SCHOOL (B-E1)",
+            "TECHNICAL_INSTITUTE (B-E2)",
+            "TRAINING_CENTER (B-E2)",
+            "COLLEGE (B-E3)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH- (H)",
+          "code": "HEALTH- (H)",
+          "subUses": [
+            "CLINIC (C-H1)",
+            "HEALTH_CENTER (C-H1)",
+            "MEDICAL_LABORATORY (C-H2)",
+            "NURSING_HOME (C-H1)",
+            "HOSPITAL (C-H2)",
+            "RESEARCH_CENTER (C-H2)"
+          ]
+        },
+        {
+          "plotUse": "PARKS- (P)",
+          "code": "PARKS- (P)",
+          "subUses": [
+            "GARDEN (NA)",
+            "NURSERY (NA)",
+            "PARK (NA)"
+          ]
+        },
+        {
+          "plotUse": "PUBLIC AMENITIES- (PA)",
+          "code": "PUBLIC AMENITIES- (PA)",
+          "subUses": [
+            "CREMATORIUM (NA)",
+            "ELECTRIC_CREMATORIUM (NA)",
+            "FAREWELL_CENTER (NA)",
+            "FIRE_STATION (L-GO)",
+            "PUBLIC_COMMERCIAL_UNDERTAKING (C-I)",
+            "PUBLIC_UTILITIES (NA)",
+            "SEWAGE_CENTER (H-A2I)",
+            "TECHNICAL_INSTITUTIONS (B-E2)"
+          ]
+        },
+        {
+          "plotUse": "PUBLIC INSTITUTIONS- (IT)",
+          "code": "PUBLIC INSTITUTIONS- (IT)",
+          "subUses": [
+            "GOVERNMENT_OFFICE (C-I)",
+            "JAIL (C-I)",
+            "LIBRARY (C-I)",
+            "POLICE_FACILITY (C-I)",
+            "POLICE_STATION (C-I)",
+            "POST_OFFICE (C-I)",
+            "RADIO_BROADCAST (C-I)",
+            "SEMI_GOVT_OFFICE (C-I)",
+            "SOCIAL_INSTITUTIONS (NA)",
+            "SOCIAL_WELFARE_CENTER (D-MCH)",
+            "TELECOM_CENTER (C-I)",
+            "TELEGRAPH_OFFICE (C-I)",
+            "TELEPHONE_EXCHANGE (C-I)",
+            "WELFARE_CENTER (D-MCH)",
+            "WIRELESS_CENTER (C-I)"
+          ]
+        },
+        {
+          "plotUse": "RELIGIOUS AND CULTURAL- (R&C)",
+          "code": "RELIGIOUS AND CULTURAL- (R&C)",
+          "subUses": [
+            "RELIGIOUS_BUILDING (J-J)",
+            "RELIGIOUS_INSTITUTIONS (J-J)",
+            "RELIGIOUS_PLACE (J-J)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL- (R)",
+          "code": "RESIDENTIAL- (R)",
+          "subUses": [
+            "CRECHE (L-C)",
+            "DHARMSHALA (A-DNS)",
+            "GROUP_HOUSING (A-AF)",
+            "HOSTEL (A-H)",
+            "NIGHT_SHELTER (A-DNS)",
+            "PACKING_UNIT (G-SI)",
+            "RESIDENCE (A-R)",
+            "RESIDENTIAL_CUM_WORKPLACE (A-R)",
+            "SHELTER_HOME (A-DNS)"
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "RAJNANDGAON MASTER PLAN"
+      ],
+      "plotSubUseData": [
+        {
+          "plotUse": "COMMERCIAL- (C)",
+          "code": "COMMERCIAL- (C)",
+          "subUses": [
+            "CONVENIENCE_SHOP (F-C1)",
+            "DEPARTMENTAL_STORE (F-C2)",
+            "INFORMAL_MARKET (F-C3)",
+            "LOCAL_SHOP (F-C1)",
+            "SERVICE_AND_FACILITIES (G-SI)",
+            "SERVICE_INDUSTRY (G-SI)",
+            "STATE/INSTITUTIONAL_OFFICE (C-I)",
+            "WEEKLY_MARKET (F-C3)",
+            "BANK (F-C1)",
+            "COMMERCIAL_OFFICE (F-C2)",
+            "FINANCIAL_INSTITUTION (F-C1)",
+            "FLAT_ATTACHED_TO_COMMERCIAL_USE (A-AF)",
+            "GAS_REFILLING_STATION (NA)",
+            "LPG_REFILLING_STATION (NA)",
+            "PETROL_PUMP (F-PS)",
+            "RESTAURANT (F-RT)",
+            "STOCK (F-C1)",
+            "WAREHOUSE (F-SWG)",
+            "WHOLESALE_TRADE (F-C3)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL- (I)",
+          "code": "INDUSTRIAL- (I)",
+          "subUses": [
+            "GENERAL_LIGHT_INDUSTRIES (G-GI)",
+            "MEDIUM_INDUSTRIES (NA)",
+            "COLD_STORAGE (F-SWG, G-S)",
+            "HEAVY_INDUSTRIES (G-OI)",
+            "LPG_PLANT (G-S)",
+            "POLLUTING_&_HAZARDOUS_INDUSTRY_YARD   (G-HI)",
+            "POWER_PLANT (G-PHI)",
+            "REFILLING_PLANT (G-S)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY- (A)",
+          "code": "ASSEMBLY- (A)",
+          "subUses": [
+            "ART_GALLERY (D-AS2)",
+            "AUDITORIUM (D-AS1)",
+            "COMMUNITY_HALL (D-MCH)",
+            "CULTURAL_HALL (D-MCH)",
+            "EXHIBITION_GALLERY (D-AS2)",
+            "MARRIAGE_HALL (D-MCH)",
+            "CINEMA (D-CA)",
+            "CLUB (D-AS2)",
+            "MULTIPLEX (D-M)",
+            "MUSEUM (D-AS2)",
+            "OPEN_AIR_THEATER (D-AS2)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL- (E)",
+          "code": "EDUCATIONAL- (E)",
+          "subUses": [
+            "EDUCATIONAL_BUILDING (B-E1)",
+            "EDUCATIONAL_INSTITUTIONS (B-E1)",
+            "SCHOOL (B-E1)",
+            "TECHNICAL_INSTITUTE (B-E2)",
+            "TRAINING_CENTER (B-E2)",
+            "COLLEGE (B-E3)",
+            "SPECILIZED_EDUCATIONAL_INSTITUTION   (B-E3)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH- (H)",
+          "code": "HEALTH- (H)",
+          "subUses": [
+            "CLINIC (C-H1)",
+            "HEALTH_CENTER (C-H1)",
+            "LABORATORY (C-H2)",
+            "MEDICAL_LABORATORY (C-H2)",
+            "NURSING_HOME (C-H1)",
+            "HOSPITAL (C-H2)",
+            "RESEARCH_&_DEVELOPMENT_CENTER   (C-H2)"
+          ]
+        },
+        {
+          "plotUse": "PUBLIC AMENITIES- (PA)",
+          "code": "PUBLIC AMENITIES- (PA)",
+          "subUses": [
+            "ELECTRIC_CREMATORIUM (NA)",
+            "FIRE_STATION (L-GO)",
+            "PUBLIC_FACILITIES_&_SERVICES   (D-MCH)",
+            "SEWAGE_GROUND (H-A2I)",
+            "TECHNICAL_INSTITUTIONS (B-E2)",
+            "TRENCHING_GROUND (H-A2I)"
+          ]
+        },
+        {
+          "plotUse": "RELIGIOUS AND CULTURAL- (R&C)",
+          "code": "RELIGIOUS AND CULTURAL- (R&C)",
+          "subUses": [
+            "RELIGIOUS_BUILDING (J-J)",
+            "RELIGIOUS_PLACE (J-J)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL- (R)",
+          "code": "RESIDENTIAL- (R)",
+          "subUses": [
+            "CRECHE (L-C)",
+            "DHARMSHALA (A-DNS)",
+            "GROUP_HOUSING (A-AF)",
+            "HOSTEL (A-H)",
+            "NIGHT_SHELTER (A-DNS)",
+            "RESIDENCE_CUM_WORKPLACE (A-R)",
+            "RESIDENTIAL_HOUSE (A-R)",
+            "SHELTER_HOME (A-DNS)"
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "RATANPUR MASTER PLAN"
+      ],
+      "plotSubUseData": [
+        {
+          "plotUse": "COMMERCIAL- (C)",
+          "code": "COMMERCIAL- (C)",
+          "subUses": [
+            "BANK (F-C1)",
+            "COMMERCIAL_OFFICES (F-C2)",
+            "GAS_REFILLING_STATION (NA)",
+            "LPG_REFILLING_STATION (NA)",
+            "PETROL_PUMP (F-PS)",
+            "RESTAURANT (F-RT)",
+            "RETAIL_COMMERCIAL_ACTIVITIES (F-C2)",
+            "WHOLESALE_COMMERCIAL_ACTIVITIES (F-C3)",
+            "COAL_DEPOT (F-SWG)",
+            "STORAGE (F-SWG, G-W)",
+            "WAREHOUSE (F-SWG)",
+            "WOOD_DEPOTS (F-C3)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL- (I)",
+          "code": "INDUSTRIAL- (I)",
+          "subUses": [
+            "LIGHT_INDUSTRIES (G-GI)",
+            "MEDIUM_INDUSTRIES (NA)",
+            "COLD_STORAGE (F-SWG, G-S)",
+            "HAZARDOUS_INDUSTRIES (G-HI)",
+            "HEAVY_INDUSTRIES (G-OI)",
+            "SCRAP_YARD (G-S)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY- (A)",
+          "code": "ASSEMBLY- (A)",
+          "subUses": [
+            "CLUB (D-AS2)",
+            "OPEN_AIR_THEATRES (D-AS2)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL- (E)",
+          "code": "EDUCATIONAL- (E)",
+          "subUses": [
+            "MEDICAL_COLLEGES (B-E3)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH- (H)",
+          "code": "HEALTH- (H)",
+          "subUses": [
+            "HEALTH_CENTER (C-H1)",
+            "NURSING_HOME (C-H1)",
+            "HOSPITAL (C-H2)",
+            "RESEARCH_CENTER (C-H2)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL- (R)",
+          "code": "RESIDENTIAL- (R)",
+          "subUses": [
+            "CRECHE (L-C)",
+            "DHARMSHALA (A-DNS)",
+            "GROUP_HOUSING (A-AF)",
+            "HOSTEL (A-H)",
+            "RESIDENTIAL_CUM_WORKPLACE (A-R)"
+          ]
+        }
+      ]
+    },
+    {
+      "masterPlan": [
+        "SIPAT MASTER PLAN"
+      ],
+      "plotSubUseData": [
+        {
+          "plotUse": "AGRICULTURE- (AG)",
+          "code": "AGRICULTURE- (AG)",
+          "subUses": [
+            "AGRICULTURE (H-A1)",
+            "BRICK KILN (H-A1I)",
+            "DAIRY (H-A1C)",
+            "DEMONSTRATION/EXPERIMENTAL WORKS   (H-A1)",
+            "FARM (H-A1)",
+            "FISHERIES (H-A1C)",
+            "HORTICULTURE (H-A1)",
+            "MILK CHILLING (H-A1C)",
+            "PIGGERY (H-A1C)",
+            "POLY HOUSES (NA)",
+            "AGRICULTURAL MECHANICS REPAIR (H-A2C)",
+            "FERTILIZER STORAGE (F-SWG, G-W)",
+            "MINING (H-A2I)",
+            "POULTRY (H-A2C)",
+            "SEED STORAGE (F-SWG, G-W)",
+            "BIRD SANCTUARIES (H-A1)",
+            "STUD FARMS (H-A1C)"
+          ]
+        },
+        {
+          "plotUse": "COMMERCIAL- (C)",
+          "code": "COMMERCIAL- (C)",
+          "subUses": [
+            "WEEKLY MARKET (F-C3)",
+            "OPEN DEPOTS (F-SWG)",
+            "CONVENIENCE SHOP (F-C1)",
+            "INFORMAL MARKETS (F-C3)",
+            "LOCAL SHOP (F-C1)",
+            "ALL COMMERCIAL ACTIVITIES (F-C2)",
+            "BANK (F-C1)",
+            "COMMERCIAL OFFICES (F-C2)",
+            "DEPARTMENT STORES (F-C2)",
+            "EATERIES (F-RT)",
+            "FINANCIAL INSTITUTION (F-C1)",
+            "GAS REFILLING STATION (NA)",
+            "LPG REFILLING STATION (NA)",
+            "PETROL PUMP (F-PS)",
+            "RESTAURANT (F-RT)",
+            "COAL DEPOT (F-SWG)",
+            "MARKETS (F-C3)",
+            "STORAGE (F-SWG, G-W)",
+            "WAREHOUSE (F-SWG)",
+            "WHOLESALE TRADE (F-C3)",
+            "WOOD DEPOT (F-C3)",
+            "SHOPS (F-C1)",
+            "PRIVATE COMMERCIAL OFFICES (F-C2)",
+            "REFRESHMENT ROOMS (F-RT)",
+            "SHOWROOM (NA)",
+            "FORWARDING AGENCY (NA)",
+            "GRAIN STORAGE (F-SWG, G-W)",
+            "WHOLESALE COMMERCIAL INSTITUTES (F-C3)",
+            "WHOLESALE CONSUMER CENTERS (F-C3)",
+            "RETAIL SHOPS (F-C1)",
+            "KIOSKS (F-C1)",
+            "ATM (F-C1)",
+            "BAKERIES (F-C1)",
+            "CONFECTIONERIES (F-C1)",
+            "COOPERATIVE STORES (F-C1)",
+            "INTERNET CAFE (F-C1)",
+            "GAS AGENCIES (F-C2)",
+            "GAS BOOKING (F-C2)",
+            "RESERVATION CENTERS (F-C2)"
+          ]
+        },
+        {
+          "plotUse": "EDUCATIONAL- (E)",
+          "code": "EDUCATIONAL- (E)",
+          "subUses": [
+            "TRAINING CENTER (B-E2)",
+            "SPECIFIC EDUCATIONAL INSTITUTES (B-E3)",
+            "TECHNICAL INSTITUTE (B-E2)",
+            "COLLEGE (B-E3)",
+            "TRANSPORT INSTITUTES (NA)",
+            "EDUCATIONAL BUILDING (B-E1)",
+            "SCHOOL (B-E1)",
+            "COLLEGES (B-E3)",
+            "SPECIAL EDUCATION CENTERS (B-E3)",
+            "SPECIAL ENTERTAINMENT ZONES (D-AS2)"
+          ]
+        },
+        {
+          "plotUse": "INDUSTRIAL- (I)",
+          "code": "INDUSTRIAL- (I)",
+          "subUses": [
+            "FLY ASH PRODUCTS (G-GI)",
+            "DIESEL STORAGE (G-S)",
+            "EXPLOSIVE STORAGE (G-S)",
+            "PETROL STORAGE (G-S)",
+            "POWER PLANT (G-PHI)",
+            "STONE CRUSHING (G-PHI)",
+            "LIGHT INDUSTRIES (G-GI)",
+            "PRESS COMPLEXES (G-SI)",
+            "COLD STORAGE (F-SWG, G-S)",
+            "ICE FACTORIES (G-GI)",
+            "MEDIUM INDUSTRIES (NA)",
+            "SERVICE INSTITUTES (G-SI)",
+            "HEAVY INDUSTRIES (G-OI)",
+            "LPG PLANTS (G-S)",
+            "POLLUTING & HAZARDOUS INDUSTRIES   (G-HI)",
+            "REFILLING PLANTS (G-S)",
+            "SCRAP YARD (G-S)",
+            "FLOUR MILLS (NA)",
+            "PACKAGING UNITS (G-SI)",
+            "PRINTING PRESSES (G-SI)",
+            "SERVICE INDUSTRIES (G-SI)"
+          ]
+        },
+        {
+          "plotUse": "PARKS- (P)",
+          "code": "PARKS- (P)",
+          "subUses": [
+            "GARDEN (NA)",
+            "PARK (NA)",
+            "NURSERIES (NA)"
+          ]
+        },
+        {
+          "plotUse": "PUBLIC AMENITIES- (PA)",
+          "code": "PUBLIC AMENITIES- (PA)",
+          "subUses": [
+            "PUBLIC UTILITIES (NA)",
+            "SEWAGE GROUND (H-A2I)",
+            "TRENCHING GROUND (H-A2I)",
+            "WATER TREATMENT PLANTS (NA)",
+            "CREMATORIUM (NA)",
+            "ELECTRIC CREMATORIUMS (NA)",
+            "FAREWELL CENTERS (NA)",
+            "FIRE STATION (L-GO)",
+            "ELECTRIC DISTRIBUTION CENTERS (NA)",
+            "WATER FACILITIES (NA)"
+          ]
+        },
+        {
+          "plotUse": "PUBLIC INSTITUTIONS- (IT)",
+          "code": "PUBLIC INSTITUTIONS- (IT)",
+          "subUses": [
+            "METEOROLOGICAL OFFICES (C-I)",
+            "RADIO CENTERS (C-I)",
+            "TV CENTERS (C-I)",
+            "LIBRARY (C-I)",
+            "POLICE STATION (C-I)",
+            "POST OFFICE (C-I)",
+            "STATE INSTITUTIONS (C-I)",
+            "TELEPHONE EXCHANGES (C-I)",
+            "GOVERNMENT OFFICE (C-I)",
+            "JAILS (C-I)",
+            "R&D CENTERS (C-H2)",
+            "RADIO BROADCASTING (C-I)",
+            "SEMI-GOVT OFFICE (C-I)",
+            "SOCIAL INSTITUTIONS (NA)",
+            "SOCIAL WELFARE CENTERS (D-MCH)",
+            "TELECOM CENTERS (C-I)",
+            "TELEGRAPH OFFICE (C-I)",
+            "WELFARE CENTERS (D-MCH)",
+            "WIRELESS CENTERS (C-I)",
+            "FOREIGN MISSIONS (C-I)",
+            "METEOROLOGICAL OBSERVATORY (C-I)",
+            "RADIO STATIONS (C-I)",
+            "TV STATIONS (C-I)"
+          ]
+        },
+        {
+          "plotUse": "RELIGIOUS AND CULTURAL- (R&C)",
+          "code": "RELIGIOUS AND CULTURAL- (R&C)",
+          "subUses": [
+            "RELIGIOUS BUILDING (J-J)",
+            "RELIGIOUS PLACE (J-J)",
+            "RELIGIOUS INSTITUTIONS (J-J)"
+          ]
+        },
+        {
+          "plotUse": "SPORT & LEISURE- (SL)",
+          "code": "SPORT & LEISURE- (SL)",
+          "subUses": [
+            "PLAYGROUND (S-SAS)",
+            "SPORTS GROUND (S-SAS)",
+            "STADIUM (S-SAS)",
+            "ALL RECREATIONAL SPOTS (NA)",
+            "PICNIC SPOTS (NA)",
+            "SHOOTING RANGES (NA)",
+            "GYMNASIUMS (NA)"
+          ]
+        },
+        {
+          "plotUse": "TRANSPORT- (TR)",
+          "code": "TRANSPORT- (TR)",
+          "subUses": [
+            "BIO-DIESEL PRODUCTION (G-OI)",
+            "HELIPAD (NA)",
+            "WEIGHBRIDGE (NA)",
+            "BUS DEPOT (D-BT)",
+            "BUS TERMINAL (D-BT)",
+            "PARKING LOTS (F-PA)",
+            "RAILWAY STATION (NA)",
+            "TRUCK TERMINAL (D-BT)",
+            "VEHICLE REST AREAS (F-PA)",
+            "CONTAINER DEPOTS (G-WT)",
+            "LOADING/UNLOADING AREAS (NA)",
+            "BUS PASSENGER REST AREAS (D-BT)",
+            "RAILWAY PASSENGER REST AREAS (NA)",
+            "VEHICLE PARKING (F-PA)",
+            "TAXI STANDS (F-PA)",
+            "GOODS YARDS (NA)",
+            "ROAD FREIGHT CENTERS (D-BT)"
+          ]
+        },
+        {
+          "plotUse": "ASSEMBLY- (A)",
+          "code": "ASSEMBLY- (A)",
+          "subUses": [
+            "ART GALLERY (D-AS2)",
+            "AUDITORIUM (D-AS1)",
+            "COMMUNITY HALL (D-MCH)",
+            "CULTURAL HALL (D-MCH)",
+            "EXHIBITION GALLERY (D-AS2)",
+            "MARRIAGE HALL (D-MCH)",
+            "CINEMA (D-CA)",
+            "MULTIPLEX (D-M)",
+            "MUSEUM (D-AS2)",
+            "ART GALLERIES (D-AS2)",
+            "CULTURAL INSTITUTIONS (D-MCH)",
+            "CLUB (D-AS2)",
+            "OPEN-AIR THEATERS (D-AS2)"
+          ]
+        },
+        {
+          "plotUse": "HEALTH- (H)",
+          "code": "HEALTH- (H)",
+          "subUses": [
+            "HEALTH CENTER (C-H1)",
+            "LABORATORY (C-H2)",
+            "NURSING HOME (C-H1)",
+            "HOSPITAL (C-H2)",
+            "CLINIC (C-H1)",
+            "DISPENSARIES (C-H1)",
+            "MEDICAL LABORATORY (C-H2)",
+            "RESEARCH CENTER (C-H2)"
+          ]
+        },
+        {
+          "plotUse": "HOSPITALITY (HP)",
+          "code": "HOSPITALITY (HP)",
+          "subUses": [
+            "GUEST HOUSE (A-LB)",
+            "HOTEL (I-H)",
+            "MOTEL (I-M)",
+            "HOLIDAY RESORTS (I-H)",
+            "PICNIC HUTS (I-HP)"
+          ]
+        },
+        {
+          "plotUse": "RESIDENTIAL- (R)",
+          "code": "RESIDENTIAL- (R)",
+          "subUses": [
+            "DHARMSHALA (A-DNS)",
+            "HOSTEL (A-H)",
+            "MULTI-STORY BUILDINGS (A-AF)",
+            "RESIDENTIAL BUILDINGS (A-R)",
+            "NIGHT SHELTER (A-DNS)",
+            "RESIDENTIAL DWELLINGS (A-R)",
+            "RESIDENTIAL HOUSES (A-R)",
+            "SHELTER HOMES (A-DNS)",
+            "BOARDING HOUSES (A-H)",
+            "CRECHES (L-C)",
+            "GROUP HOUSING (A-AF)",
+            "ORPHANAGES (NA)",
+            "RAIN BASERA (A-DNS)",
+            "RESIDENTIAL-CUM-WORKPLACES (A-R)"
+          ]
+        },
+        {
+          "plotUse": "SERVICE ESTABLISHMENT- (SE)",
+          "code": "SERVICE ESTABLISHMENT- (SE)",
+          "subUses": [
+            "MOTOR GARAGE (F-SE)",
+            "SERVICE CENTERS (F-SE)",
+            "WORKSHOP (F-SE)",
+            "WORKSHOPS (F-SE)",
+            "REPAIR SHOPS (F-SE)",
+            "ENTERTAINMENT-RELATED SERVICES (D-AS2)",
+            "GARAGES (F-SE)"
+          ]
+        }
+      ]
     }
   ]
 }
