@@ -958,6 +958,12 @@
       "groupId": "033"
     },
     {
+      "code": "OCC_MORE_L4_VERIFIER",
+      "name": "OCC_MORE_L4_VERIFIER",
+      "description": "OBPAS OCC_MORE workflow Approver",
+      "groupId": "033"
+    },
+    {
       "code": "OCC_ZERO_L1_VERIFIER",
       "name": "OCC_ZERO_L1_VERIFIER",
       "description": "OBPAS OCC_ZERO workflow Approver",
@@ -976,6 +982,12 @@
       "groupId": "033"
     },
     {
+      "code": "OCC_ZERO_L4_VERIFIER",
+      "name": "OCC_ZERO_L4_VERIFIER",
+      "description": "OBPAS OCC_ZERO workflow Approver",
+      "groupId": "033"
+    },
+    {
       "code": "OCC_UNDER_L1_VERIFIER",
       "name": "OCC_UNDER_L1_VERIFIER",
       "description": "OBPAS OCC_UNDER workflow Approver",
@@ -990,6 +1002,12 @@
     {
       "code": "OCC_UNDER_L3_VERIFIER",
       "name": "OCC_UNDER_L3_VERIFIER",
+      "description": "OBPAS OCC_UNDER workflow Approver",
+      "groupId": "033"
+    },
+    {
+      "code": "OCC_UNDER_L4_VERIFIER",
+      "name": "OCC_UNDER_L4_VERIFIER",
       "description": "OBPAS OCC_UNDER workflow Approver",
       "groupId": "033"
     },
