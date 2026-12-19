@@ -47,7 +47,8 @@
         "headerLine1": "उप संचालक , नगर तथा ग्राम निवेश",
         "headerLine2": "टीसीपी (छ.ग.)",
         "headerLine3": "Deputy Director of Town and Country Planning Department",
-        "headerLine4": "Chhattisgarh TCP Regional-C.G."
+        "headerLine4": "Chhattisgarh TCP Regional-C.G.",
+        "nameHindiSeal": "छत्तीसगढ़"
       },
       "address": "Town and Country Planning Department, Nava Raipur, Chhattisgarh",
       "regionalOfficeAddress": "R.D.A Bhawan Shashtri Chowk, Raipur (C.G.)",
@@ -99,7 +100,8 @@
         "headerLine1": "उप संचालक, नगर तथा ग्राम निवेश,",
         "headerLine2": "अंबिकापुर (छ.ग.)",
         "headerLine3": " ",
-        "headerLine4": "Deputy Director of Town & Country Planning, Ambikapur Regional-C.G."
+        "headerLine4": "Deputy Director of Town & Country Planning, Ambikapur Regional-C.G.",
+        "nameHindiSeal": "अंबिकापुर"
       },
       "address": "Kanya Parisar Marg, Namnakala, Ring Road No. 01 Ambikapur, Distt-Surguja (C.G.)",
       "contactNumber": "0774-2220156",
@@ -149,7 +151,8 @@
         "headerLine1": "कार्यालय नगर निगम, अंबिकापुर",
         "headerLine2": " ",
         "headerLine3": "Office of Ambikapur Municipal Corporation",
-        "headerLine4": " "
+        "headerLine4": " ",
+        "nameHindiSeal": "अंबिकापुर"
       },
       "address": "Office of the Municipal Corporation Ambikapur, Dist.- Surguja (C.G.)",
       "contactNumber": "0774-2220156",
@@ -199,7 +202,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "भिलाई  (छ.ग.)",
         "headerLine3": "Executive Officer of Bhilai Municipal Corporation",
-        "headerLine4": "Bhilai Regional-C.G."
+        "headerLine4": "Bhilai Regional-C.G.",
+        "nameHindiSeal": "भिलाई"
       },
       "address": "Bhilai, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -248,7 +252,8 @@
         "headerLine1": "कार्यालय नगर निगम, भिलाई",
         "headerLine2": " ",
         "headerLine3": "Office of Bhilai Municipal Corporation",
-        "headerLine4": " "
+        "headerLine4": " ",
+        "nameHindiSeal": "भिलाई"
       },
       "address": "Office of Bhilai Municipal Corporation\nHead Office, Akash Ganga, G.E. Road,\nBhilai Nagar, Dist.- Durg (C.G.) 490023",
       "contactNumber": "0788-2350125",
@@ -297,7 +302,8 @@
         "headerLine4": "Assistant Director of Town & Country Planning, Balod Regional-C.G.",
         "nameHindi": "आमापारा, बालोद (छ. ग.)",
         "municipalityNameHindi": "क्षेत्रीय कार्यालय बालोद (छ.ग.)",
-        "officerDesigHindi": "सहायक संचालक"
+        "officerDesigHindi": "सहायक संचालक",
+        "nameHindiSeal": "बालोद"
       },
       "address": "Amapara, Balod (C.G.)",
       "contactNumber": "07749-223989",
@@ -346,7 +352,8 @@
         "headerLine3": " ",
         "headerLine4": "Assistant Director of Town & Country Planning, Balodabazar Regional-C.G.",
         "municipalityNameHindi": "क्षेत्रीय कार्यालय बलौदाबाजार (छ.ग.)",
-        "officerDesigHindi": "सहायक संचालक"
+        "officerDesigHindi": "सहायक संचालक",
+        "nameHindiSeal": "बलौदाबाजार"
       },
       "address": "Old Election Office, Collector Campus, Balodabazar (C.G.)",
       "contactNumber": "07727-223224",
@@ -394,7 +401,8 @@
         "headerLine4": "Joint Director of Town & Country Planning, Bilaspur Regional-C.G.",
         "nameHindi": "नई कंपोजिट बिल्डिंग, कलेक्टर परिसर, बिलासपुर (छ. ग.)",
         "municipalityNameHindi": "क्षेत्रीय कार्यालय बिलासपुर (छ.ग.)",
-        "officerDesigHindi": "संयुक्त संचालक"
+        "officerDesigHindi": "संयुक्त संचालक",
+        "nameHindiSeal": "बिलासपुर"
       },
       "address": "New Composite Building, Collector Campus, Bilaspur (C.G.)",
       "contactNumber": "07752-443689",
@@ -444,7 +452,8 @@
         "nameHindi": "बिलासपुर",
         "municipalityNameHindi": "नगर निगम",
         "officerDesig": "Commissioner",
-        "officerDesigHindi": "आयुक्त"
+        "officerDesigHindi": "आयुक्त",
+        "nameHindiSeal": "बिलासपुर"
       },
       "address": "Office of Bilaspur Municipal Corporation\nHead Office, Vikash Bhawan, Near Neharu Chowk, Bilaspur (C.G.)",
       "contactNumber": "07752-222642",
@@ -494,7 +503,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "चरौदा  (छ.ग.)",
         "headerLine3": "Executive Officer of Charoda Municipal Corporation",
-        "headerLine4": "Charoda Regional-C.G."
+        "headerLine4": "Charoda Regional-C.G.",
+        "nameHindiSeal": "चरोदा"
       },
       "address": "Charoda, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -543,7 +553,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "चिरमिरी  (छ.ग.)",
         "headerLine3": "Executive Officer of Chirmiri Municipal Corporation",
-        "headerLine4": "Chirmiri Regional-C.G."
+        "headerLine4": "Chirmiri Regional-C.G.",
+        "nameHindiSeal": "चिरमिरी"
       },
       "address": "Chirmiri, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -592,7 +603,8 @@
         "headerLine1": "कार्यालय नगर निगम, चिरमिरी",
         "headerLine2": " ",
         "headerLine3": "Office of Chirmiri Municipal Corporation",
-        "headerLine4": " "
+        "headerLine4": " ",
+        "nameHindiSeal": "चिरमिरी"
       },
       "address": "Office of the Municipal Corporation Chirimiri\nMalviya Nagar, West Chirimiri,\nDistt.- Korea (C.G.) 497773",
       "contactNumber": "+91-9179984177",
@@ -642,7 +654,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "बीरगांव  (छ.ग.)",
         "headerLine3": "Executive Officer of Birgaon Municipal Corporation",
-        "headerLine4": "Birgaon Regional-C.G."
+        "headerLine4": "Birgaon Regional-C.G.",
+        "nameHindiSeal": "बीरगांव"
       },
       "address": "Birgaon, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -690,7 +703,8 @@
         "headerLine3": " ",
         "headerLine4": "Assistant Director of Town & Country Planning, Dhantewada Regional-C.G.",
         "municipalityNameHindi": "क्षेत्रीय कार्यालय दंतेवाड़ा (छ.ग.)",
-        "officerDesigHindi": "सहायक संचालक"
+        "officerDesigHindi": "सहायक संचालक",
+        "nameHindiSeal": "दंतेवाड़ा"
       },
       "address": "Ground Floor Room No .- 44 Joint District Office, Building, Dantewada (C.G.)494449",
       "contactNumber": "-",
@@ -738,7 +752,8 @@
         "headerLine4": "Deputy Director of Town & Country Planning, Dhamtari Regional-C.G.",
         "nameHindi": "कम्पोजिट बिल्डिंग, कक्ष क्र. 35, 37, 39, धमतरी (छ. ग.)",
         "municipalityNameHindi": "क्षेत्रीय कार्यालय धमतरी (छ.ग.)",
-        "officerDesigHindi": "उप संचालक"
+        "officerDesigHindi": "उप संचालक",
+        "nameHindiSeal": "धमतरी"
       },
       "address": "Composite Building, Room No. 35, 37, 39, Dhamtari (C.G.)",
       "contactNumber": "07722-2235050",
@@ -788,7 +803,8 @@
         "nameHindi": "धमतरी",
         "municipalityNameHindi": "नगर निगम",
         "officerDesig": "Commissioner",
-        "officerDesigHindi": "आयुक्त"
+        "officerDesigHindi": "आयुक्त",
+        "nameHindiSeal": "धमतरी"
       },
       "address": "Office of Municipal Corporation, Dhamtari, Distt.- Dhamtari (C.G.)",
       "contactNumber": "07722241599",
@@ -837,7 +853,8 @@
         "headerLine4": "Joint Director of Town & Country Planning, Durg Regional-C.G.",
         "nameHindi": "कलेक्टर परिसर के पीछे, महावीर नगर, बालक भवन पथ, दुर्ग (छ. ग.)",
         "municipalityNameHindi": "क्षेत्रीय कार्यालय दुर्ग (छ.ग.)",
-        "officerDesigHindi": "संयुक्त संचालक"
+        "officerDesigHindi": "संयुक्त संचालक",
+        "nameHindiSeal": "दुर्ग"
       },
       "address": "Behind Collector Parisar, Mahaveer Nagar, Balak Bhawan Path, Durg (C.G.)",
       "contactNumber": "0788-2323716",
@@ -886,7 +903,8 @@
         "headerLine4": "Deputy Director of Town & Country Planning, Jagdalpur Regional-C.G.",
         "nameHindi": "कलेक्टर कार्यालय, द्वितीय तल, कमरा नं. 29, 30, 31, जगदलपुर (छ. ग.)",
         "municipalityNameHindi": "क्षेत्रीय कार्यालय जगदलपुर (छ.ग.)",
-        "officerDesigHindi": "उप संचालक"
+        "officerDesigHindi": "उप संचालक",
+        "nameHindiSeal": "जगदलपुर"
       },
       "address": "Second Floor, Room No. 29, 30, 31, Collectorate Campus, Jagdalpur (C.G.)",
       "contactNumber": "07782-223838",
@@ -936,7 +954,8 @@
         "nameHindi": "जगदलपुर",
         "municipalityNameHindi": "नगर निगम",
         "officerDesig": "Commissioner",
-        "officerDesigHindi": "आयुक्त"
+        "officerDesigHindi": "आयुक्त",
+        "nameHindiSeal": "जगदलपुर"
       },
       "address": "Office of Municipal Corporation, Jagdalpur, District- Bastar (C.G.)",
       "contactNumber": "07782-223838",
@@ -986,7 +1005,8 @@
         "nameHindi": "डाईट परिसर, जांजगीर चांपा (छ. ग.)",
         "municipalityNameHindi": "क्षेत्रीय कार्यालय जांजगीर-चांपा (छ.ग.)",
         "officerDesig": "Deputy Director",
-        "officerDesigHindi": "उप संचालक"
+        "officerDesigHindi": "उप संचालक",
+        "nameHindiSeal": "जांजगीर-चांपा"
       },
       "address": "Diet Parisar, Janjgir Champa (C.G.)",
       "contactNumber": "07817-222295",
@@ -1036,7 +1056,8 @@
         "headerLine4": "Assistant Director of Town & Country Planning, Jashpur Regional-C.G.",
         "municipalityNameHindi": "जशपुर नगर निगम (छ.ग.)",
         "officerDesig": "Assistant Director",
-        "officerDesigHindi": "सहायक संचालक"
+        "officerDesigHindi": "सहायक संचालक",
+        "nameHindiSeal": "जशपुर"
       },
       "address": "Collectorate Bhawan, First Floor Jashpur (C.G.)",
       "contactNumber": "07763 299103",
@@ -1084,7 +1105,8 @@
         "headerLine3": " ",
         "headerLine4": "Assistant Director of Town & Country Planning, Kanker Regional-C.G.",
         "municipalityNameHindi": "क्षेत्रीय कार्यालय कांकेर (छ.ग.)",
-        "officerDesigHindi": "सहायक संचालक"
+        "officerDesigHindi": "सहायक संचालक",
+        "nameHindiSeal": "कांकेर"
       },
       "address": "Composite Building Room No. 10, Kanker (C.G.)",
       "contactNumber": "9753163015",
@@ -1131,7 +1153,8 @@
         "headerLine3": "Kawardha, Chhattisgarh",
         "headerLine4": " ",
         "municipalityNameHindi": "क्षेत्रीय कार्यालय कवर्धा (छ.ग.)",
-        "officerDesigHindi": "सहायक संचालक"
+        "officerDesigHindi": "सहायक संचालक",
+        "nameHindiSeal": "कवर्धा"
       },
       "address": "Kawardha, Chhattisgarh",
       "contactNumber": null,
@@ -1179,7 +1202,8 @@
         "headerLine3": " ",
         "headerLine4": "Deputy Director of Town & Country Planning, Korba Regional-C.G.",
         "municipalityNameHindi": "क्षेत्रीय कार्यालय कोरबा (छ.ग.)",
-        "officerDesigHindi": "उप संचालक"
+        "officerDesigHindi": "उप संचालक",
+        "nameHindiSeal": "कोरबा"
       },
       "address": "Rampur, Korba Dist. Korba (C.G.)",
       "contactNumber": "0775-2221158",
@@ -1228,7 +1252,8 @@
         "nameHindi": "कोरबा",
         "municipalityNameHindi": "नगर निगम",
         "officerDesig": "Commissioner",
-        "officerDesigHindi": "आयुक्त"
+        "officerDesigHindi": "आयुक्त",
+        "nameHindiSeal": "कोरबा"
       },
       "address": "Office of Korba Municipal Corporation\nHead Office, Saket Bhawan, Near ITI Chowk, Korba (C.G.)",
       "contactNumber": "07759-221288",
@@ -1277,7 +1302,8 @@
         "headerLine3": " ",
         "headerLine4": "Assistant Director of Town & Country Planning, Koriya Regional-C.G.",
         "municipalityNameHindi": "क्षेत्रीय कार्यालय कोरिया (छ.ग.)",
-        "officerDesigHindi": "सहायक संचालक"
+        "officerDesigHindi": "सहायक संचालक",
+        "nameHindiSeal": "कोरिया"
       },
       "address": "Add - Collectorate Parisar, First Floor Room No 70 71 72 73 Dist - Koriya (C.G.) Pin -497335",
       "contactNumber": "07836-234080",
@@ -1326,7 +1352,8 @@
         "headerLine1": "उप संचालक, नगर तथा ग्राम निवेश,",
         "headerLine2": "महासमुंद (छ.ग.)",
         "headerLine3": " ",
-        "headerLine4": "Assistant Director, Town & Country Planning, Mahasamund, C.G."
+        "headerLine4": "Assistant Director, Town & Country Planning, Mahasamund, C.G.",
+        "nameHindiSeal": "महासमुंद"
       },
       "address": "Office Anuvibhageey Adhikaaree (RA) Parisar, Mahasamund, Room No. 14, Main Road (C.G.)",
       "contactNumber": "07723-224310",
@@ -1375,7 +1402,8 @@
         "nameHindi": "मिनी स्टेडियम, कलेक्टरेट के पास, प्रथम तल, रायगढ़ (छ. ग.)",
         "municipalityNameHindi": "क्षेत्रीय कार्यालय रायगढ़(छ.ग.)",
         "officerDesig": "Deputy Director",
-        "officerDesigHindi": "उप संचालक"
+        "officerDesigHindi": "उप संचालक",
+        "nameHindiSeal": "रायगढ़"
       },
       "address": "Mini Stadium, Near Collectorate, First Floor, Raigarh (C.G.)",
       "contactNumber": "07762-2226510",
@@ -1425,7 +1453,8 @@
         "nameHindi": "रायगढ़",
         "municipalityNameHindi": "नगर निगम",
         "officerDesig": "Commissioner",
-        "officerDesigHindi": "आयुक्त"
+        "officerDesigHindi": "आयुक्त",
+        "nameHindiSeal": "रायगढ़"
       },
       "address": "Office of Municipal Corporation, Raigarh, Dist.- Raigarh (C.G.)",
       "contactNumber": "07762-2226510",
@@ -1475,7 +1504,8 @@
         "headerLine1": "संयुक्त संचालक, नगर तथा ग्राम निवेश",
         "headerLine2": "क्षेत्रीय कार्यालय रायपुर (छ.ग.)",
         "headerLine3": "Joint Director of Town & Country Planning, Raipur Regional-C.G.",
-        "headerLine4": " "
+        "headerLine4": " ",
+        "nameHindiSeal": "रायपुर"
       },
       "address": "Govind sarang complex, R.D.A. Building, 2nd floor, New Rajendra nagar, Raipur (C.G.) Raipur - 492 001",
       "contactNumber": "0771-4536911",
@@ -1525,7 +1555,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "रिसाली  (छ.ग.)",
         "headerLine3": "Executive Officer of Risali Municipal Corporation",
-        "headerLine4": "Risali Regional-C.G."
+        "headerLine4": "Risali Regional-C.G.",
+        "nameHindiSeal": "रिसाली"
       },
       "address": "Risali, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -1574,7 +1605,8 @@
         "headerLine1": "कार्यालय नगर निगम, रिसाली",
         "headerLine2": " ",
         "headerLine3": "Office of Risali Municipal Corporation",
-        "headerLine4": " "
+        "headerLine4": " ",
+        "nameHindiSeal": "रिसाली"
       },
       "address": "Office of Municipal Corporation Risali\nHead Office, BSP 35 No. School, Risali Sector East,\nDist.- Durg (C.G.) 490006",
       "contactNumber": "0788-4049469",
@@ -1624,7 +1656,8 @@
         "headerLine1": "कार्यालय नगर निगम, भिलाई-चरौदा",
         "headerLine2": " ",
         "headerLine3": "Office of Bhilai Charoda Municipal Corporation",
-        "headerLine4": " "
+        "headerLine4": " ",
+        "nameHindiSeal": "भिलाई-चरोदा"
       },
       "address": "Office of Municipal Corporation, Bhilai-Charoda, Dist.- Durg (C.G.)",
       "contactNumber": "+91-788-2283410",
@@ -1673,7 +1706,8 @@
         "headerLine4": "Deputy Director of Town & Country Planning, Rajnandgaon Regional-C.G.",
         "nameHindi": "तहसील कार्यालय परिसर, बलदेव बाग रोड, राजनांदगांव (छ. ग.)",
         "municipalityNameHindi": "क्षेत्रीय कार्यालय राजनांदगांव (छ.ग.)",
-        "officerDesigHindi": "उप संचालक"
+        "officerDesigHindi": "उप संचालक",
+        "nameHindiSeal": "राजनांदगांव"
       },
       "address": "Tehsil Office Campus, Baldev Bagh Road, Rajnandgaon (C.G.)",
       "contactNumber": "07744-2229390",
@@ -1723,7 +1757,8 @@
         "nameHindi": "राजनांदगांव",
         "municipalityNameHindi": "नगर निगम",
         "officerDesig": "Commissioner",
-        "officerDesigHindi": "आयुक्त"
+        "officerDesigHindi": "आयुक्त",
+        "nameHindiSeal": "राजनांदगांव"
       },
       "address": "Office of the Commissioner, Municipal Corporation Rajnandgaon,\nMahaveer Chowk, Khairagarh Road, Rajnandgaon, PIN-491441",
       "contactNumber": "07744-2229390",
@@ -1773,7 +1808,8 @@
         "headerLine1": "कार्यालय नगर निगम, रायपुर",
         "headerLine2": " ",
         "headerLine3": "Office of Raipur Municipal Corporation",
-        "headerLine4": " "
+        "headerLine4": " ",
+        "nameHindiSeal": "रायपुर"
       },
       "address": "Office of Raipur Municipal Corporation\nHead Office, GandhiSadan, Near Rang Mandir,\nChotapara, Raipur (C.G.)",
       "contactNumber": "0771-2535780, 90",
@@ -1823,7 +1859,8 @@
         "headerLine1": "कार्यालय नगर निगम, बिरगांव",
         "headerLine2": " ",
         "headerLine3": "Office of Birgaon Municipal Corporation",
-        "headerLine4": " "
+        "headerLine4": " ",
+        "nameHindiSeal": "बीरगांव"
       },
       "address": "Office of the Municipal Corporation Birgaon, Ward No. 32, Birgaon, District Raipur (C.G.)",
       "contactNumber": "+91-84638-58501",
@@ -1873,7 +1910,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "बलरामपुर (छ.ग.)",
         "headerLine3": "Executive Officer of Balrampur Municipal Corporation",
-        "headerLine4": "Balrampur Regional-C.G."
+        "headerLine4": "Balrampur Regional-C.G.",
+        "nameHindiSeal": "बलरामपुर"
       },
       "address": "Balrampur, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -1922,7 +1960,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "सरगुजा (छ.ग.)",
         "headerLine3": "Executive Officer of Surguja Municipal Corporation",
-        "headerLine4": "Surguja Regional-C.G."
+        "headerLine4": "Surguja Regional-C.G.",
+        "nameHindiSeal": "सरगुजा"
       },
       "address": "Surguja, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -1971,7 +2010,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "सूरजपुर (छ.ग.)",
         "headerLine3": "Executive Officer of Surjapur Municipal Corporation",
-        "headerLine4": "Surjapur Regional-C.G."
+        "headerLine4": "Surjapur Regional-C.G.",
+        "nameHindiSeal": "सूरजपुर"
       },
       "address": "Surjapur, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -2020,7 +2060,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "बालोदाबाज़ार-भाटापारा (छ.ग.)",
         "headerLine3": "Executive Officer of Balodabazar-Bhatapara Municipal Corporation",
-        "headerLine4": "Balodabazar-Bhatapara Regional-C.G."
+        "headerLine4": "Balodabazar-Bhatapara Regional-C.G.",
+        "nameHindiSeal": "बलौदाबाजार-भाटापारा"
       },
       "address": "Balodabazar-Bhatapara, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -2069,7 +2110,8 @@
         "headerLine1": "संयुक्त संचालक, क्षेत्रीय कार्यालय नगर तथा ग्राम निवेश,",
         "headerLine2": "बिलासपुर (छ.ग.)",
         "headerLine3": " ",
-        "headerLine4": "Joint Director of Town & Country Planning, Bilaspur Regional-C.G."
+        "headerLine4": "Joint Director of Town & Country Planning, Bilaspur Regional-C.G.",
+        "nameHindiSeal": "बिलासपुर"
       },
       "address": "New Composite Building, Collector Campus, Bilaspur (C.G.)",
       "contactNumber": "07752-443689",
@@ -2119,7 +2161,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "गौरेला-पेंड्रा-मरवाही (छ.ग.)",
         "headerLine3": "Executive Officer of Gaurela-Pendra-Marwahi Municipal Corporation",
-        "headerLine4": "Gaurela-Pendra-Marwahi Regional-C.G."
+        "headerLine4": "Gaurela-Pendra-Marwahi Regional-C.G.",
+        "nameHindiSeal": "गौरेला-पेण्ड्रा-मरवाही"
       },
       "address": "Gaurela-Pendra-Marwahi, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -2168,7 +2211,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "मुंगेली (छ.ग.)",
         "headerLine3": "Executive Officer of Mungeli Municipal Corporation",
-        "headerLine4": "Mungeli Regional-C.G."
+        "headerLine4": "Mungeli Regional-C.G.",
+        "nameHindiSeal": "मुंगेली"
       },
       "address": "Mungeli, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -2217,7 +2261,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "दंतेवाड़ा (छ.ग.)",
         "headerLine3": "Executive Officer of Dantewada Municipal Corporation",
-        "headerLine4": "Dantewada Regional-C.G."
+        "headerLine4": "Dantewada Regional-C.G.",
+        "nameHindiSeal": "दंतेवाड़ा"
       },
       "address": "Dantewada, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -2266,7 +2311,8 @@
         "headerLine1": "सहायक संचालक, नगर तथा ग्राम निवेश,",
         "headerLine2": "धमतरी (छ.ग.)",
         "headerLine3": " ",
-        "headerLine4": "Directorate of Town & Country Planning, Dhamtari Regional-C.G."
+        "headerLine4": "Directorate of Town & Country Planning, Dhamtari Regional-C.G.",
+        "nameHindiSeal": "धमतरी"
       },
       "address": "Composite Building, Room No. 35, 37, 39, Dhamtari (C.G.)",
       "contactNumber": "07722-2235050",
@@ -2316,7 +2362,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "बेमेतरा (छ.ग.)",
         "headerLine3": "Executive Officer of Bemetara Municipal Corporation",
-        "headerLine4": "Bemetara Regional-C.G."
+        "headerLine4": "Bemetara Regional-C.G.",
+        "nameHindiSeal": "बेमेतरा"
       },
       "address": "Bemetara, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -2365,7 +2412,8 @@
         "headerLine1": "संयुक्त संचालक, नगर तथा ग्राम निवेश,",
         "headerLine2": "दुर्ग (छ. ग.)",
         "headerLine3": " ",
-        "headerLine4": "Joint Director of Town & Country Planning, Durg Regional-C.G."
+        "headerLine4": "Joint Director of Town & Country Planning, Durg Regional-C.G.",
+        "nameHindiSeal": "दुर्ग"
       },
       "address": "Behind Collector Parisar, Mahaveer Nagar, Balak Bhawan Path, Durg (C.G.)",
       "contactNumber": "0788-2323716",
@@ -2415,7 +2463,8 @@
         "headerLine1": "कार्यालय नगर निगम, दुर्ग",
         "headerLine2": " ",
         "headerLine3": "Office of Durg Municipal Corporation",
-        "headerLine4": " "
+        "headerLine4": " ",
+        "nameHindiSeal": "दुर्ग"
       },
       "address": "Office of the Municipal Corporation Durg, Distt.- Durg (C.G.)",
       "contactNumber": "0788-2323716",
@@ -2465,7 +2514,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "बस्तर (छ.ग.)",
         "headerLine3": "Executive Officer of Bastar Municipal Corporation",
-        "headerLine4": "Bastar Regional-C.G."
+        "headerLine4": "Bastar Regional-C.G.",
+        "nameHindiSeal": "बस्तर"
       },
       "address": "Bastar, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -2514,7 +2564,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "बीजापुर (छ.ग.)",
         "headerLine3": "Executive Officer of Bijapur Municipal Corporation",
-        "headerLine4": "Bijapur Regional-C.G."
+        "headerLine4": "Bijapur Regional-C.G.",
+        "nameHindiSeal": "बीजापुर"
       },
       "address": "Bijapur, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -2563,7 +2614,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "कोंडागांव (छ.ग.)",
         "headerLine3": "Executive Officer of Kondagaon Municipal Corporation",
-        "headerLine4": "Kondagaon Regional-C.G."
+        "headerLine4": "Kondagaon Regional-C.G.",
+        "nameHindiSeal": "कोंडागांव"
       },
       "address": "Kondagaon, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -2612,7 +2664,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "नारायणपुर (छ.ग.)",
         "headerLine3": "Executive Officer of Narayanpur Municipal Corporation",
-        "headerLine4": "Narayanpur Regional-C.G."
+        "headerLine4": "Narayanpur Regional-C.G.",
+        "nameHindiSeal": "नारायणपुर"
       },
       "address": "Narayanpur, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -2661,7 +2714,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "सुकमा (छ.ग.)",
         "headerLine3": "Executive Officer of Sukma Municipal Corporation",
-        "headerLine4": "Sukma Regional-C.G."
+        "headerLine4": "Sukma Regional-C.G.",
+        "nameHindiSeal": "सुकमा"
       },
       "address": "Sukma, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -2710,7 +2764,8 @@
         "headerLine1": "सहायक संचालक, नगर तथा ग्राम निवेश,",
         "headerLine2": "जांजगीर चांपा (छ.ग.)",
         "headerLine3": " ",
-        "headerLine4": "Assistant Director of Town & Country Planning, Janjgir Champa Regional-C.G."
+        "headerLine4": "Assistant Director of Town & Country Planning, Janjgir Champa Regional-C.G.",
+        "nameHindiSeal": "जांजगीर-चांपा"
       },
       "address": "Diet Parisar, Janjgir Champa (C.G.)",
       "contactNumber": "07817-222295",
@@ -2760,7 +2815,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "सक्ती (छ.ग.)",
         "headerLine3": "Executive Officer of Sakti Municipal Corporation",
-        "headerLine4": "Sakti Regional-C.G."
+        "headerLine4": "Sakti Regional-C.G.",
+        "nameHindiSeal": "सक्ती"
       },
       "address": "Sakti, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -2809,7 +2865,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "जशपुर (छ.ग.)",
         "headerLine3": "Executive Officer of Jashpur Municipal Corporation",
-        "headerLine4": "Jashpur Regional-C.G."
+        "headerLine4": "Jashpur Regional-C.G.",
+        "nameHindiSeal": "जशपुर"
       },
       "address": "Jashpur, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -2858,7 +2915,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "कांकेर (छ.ग.)",
         "headerLine3": "Executive Officer of Kanker Municipal Corporation",
-        "headerLine4": "Kanker Regional-C.G."
+        "headerLine4": "Kanker Regional-C.G.",
+        "nameHindiSeal": "कांकेर"
       },
       "address": "Kanker, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -2907,7 +2965,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "कबीरधाम (छ.ग.)",
         "headerLine3": "Executive Officer of Kawardha Municipal Corporation",
-        "headerLine4": "Kawardha Regional-C.G."
+        "headerLine4": "Kawardha Regional-C.G.",
+        "nameHindiSeal": "कवर्धा"
       },
       "address": "Kawardha, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -2956,7 +3015,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "कोरबा (छ.ग.)",
         "headerLine3": "Executive Officer of Korba Municipal Corporation",
-        "headerLine4": "Korba Regional-C.G."
+        "headerLine4": "Korba Regional-C.G.",
+        "nameHindiSeal": "कोरबा"
       },
       "address": "Korba, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -3005,7 +3065,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "कोरिया (छ.ग.)",
         "headerLine3": "Executive Officer of Korea Municipal Corporation",
-        "headerLine4": "Korea Regional-C.G."
+        "headerLine4": "Korea Regional-C.G.",
+        "nameHindiSeal": "कोरिया"
       },
       "address": "Korea, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -3054,7 +3115,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "मनेन्द्रगढ़-चिरमिरी-भरतपुर (छ.ग.)",
         "headerLine3": "Executive Officer of Manendragarh-Chirimiri-Bharatpur Municipal Corporation",
-        "headerLine4": "Manendragarh-Chirimiri-Bharatpur Regional-C.G."
+        "headerLine4": "Manendragarh-Chirimiri-Bharatpur Regional-C.G.",
+        "nameHindiSeal": "मनेंद्रगढ़-चिरमिरी-भरतपुर"
       },
       "address": "Manendragarh-Chirimiri-Bharatpur, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -3103,7 +3165,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "महासमुंद (छ.ग.)",
         "headerLine3": "Executive Officer of Mahasamund Municipal Corporation",
-        "headerLine4": "Mahasamund Regional-C.G."
+        "headerLine4": "Mahasamund Regional-C.G.",
+        "nameHindiSeal": "महासमुंद"
       },
       "address": "Mahasamund, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -3152,7 +3215,8 @@
         "headerLine1": "उप संचालक, नगर तथा ग्राम निवेश,",
         "headerLine2": "रायगढ़ (छ.ग.)",
         "headerLine3": " ",
-        "headerLine4": "Deputy Director of Town & Country Planning, Raigarh Regional-C.G."
+        "headerLine4": "Deputy Director of Town & Country Planning, Raigarh Regional-C.G.",
+        "nameHindiSeal": "रायगढ़"
       },
       "address": "Mini Stadium, Near Collectorate, First Floor, Raigarh (C.G.)",
       "contactNumber": "07762-2226510",
@@ -3202,7 +3266,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "सारंगढ़-बिलाईगढ़ (छ.ग.)",
         "headerLine3": "Executive Officer of Sarangarh-Bilaigarh Municipal Corporation",
-        "headerLine4": "Sarangarh-Bilaigarh Regional-C.G."
+        "headerLine4": "Sarangarh-Bilaigarh Regional-C.G.",
+        "nameHindiSeal": "सारंगढ़-बिलाईगढ़"
       },
       "address": "Sarangarh-Bilaigarh, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -3251,7 +3316,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "रायपुर (छ.ग.)",
         "headerLine3": "Executive Officer of Raipur Municipal Corporation",
-        "headerLine4": "Raipur Regional-C.G."
+        "headerLine4": "Raipur Regional-C.G.",
+        "nameHindiSeal": "रायपुर"
       },
       "address": "Raipur, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -3300,7 +3366,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "गरियाबंद (छ.ग.)",
         "headerLine3": "Executive Officer of Gariyaband Municipal Corporation",
-        "headerLine4": "Gariyaband Regional-C.G."
+        "headerLine4": "Gariyaband Regional-C.G.",
+        "nameHindiSeal": "गरियाबंद"
       },
       "address": "Gariyaband, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -3349,7 +3416,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "खैरागढ़-छुईखदान-गंडई (छ.ग.)",
         "headerLine3": "Executive Officer of Kairagarh-Chhuikhadan-Gandai Municipal Corporation",
-        "headerLine4": "Kairagarh-Chhuikhadan-Gandai Regional-C.G."
+        "headerLine4": "Kairagarh-Chhuikhadan-Gandai Regional-C.G.",
+        "nameHindiSeal": "खैरागढ़-छुईखदान-गंडई"
       },
       "address": "Kairagarh-Chhuikhadan-Gandai, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -3398,7 +3466,8 @@
         "headerLine1": "कार्यपालन अभियंता , नगर निगम",
         "headerLine2": "मोहला-मानपुर-अम्बागढ़ चौकी (छ.ग.)",
         "headerLine3": "Executive Officer of Mohla-Manpur-Ambagarh Chowki Municipal Corporation",
-        "headerLine4": "Mohla-Manpur-Ambagarh Chowki Regional-C.G."
+        "headerLine4": "Mohla-Manpur-Ambagarh Chowki Regional-C.G.",
+        "nameHindiSeal": "मोहला-मानपुर-अंबागढ़ चौकी"
       },
       "address": "Mohla-Manpur-Ambagarh Chowki, Chhattisgarh",
       "contactNumber": "0772-0000000",
@@ -3447,7 +3516,8 @@
         "headerLine1": "उप संचालक, नगर तथा ग्राम निवेश,",
         "headerLine2": "राजनांदगांव (छ.ग.)",
         "headerLine3": " ",
-        "headerLine4": "Deputy Director of Town & Country Planning, Rajnandgaon Regional-C.G."
+        "headerLine4": "Deputy Director of Town & Country Planning, Rajnandgaon Regional-C.G.",
+        "nameHindiSeal": "राजनांदगांव"
       },
       "address": "Tehsil Office Campus, Baldev Bagh Road, Rajnandgaon (C.G.)",
       "contactNumber": "07744-2229390",
@@ -3497,7 +3567,8 @@
         "headerLine1": "सहायक संचालक, नगर तथा ग्राम निवेश,",
         "headerLine2": "बालोद (छ.ग.)",
         "headerLine3": " ",
-        "headerLine4": "Assistant Director of Town & Country Planning, Balod Regional-C.G."
+        "headerLine4": "Assistant Director of Town & Country Planning, Balod Regional-C.G.",
+        "nameHindiSeal": "बालोद"
       },
       "address": "Amapara, Balod (C.G.)",
       "contactNumber": "07749-223989",
