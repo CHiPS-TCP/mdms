@@ -93,7 +93,7 @@
         "municipalityName": "Ambikapur Municipal Corporation",
         "municipalityNameHindi": "क्षेत्रीय कार्यालय",
         "officerDesigHindi": "उप संचालक",
-        "officerDesig": "Executive Officer",
+        "officerDesig": "Deputy Director",
         "ddrName": "Ambikapur",
         "pwssb": false,
         "pwssbGrade": null,
@@ -298,12 +298,13 @@
         "pwssbGrade": null,
         "nameHindi": "आमापारा, बालोद (छ. ग.)",
         "municipalityNameHindi": "क्षेत्रीय कार्यालय",
-        "officerDesigHindi": "मुख्य नगर पालिका अधिकारी",
+        "officerDesigHindi": "सहायक संचालक",
         "nameHindiSeal": "बालोद",
         "headerLine1": "कार्यालय सहायक संचालक, नगर तथा ग्राम निवेश, क्षेत्रीय कार्यालय बालोद,",
         "headerLine2": "जिला - बालोद (छ.ग.)",
         "headerLine3": "Office of the Assistant Director, Town & Country Planning, Regional Office Balod,",
-        "headerLine4": "Dist. - Balod (C.G.)"
+        "headerLine4": "Dist. - Balod (C.G.)",
+        "officerDesig": "Assistant Director"
       },
       "address": "Amapara, Balod (C.G.)",
       "contactNumber": "07749-223989",
@@ -353,7 +354,8 @@
         "headerLine1": "कार्यालय सहायक संचालक, नगर तथा ग्राम निवेश, क्षेत्रीय कार्यालय बलौदाबाजार,",
         "headerLine2": "जिला - बलौदाबाजार (छ.ग.)",
         "headerLine3": "Office of the Assistant Director, Town & Country Planning, Regional Office Balodabazar,",
-        "headerLine4": "Dist. - Balodabazar (C.G.)"
+        "headerLine4": "Dist. - Balodabazar (C.G.)",
+        "officerDesig": "Assistant Director"
       },
       "address": "Old Election Office, Collector Campus, Balodabazar (C.G.)",
       "contactNumber": "07727-223224",
@@ -402,7 +404,8 @@
         "headerLine1": "कार्यालय संयुक्त संचालक, नगर तथा ग्राम निवेश, क्षेत्रीय कार्यालय बिलासपुर,",
         "headerLine2": "जिला - बिलासपुर (छ.ग.)",
         "headerLine3": "Office of the Joint Director, Town & Country Planning, Regional Office Bilaspur,",
-        "headerLine4": "Dist. - Bilaspur (C.G.)"
+        "headerLine4": "Dist. - Bilaspur (C.G.)",
+        "officerDesig": "Joint Director"
       },
       "address": "New Composite Building, Collector Campus, Bilaspur (C.G.)",
       "contactNumber": "07752-443689",
@@ -704,7 +707,8 @@
         "headerLine1": "कार्यालय सहायक संचालक, नगर तथा ग्राम निवेश, क्षेत्रीय कार्यालय दंतेवाड़ा,",
         "headerLine2": "जिला - दंतेवाड़ा (छ.ग.)",
         "headerLine3": "Office of the Assistant Director, Town & Country Planning, Regional Office Dantewada,",
-        "headerLine4": "Dist. - Dantewada (C.G.)"
+        "headerLine4": "Dist. - Dantewada (C.G.)",
+        "officerDesig": "Assistant Director"
       },
       "address": "Ground Floor Room No .- 44 Joint District Office, Building, Dantewada (C.G.)494449",
       "contactNumber": "-",
@@ -753,7 +757,8 @@
         "headerLine1": "कार्यालय उप संचालक, नगर तथा ग्राम निवेश, क्षेत्रीय कार्यालय धमतरी,",
         "headerLine2": "जिला - धमतरी (छ.ग.)",
         "headerLine3": "Office of the Deputy Director, Town & Country Planning, Regional Office Dhamtari,",
-        "headerLine4": "Dist. - Dhamtari (C.G.)"
+        "headerLine4": "Dist. - Dhamtari (C.G.)",
+        "officerDesig": "Deputy Director"
       },
       "address": "Composite Building, Room No. 35, 37, 39, Dhamtari (C.G.)",
       "contactNumber": "07722-2235050",
@@ -854,7 +859,8 @@
         "headerLine1": "कार्यालय संयुक्त संचालक, नगर तथा ग्राम निवेश, क्षेत्रीय कार्यालय दुर्ग,",
         "headerLine2": "जिला - दुर्ग (छ.ग.)",
         "headerLine3": "Office of the Joint Director, Town & Country Planning, Regional Office Durg,",
-        "headerLine4": "Dist. - Durg (C.G.)"
+        "headerLine4": "Dist. - Durg (C.G.)",
+        "officerDesig": "Joint Director"
       },
       "address": "Behind Collector Parisar, Mahaveer Nagar, Balak Bhawan Path, Durg (C.G.)",
       "contactNumber": "0788-2323716",
@@ -904,7 +910,8 @@
         "headerLine1": "कार्यालय उप संचालक, नगर तथा ग्राम निवेश, क्षेत्रीय कार्यालय जगदलपुर,",
         "headerLine2": "जिला - जगदलपुर (छ.ग.)",
         "headerLine3": "Office of the Deputy Director, Town & Country Planning, Regional Office Jagdalpur,",
-        "headerLine4": "Dist. - Jagdalpur (C.G.)"
+        "headerLine4": "Dist. - Jagdalpur (C.G.)",
+        "officerDesig": "Deputy Director"
       },
       "address": "Second Floor, Room No. 29, 30, 31, Collectorate Campus, Jagdalpur (C.G.)",
       "contactNumber": "07782-223838",
@@ -1106,7 +1113,8 @@
         "headerLine1": "कार्यालय सहायक संचालक, नगर तथा ग्राम निवेश, क्षेत्रीय कार्यालय कांकेर,",
         "headerLine2": "जिला - कांकेर (छ.ग.)",
         "headerLine3": "Office of the Assistant Director, Town & Country Planning, Regional Office Kanker,",
-        "headerLine4": "Dist. - Kanker (C.G.)"
+        "headerLine4": "Dist. - Kanker (C.G.)",
+        "officerDesig": "Assistant Director"
       },
       "address": "Composite Building Room No. 10, Kanker (C.G.)",
       "contactNumber": "9753163015",
@@ -1154,7 +1162,8 @@
         "headerLine1": "कार्यालय सहायक संचालक, नगर तथा ग्राम निवेश, क्षेत्रीय कार्यालय कवर्धा,",
         "headerLine2": "जिला - कवर्धा (छ.ग.)",
         "headerLine3": "Office of the Assistant Director, Town & Country Planning, Regional Office Kawardha,",
-        "headerLine4": "Dist. - Kawardha (C.G.)"
+        "headerLine4": "Dist. - Kawardha (C.G.)",
+        "officerDesig": "Assistant Director"
       },
       "address": "Kawardha, Chhattisgarh",
       "contactNumber": null,
@@ -1203,7 +1212,8 @@
         "headerLine1": "कार्यालय उप संचालक, नगर तथा ग्राम निवेश, क्षेत्रीय कार्यालय कोरबा,",
         "headerLine2": "जिला - कोरबा (छ.ग.)",
         "headerLine3": "Office of the Deputy Director, Town & Country Planning, Regional Office Korba,",
-        "headerLine4": "Dist. - Korba (C.G.)"
+        "headerLine4": "Dist. - Korba (C.G.)",
+        "officerDesig": "Deputy Director"
       },
       "address": "Rampur, Korba Dist. Korba (C.G.)",
       "contactNumber": "0775-2221158",
@@ -1303,7 +1313,8 @@
         "headerLine1": "कार्यालय सहायक संचालक, नगर तथा ग्राम निवेश, क्षेत्रीय कार्यालय कोरिया,",
         "headerLine2": "जिला - कोरिया (छ.ग.)",
         "headerLine3": "Office of the Assistant Director, Town & Country Planning, Regional Office Korea,",
-        "headerLine4": "Dist. - Korea (C.G.)"
+        "headerLine4": "Dist. - Korea (C.G.)",
+        "officerDesig": "Assistant Director"
       },
       "address": "Add - Collectorate Parisar, First Floor Room No 70 71 72 73 Dist - Koriya (C.G.) Pin -497335",
       "contactNumber": "07836-234080",
@@ -1344,8 +1355,8 @@
         "regionCode": "CG",
         "municipalityName": "Mahasamund Municipal Council",
         "municipalityNameHindi": "नगर पालिका परिषद",
-        "officerDesigHindi": "मुख्य नगर पालिका अधिकारी",
-        "officerDesig": "Chief Municipal Officer",
+        "officerDesigHindi": "सहायक संचालक",
+        "officerDesig": "Assistant Director",
         "ddrName": "Mahasamund",
         "pwssb": false,
         "pwssbGrade": null,
@@ -1707,7 +1718,8 @@
         "headerLine1": "कार्यालय उप संचालक, नगर तथा ग्राम निवेश, क्षेत्रीय कार्यालय राजनांदगांव,",
         "headerLine2": "जिला - राजनांदगांव (छ.ग.)",
         "headerLine3": "Office of the Deputy Director, Town & Country Planning, Regional Office Rajnandgaon,",
-        "headerLine4": "Dist. - Rajnandgaon (C.G.)"
+        "headerLine4": "Dist. - Rajnandgaon (C.G.)",
+        "officerDesig": "Deputy Director"
       },
       "address": "Tehsil Office Campus, Baldev Bagh Road, Rajnandgaon (C.G.)",
       "contactNumber": "07744-2229390",
