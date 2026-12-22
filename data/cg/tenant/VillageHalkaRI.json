@@ -6451,14 +6451,14 @@
     },
     {
       "code": "KHAPRI_KUTELA",
-      "name": "Khapri (Kutela)",
+      "name": "Khapri",
       "active": true,
       "halkaNumber": "00023",
       "riNumber": "13"
     },
     {
       "code": "KHAPRI_SILODA",
-      "name": "Khapri (Siloda)",
+      "name": "Khapri",
       "active": true,
       "halkaNumber": null,
       "riNumber": null
