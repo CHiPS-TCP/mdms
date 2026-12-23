@@ -124,7 +124,7 @@
           "plotUse": "ASSEMBLY_HALL_1",
           "code": "Assembly-1 (A1)",
           "subUses": [
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "MARRIAGE_HALL (D-MCH)",
             "EXHIBITION_HALL (D-AS1)",
             "AUDITORIUM (D-AS1)"
@@ -385,8 +385,7 @@
             "RECREATIONAL CLUB (I-H)",
             "RESORT (B-E1)",
             "RESORT (J-J)",
-            "RESTAURANT (G-S)",
-            "RESTAURANT (H-A1C)",
+            "RESTAURANT (F-RT)",
             "AUTO SUPPLY STORE AND SHOW ROOM FOR MOTOR VEHICLES AND MACHINERY",
             "AUTOMOBILE SERVICE AND REPAIRING STATION",
             "BUSINESS OFFICE",
@@ -403,7 +402,6 @@
             "MULTIPLEX",
             "RECREATIONAL CLUB",
             "RESORT",
-            "RESTAURANT",
             "WORKSHOPS AND GARAGES",
             "DAIRY AND POULTRY FARM",
             "MOTOR DRIVING TRAINING CENTER"
@@ -502,7 +500,7 @@
             "CLINIC",
             "CLINICAL LABORATORY",
             "COACHING CENTRES",
-            "COMMUNITY HALL",
+            "COMMUNITY HALL (D-AS1)",
             "CONVENTION CENTRE",
             "CRÈCHE AND DAY CARE CENTRE",
             "CULTURAL AND INFORMATION CENTER AND CULTURAL TRAINING",
@@ -729,7 +727,7 @@
           "plotUse": "ASSEMBLY_HALL_1",
           "code": "Assembly-1 (A1)",
           "subUses": [
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "MARRIAGE_HALL (D-MCH)",
             "EXHIBITION_HALL (D-AS1)",
             "AUDITORIUM (D-AS1)"
@@ -1051,7 +1049,7 @@
           "plotUse": "ASSEMBLY_HALL_1",
           "code": "Assembly-1 (A1)",
           "subUses": [
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "MARRIAGE_HALL (D-MCH)",
             "EXHIBITION_HALL (D-AS1)",
             "AUDITORIUM (D-AS1)"
@@ -1373,7 +1371,7 @@
           "plotUse": "ASSEMBLY_HALL_1",
           "code": "Assembly-1 (A1)",
           "subUses": [
-            "COMMUNITY_HALLS (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "MARRIAGE_HALLS (D-MCH)",
             "EXHIBITION_HALLS (D-AS1)",
             "AUDITORIUMS (D-AS1)"
@@ -1711,7 +1709,7 @@
           "plotUse": "ASSEMBLY_HALL_1",
           "code": "Assembly-1 (A1)",
           "subUses": [
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "MARRIAGE_HALL (D-MCH)",
             "EXHIBITION_HALL (D-AS1)",
             "AUDITORIUM (D-AS1)"
@@ -2033,7 +2031,7 @@
           "plotUse": "ASSEMBLY_HALL_1",
           "code": "Assembly-1 (A1)",
           "subUses": [
-            "COMMUNITY_HALLS (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "MARRIAGE_HALLS (D-MCH)",
             "EXHIBITION_HALLS (D-AS1)",
             "AUDITORIUMS (D-AS1)"
@@ -2373,7 +2371,7 @@
           "plotUse": "ASSEMBLY_HALL_1",
           "code": "Assembly-1 (A1)",
           "subUses": [
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "MARRIAGE_HALL (D-MCH)",
             "EXHIBITION_HALL (D-AS1)",
             "AUDITORIUM (D-AS1)"
@@ -2707,7 +2705,7 @@
           "plotUse": "ASSEMBLY_HALL_1",
           "code": "Assembly-1 (A1)",
           "subUses": [
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "MARRIAGE_HALL (D-MCH)",
             "EXHIBITION_HALL (D-AS1)",
             "AUDITORIUM (D-AS1)"
@@ -3044,7 +3042,7 @@
           "plotUse": "ASSEMBLY_HALL_1",
           "code": "Assembly-1 (A1)",
           "subUses": [
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "MARRIAGE_HALL (D-MCH)",
             "EXHIBITION_HALL (D-AS1)",
             "AUDITORIUM (D-AS1)"
@@ -3374,7 +3372,7 @@
           "plotUse": "ASSEMBLY_HALL_1",
           "code": "Assembly-1 (A1)",
           "subUses": [
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "MARRIAGE_HALL (D-MCH)",
             "EXHIBITION_HALL (D-AS1)",
             "AUDITORIUM (D-AS1)"
@@ -3727,7 +3725,7 @@
           "plotUse": "ASSEMBLY_HALL_1",
           "code": "Assembly-1 (A1)",
           "subUses": [
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "MARRIAGE_HALL (D-MCH)",
             "EXHIBITION_HALL (D-AS1)",
             "AUDITORIUM (D-AS1)"
@@ -4063,7 +4061,7 @@
           "plotUse": "ASSEMBLY_HALL_1",
           "code": "Assembly-1 (A1)",
           "subUses": [
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "MARRIAGE_HALL (D-MCH)",
             "EXHIBITION_HALL (D-AS1)",
             "AUDITORIUM (D-AS1)"
@@ -4314,7 +4312,7 @@
             "EXHIBITION_HALL (D-AS1)",
             "MUSIC,_DANCE_DRAMA_TRAINING_CENTRE (D-AS2)",
             "ART_CENTRE (D-AS2)",
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "CULTURAL_PROMOTION_CENTRE (D-AS2)",
             "MARRIAGE_HALL (D-MCH)",
             "CINEMA_HALL (D-CA)",
@@ -4798,7 +4796,6 @@
             "OPEN_AIR_THEATRE (D-AS2)",
             "SHOOTING_RANGES (F-SM)",
             "CHILDREN’S_TRAFFIC_PARK (S-SAS)",
-            "COMMUNITY_HALL (D-MCH)",
             "GYMNASIUM (S-SAS)"
           ]
         },
@@ -4934,7 +4931,7 @@
           "code": "ASSEMBLY- (A)",
           "subUses": [
             "ART_CENTRE (D-AS1)",
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "CULTURAL_PROMOTION_CENTRE (D-AS2)",
             "GOVERNMENT_AND_SEMI_GOVERNMENT_OFFICES (C-I)",
             "MARRIAGE_HALL (D-MCH)",
@@ -5351,7 +5348,6 @@
             "PUBLIC_UTILITIES_&_SERVICES (NA)",
             "CHILDREN’S_TRAFFIC_PARK (S-SAS)",
             "COMMERCIAL_OFFICES (F-C2)",
-            "COMMUNITY_HALL (D-MCH)",
             "GROUP_HOUSING (A-AF)",
             "HOSTELS (A-H)",
             "NIGHT_SHELTERS (A-DNS)",
@@ -5403,7 +5399,7 @@
           "plotUse": "ASSEMBLY- (A)",
           "code": "ASSEMBLY- (A)",
           "subUses": [
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "CULTURAL_PROMOTION_CENTRE (D-AS2)",
             "DHARAMSHALAS (A-DNS)",
             "EXHIBITION_HALL (D-AS1)",
@@ -5920,7 +5916,7 @@
             "CULTURAL_INSTITUTIONS (D-MCH)",
             "EXHIBITION_GALLERY (D-AS2)",
             "AUDITORIUM (D-AS1)",
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "CULTURAL_HALL (D-MCH)",
             "CINEMA (D-CA)",
             "MULTIPLEX (D-M)",
@@ -6175,7 +6171,7 @@
           "subUses": [
             "ART_GALLERY (D-AS2)",
             "AUDITORIUM (D-AS1)",
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "CULTURAL_HALL (D-MCH)",
             "EXHIBITION_GALLERY (D-AS2)",
             "MARRIAGE_HALL (D-MCH)",
@@ -6426,7 +6422,7 @@
           "subUses": [
             "ART_GALLERY (D-AS2)",
             "AUDITORIUM (D-AS1)",
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "CULTURAL_HALL (D-MCH)",
             "CULTURAL_PROPAGATION_CENTERS (D-MCH)",
             "EXHIBITION_GALLERY (D-AS2)",
@@ -6679,7 +6675,7 @@
           "subUses": [
             "ART_GALLERY (D-AS2)",
             "AUDITORIUM (D-AS1)",
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "CULTURAL_HALL (D-MCH)",
             "EXHIBITION_GALLERY (D-AS2)",
             "MARRIAGE_HALL (D-MCH)",
@@ -6959,7 +6955,7 @@
             "EXHIBITION_GALLERY (D-AS2)",
             "MARRIAGE_HALL (D-MCH)",
             "AUDITORIUM (D-AS1)",
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "CULTURAL_HALL (D-MCH)",
             "RELIGIOUS_HALL (J-J)",
             "CULTURAL_PROMOTION_CENTRE (D-MCH)",
@@ -7260,7 +7256,7 @@
           "subUses": [
             "ART_GALLERY (D-AS2)",
             "AUDITORIUM (D-AS1)",
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "CULTURAL_HALL (D-MCH)",
             "CULTURAL_PROPAGATION_CENTERS (D-MCH)",
             "EXHIBITION_GALLERY (D-AS2)",
@@ -7875,7 +7871,7 @@
           "subUses": [
             "ART_GALLERY (D-AS2)",
             "AUDITORIUM (D-AS1)",
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "CULTURAL_HALL (D-MCH)",
             "EXHIBITION_GALLERY (D-AS2)",
             "MARRIAGE_HALL (D-MCH)",
@@ -8186,7 +8182,7 @@
             "ART_GALLERIES (D-AS2)",
             "ART_GALLERY (D-AS2)",
             "AUDITORIUM (D-AS1)",
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "CULTURAL_HALL (D-MCH)",
             "EXHIBITION_GALLERY (D-AS2)",
             "MARRIAGE_HALL (D-MCH)",
@@ -8461,7 +8457,7 @@
           "subUses": [
             "ART GALLERY (D-AS2)",
             "AUDITORIUM (D-AS1)",
-            "COMMUNITY HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "CULTURAL HALL (D-MCH)",
             "EXHIBITION GALLERY (D-AS2)",
             "MARRIAGE HALL (D-MCH)",
@@ -8787,7 +8783,7 @@
           "plotUse": "ASSEMBLY_HALL_1",
           "code": "Assembly-1 (A1)",
           "subUses": [
-            "COMMUNITY_HALL (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "MARRIAGE_HALL (D-MCH)",
             "EXHIBITION_HALL (D-AS1)",
             "AUDITORIUM (D-AS1)"
@@ -9259,7 +9255,7 @@
             "YOGA_EXHIBITION (NA)",
             "ART_CENTERS_GALLERIES (NA)",
             "MEDITATION_CENTERS (NA)",
-            "COMMUNITY_HALLS (D-MCH)",
+            "COMMUNITY_HALL (D-AS1)",
             "MUSIC_DANCE_AND_DRAMA_CENTERS (NA)",
             "AUDITORIUMS (D-AS1)",
             "CULTURAL_PROMOTION_CENTERS (D-AS2)",
