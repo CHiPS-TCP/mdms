@@ -154,12 +154,49 @@
 							}
 						]
 					},
-					"subPlote": {
+					"subPlotArea": {
 						"mandatory": true,
 						"type": "SLAB",
 						"valueType": "DOUBLE",
 						"unit": "m",
 						"value": 300.0
+					},
+						"subPlotWidth": {
+						"mandatory": true,
+						"type": "SIMPLE",
+						"valueType": "DOUBLE",
+						"unit": "m",
+						"value": 0.0
+					},
+					"plottedArea": {
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "DOUBLE",
+						"unit": "%",
+						"percentage": 60
+					},
+					"circulationArea": {
+						"mandatory":true,
+						"type": "SLAB",
+						"valueType": "DOUBLE",
+						"unit": "%",
+						"percentage": 25
+					},
+					"ewsArea": {
+						"mandatory":true,
+						"type": "SLAB",
+						"valueType": "DOUBLE",
+						"unit": "%",
+						"percentageOfArea": 10,
+						"percentageOfCount": 9
+					},
+					"ligArea": {
+						"mandatory":true,
+						"type": "SLAB",
+						"valueType": "DOUBLE",
+						"unit": "%",
+						"percentageOfArea": 5,
+						"percentageOfCount": 4
 					}
 				},
 				{
