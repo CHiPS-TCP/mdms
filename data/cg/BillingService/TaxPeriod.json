@@ -2,7 +2,199 @@
   "tenantId": "cg",
   "moduleName": "BillingService",
   "TaxPeriod": [
-     {
+	{
+      "fromDate": 1711909800000,
+      "toDate": 1743445799000,
+      "periodCycle": "ANNUAL",
+      "service": "LAYOUT.PAY1",
+      "code": "LAYOUT_PROCESSING_FEE",
+      "financialYear": "2024-25"
+    },
+    {
+      "fromDate": 1711909800000,
+      "toDate": 1743445799000,
+      "periodCycle": "ANNUAL",
+      "service": "LAYOUT.PAY1",
+      "code": "LAYOUT_APPLICATION_FEE",
+      "financialYear": "2024-25"
+    },
+    {
+      "fromDate": 1711909800000,
+      "toDate": 1743445799000,
+      "periodCycle": "ANNUAL",
+      "service": "LAYOUT.PAY2",
+      "code": "LAYOUT_PERMISSION_FEE",
+      "financialYear": "2024-25"
+    },
+    {
+      "fromDate": 1711909800000,
+      "toDate": 1743445799000,
+      "periodCycle": "ANNUAL",
+      "service": "BPA.PAY1",
+      "code": "BPA_PROCESSING_FEE",
+      "financialYear": "2024-25"
+    },
+    {
+      "fromDate": 1711909800000,
+      "toDate": 1743445799000,
+      "periodCycle": "ANNUAL",
+      "service": "BPA.PAY1",
+      "code": "BPA_APPLICATION_FEE",
+      "financialYear": "2024-25"
+    },
+    {
+      "fromDate": 1711909800000,
+      "toDate": 1743445799000,
+      "periodCycle": "ANNUAL",
+      "service": "BPA.PAY2",
+      "code": "BPA_PERMISSION_FEE",
+      "financialYear": "2024-25"
+    },
+    {
+      "fromDate": 1680287400000,
+      "toDate": 1711909799000,
+      "periodCycle": "ANNUAL",
+      "service": "LAYOUT.PAY1",
+      "code": "LAYOUT_PROCESSING_FEE",
+      "financialYear": "2023-24"
+    },
+    {
+      "fromDate": 1680287400000,
+      "toDate": 1711909799000,
+      "periodCycle": "ANNUAL",
+      "service": "LAYOUT.PAY1",
+      "code": "LAYOUT_APPLICATION_FEE",
+      "financialYear": "2023-24"
+    },
+    {
+      "fromDate": 1680287400000,
+      "toDate": 1711909799000,
+      "periodCycle": "ANNUAL",
+      "service": "LAYOUT.PAY2",
+      "code": "LAYOUT_PERMISSION_FEE",
+      "financialYear": "2023-24"
+    },
+    {
+      "fromDate": 1680287400000,
+      "toDate": 1711909799000,
+      "periodCycle": "ANNUAL",
+      "service": "BPA.PAY1",
+      "code": "BPA_PROCESSING_FEE",
+      "financialYear": "2023-24"
+    },
+    {
+      "fromDate": 1680287400000,
+      "toDate": 1711909799000,
+      "periodCycle": "ANNUAL",
+      "service": "BPA.PAY1",
+      "code": "BPA_APPLICATION_FEE",
+      "financialYear": "2023-24"
+    },
+    {
+      "fromDate": 1680287400000,
+      "toDate": 1711909799000,
+      "periodCycle": "ANNUAL",
+      "service": "BPA.PAY2",
+      "code": "BPA_PERMISSION_FEE",
+      "financialYear": "2023-24"
+    },
+    {
+      "fromDate": 1648751400000,
+      "toDate": 1680287399000,
+      "periodCycle": "ANNUAL",
+      "service": "LAYOUT.PAY1",
+      "code": "LAYOUT_PROCESSING_FEE",
+      "financialYear": "2022-23"
+    },
+    {
+      "fromDate": 1648751400000,
+      "toDate": 1680287399000,
+      "periodCycle": "ANNUAL",
+      "service": "LAYOUT.PAY1",
+      "code": "LAYOUT_APPLICATION_FEE",
+      "financialYear": "2022-23"
+    },
+    {
+      "fromDate": 1648751400000,
+      "toDate": 1680287399000,
+      "periodCycle": "ANNUAL", 
+      "service": "LAYOUT.PAY2",
+      "code": "LAYOUT_PERMISSION_FEE",
+      "financialYear": "2022-23"
+    },
+    {
+      "fromDate": 1648751400000,
+      "toDate": 1680287399000,
+      "periodCycle": "ANNUAL",
+      "service": "BPA.PAY1",
+      "code": "BPA_PROCESSING_FEE",
+      "financialYear": "2022-23"
+    },
+    {
+      "fromDate": 1648751400000,
+      "toDate": 1680287399000,
+      "periodCycle": "ANNUAL",
+      "service": "BPA.PAY1",
+      "code": "BPA_APPLICATION_FEE",
+      "financialYear": "2022-23"
+    },
+    {
+      "fromDate": 1648751400000,
+      "toDate": 1680287399000,
+      "periodCycle": "ANNUAL",
+      "service": "BPA.PAY2",
+      "code": "BPA_PERMISSION_FEE",
+      "financialYear": "2022-23"
+    },
+    {
+      "fromDate": 1617215400000,
+      "toDate": 1648751399000,
+      "periodCycle": "ANNUAL",
+      "service": "LAYOUT.PAY1",
+      "code": "LAYOUT_PROCESSING_FEE",
+      "financialYear": "2021-22"
+    },
+    {
+      "fromDate": 1617215400000,
+      "toDate": 1648751399000,
+      "periodCycle": "ANNUAL",
+      "service": "LAYOUT.PAY1",
+      "code": "LAYOUT_APPLICATION_FEE",
+      "financialYear": "2021-22"
+    },
+    {
+      "fromDate": 1617215400000,
+      "toDate": 1648751399000,
+      "periodCycle": "ANNUAL",
+      "service": "LAYOUT.PAY2",
+      "code": "LAYOUT_PERMISSION_FEE",
+      "financialYear": "2021-22"
+    },
+    {
+      "fromDate": 1617215400000,
+      "toDate": 1648751399000,
+      "periodCycle": "ANNUAL",
+      "service": "BPA.PAY1",
+      "code": "BPA_PROCESSING_FEE",
+      "financialYear": "2021-22"
+    },
+    {
+      "fromDate": 1617215400000,
+      "toDate": 1648751399000,
+      "periodCycle": "ANNUAL",
+      "service": "BPA.PAY1",
+      "code": "BPA_APPLICATION_FEE",
+      "financialYear": "2021-22"
+    },
+    {
+      "fromDate": 1617215400000,
+      "toDate": 1648751399000,
+      "periodCycle": "ANNUAL",
+      "service": "BPA.PAY2",
+      "code": "BPA_PERMISSION_FEE",
+      "financialYear": "2021-22"
+    },
+    {
       "fromDate": 1617215400000,
       "toDate": 1648751399000,
       "periodCycle": "ANNUAL",
