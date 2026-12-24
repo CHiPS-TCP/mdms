@@ -19701,6 +19701,13 @@
       "riNumber": "03"
     },
     {
+      "code": "SEONI",
+      "name": "Seoni",
+      "active": true,
+      "halkaNumber": null,
+      "riNumber": null
+    },
+    {
       "code": "CHIKHLAKASA",
       "name": "Chikhlakasa",
       "active": true,

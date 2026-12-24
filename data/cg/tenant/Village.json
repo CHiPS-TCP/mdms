@@ -1821,6 +1821,12 @@
           "name": "Umradah",
           "active": true,
           "villageCode": "443200"
+        },
+        {
+          "code": "SEONI",
+          "name": "Seoni",
+          "active": true,
+          "villageCode": "443209"
         }
       ]
     },
