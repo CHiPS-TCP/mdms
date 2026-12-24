@@ -2354,6 +2354,13 @@
               "active": true,
               "halkaNumber": "",
               "riNumber": ""
+            },
+            {
+              "code": "SEONI",
+              "name": "Seoni",
+              "active": true,
+              "halkaNumber": "",
+              "riNumber": ""
             }
           ]
         },

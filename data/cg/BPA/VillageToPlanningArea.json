@@ -2793,6 +2793,16 @@
       ]
     },
     {
+      "tehsilCode": "BALOD",
+      "villageCode": "SEONI",
+      "planningAreas": [
+        {
+          "planningAreaCode": "BALOD_MASTER_PLAN",
+          "planningAreaName": "Balod Master Plan"
+        }
+      ]
+    },
+    {
       "tehsilCode": "DONDI",
       "villageCode": "CHIKHLAKASA",
       "planningAreas": [
