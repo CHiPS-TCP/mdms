@@ -4,6 +4,7 @@
   "MCToVillageMapping": [
     {
       "name": "Raipur Municipal Corporation",
+      "district": "RAIPUR",
       "village": [
         "Amalidih",
         "Amasivani",
@@ -51,6 +52,7 @@
     },
     {
       "name": "Birgaon Municipal Corporation",
+      "district": "RAIPUR",
       "village": [
         "Achholi-2",
         "Birgaon",
@@ -64,6 +66,7 @@
     },
     {
       "name": "Durg Municipal Corporation",
+      "district": "DURG",
       "village": [
         "Durg",
         "Kasaridih",
@@ -80,6 +83,7 @@
     },
     {
       "name": "Bhilai Municipal Corporation",
+      "district": "DURG",
       "village": [
         "Kurud",
         "Khamhariya",
@@ -95,6 +99,7 @@
     },
     {
       "name": "Risali Municipal Corporation",
+      "district": "DURG",
       "village": [
         "Risali",
         "Madoda",
@@ -108,6 +113,7 @@
     },
     {
       "name": "Bhilai-Charoda Municipal Corporation",
+      "district": "DURG",
       "village": [
         "Charoda",
         "Aklordih",
@@ -128,6 +134,7 @@
     },
     {
       "name": "Korba Municipal Corporation",
+      "district": "KORBA",
       "village": [
         "Korba",
         "Kohdia",
@@ -191,6 +198,7 @@
     },
     {
       "name": "Bilaspur Municipal Corporation",
+      "district": "BILASPUR",
       "village": [
         "Kududanda",
         "Chantapara",
@@ -223,6 +231,7 @@
     },
     {
       "name": "Raigarh Municipal Corporation",
+      "district": "RAIGARH",
       "village": [
         "Amlibhaina",
         "Bade Atarmuda",
@@ -250,6 +259,7 @@
     },
     {
       "name": "Rajnandgaon Municipal Corporation",
+      "district": "RAJNANDGAON",
       "village": [
         "Rajnandgaon",
         "Motipur",
@@ -271,6 +281,7 @@
     },
     {
       "name": "Ambikapur Municipal Corporation",
+      "district": "SURGUJA",
       "village": [
         "Ambikapur",
         "Mayapur",
@@ -289,6 +300,7 @@
     },
     {
       "name": "Jagdalpur Municipal Corporation",
+      "district": "BASTAR",
       "village": [
         "Jagdalpur",
         "Aghanpur",
@@ -306,6 +318,7 @@
     },
     {
       "name": "Dhamtari Municipal Corporation",
+      "district": "DHAMTARI",
       "village": [
         "Dhamtari",
         "Soridbhat",
@@ -316,6 +329,7 @@
     },
     {
       "name": "Chirmiri Municipal Corporation",
+      "district": "KOREA",
       "village": [
         "Bhukbhuki",
         "Khongapani"
