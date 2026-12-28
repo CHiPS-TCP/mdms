@@ -1354,7 +1354,7 @@
         "code": "MAS",
         "regionCode": "CG",
         "municipalityName": "Mahasamund Municipal Council",
-        "municipalityNameHindi": "नगर पालिका परिषद",
+        "municipalityNameHindi": "क्षेत्रीय कार्यालय",
         "officerDesigHindi": "सहायक संचालक",
         "officerDesig": "Assistant Director",
         "ddrName": "Mahasamund",
@@ -1823,11 +1823,11 @@
         "headerLine3": "Office of the Commissioner, Raipur Municipal Corporation,",
         "headerLine4": "Dist. - Raipur Municipal Corporation (C.G.)"
       },
-      "address": "Office of Raipur Municipal Corporation\nHead Office, GandhiSadan, Near Rang Mandir,\nChotapara, Raipur (C.G.)",
+      "address": "Govind Sarang Complex\nR.D.A. Building, 2nd Floor,\nNew Rajendra Nagar, Raipur (C.G.), Raipur - 492 001",
       "contactNumber": "0771-2535780, 90",
       "PGRMasterContact": null,
       "fax": "0771-72227395",
-      "addressHindi": "नगर निगम मुख्यालय, नया प्रशासनिक भवन, छोटा पारा, गांधी चौक, रायपुर (छ.ग.)"
+      "addressHindi": "गोविन्द सारंग परिसर,\n आर.डी.ए. भवन,\n द्वितीय तल, न्यू राजेन्द्र नगर,\n रायपुर (छ.ग.), रायपुर - 492 001"
     },
     {
       "code": "cg.birgaonmc",
