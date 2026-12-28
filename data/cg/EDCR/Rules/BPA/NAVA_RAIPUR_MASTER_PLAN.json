@@ -23108,7 +23108,11 @@
 								"value": 8
 							}
 						}
-					}
+					},
+					"FAR": {
+                        "type": "SIMPLE",
+                        "value": 1.2
+                    }
 				},
 				{
 					"OccupancyType": "G-SI",
@@ -23125,6 +23129,10 @@
 							"max": 0
 						}
 					},
+					"FAR": {
+                        "type": "SIMPLE",
+                        "value": 1.2
+                    },
 					"siteCoverage": [
 						{
 							"type": "SLAB",
