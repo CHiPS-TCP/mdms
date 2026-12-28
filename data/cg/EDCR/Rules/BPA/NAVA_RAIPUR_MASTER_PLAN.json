@@ -23108,7 +23108,11 @@
 								"value": 8
 							}
 						}
-					}
+					},
+					"FAR": {
+                        "type": "SIMPLE",
+                        "value": 1.2
+                    }
 				},
 				{
 					"OccupancyType": "G-SI",
@@ -24382,7 +24386,11 @@
 								"value": 8
 							}
 						}
-					}
+					},
+					"FAR": {
+                        "type": "SIMPLE",
+                        "value": 1.2
+                    }
 				},
 				{
 					"OccupancyType": "I",
