@@ -7901,6 +7901,10 @@
 							"max": 0
 						}
 					},
+					"FAR": {
+						"type": "SIMPLE",
+						"value": 1.5
+					},
 					"siteCoverage": {
 						"type": "SLAB",
 						"useVariable": "buildingHeight",
@@ -8171,57 +8175,54 @@
 								"value": [
 									{
 										"min": 0,
-										"max": 9.5,
-										"type": "SLAB",
-										"useVariable": "plotDepth",
-										"value": [
-											{
-												"min": 0,
-												"max": 6.09,
-												"value": 1
-											},
-											{
-												"min": 6.10,
-												"max": 9.14,
-												"value": 1.25
-											},
-											{
-												"min": 9.15,
-												"max": 12.19,
-												"value": 4
-											},
-											{
-												"min": 12.2,
-												"max": 18.29,
-												"value": 4.5
-											},
-											{
-												"min": 18.30,
-												"max": 24.38,
-												"value": 5
-											},
-											{
-												"min": 24.39,
-												"max": 999999999,
-												"value": 6
-											}
-										]
-									},
-									{
-										"min": 9.51,
 										"max": 999999999,
 										"type": "SLAB",
 										"useVariable": "plotArea",
 										"value": [
 											{
-												"min": 0,
-												"max": 300,
+												"min": 40,
+												"max": 60,
+												"value": 1.5
+											},
+											{
+												"min": 60.01,
+												"max": 120,
+												"value": 1.5
+											},
+											{
+												"min": 120.01,
+												"max": 250,
+												"value": 2
+											},
+											{
+												"min": 250.01,
+												"max": 500,
 												"value": 3
 											},
 											{
-												"min": 300.01,
-												"max": 999999999,
+												"min": 500.01,
+												"max": 1000,
+												"value": 3
+											},
+											{
+												"min": 1000.01,
+												"max": 2000,
 												"value": 4.5
+											},
+											{
+												"min": 2000.01,
+												"max": 5000,
+												"value": 6
+											},
+											{
+												"min": 5000.01,
+												"max": 10000,
+												"value": 9
+											},
+											{
+												"min": 10000.01,
+												"max": 999999999,
+												"value": 12
 											}
 										]
 									}
@@ -8235,42 +8236,54 @@
 								"value": [
 									{
 										"min": 0,
-										"max": 9.5,
-										"type": "SLAB",
-										"useVariable": "plotDepth",
-										"value": [
-											{
-												"min": 0,
-												"max": 9.14,
-												"value": 0
-											},
-											{
-												"min": 9.15,
-												"max": 18.29,
-												"value": 1.5
-											},
-											{
-												"min": 18.30,
-												"max": 999999999,
-												"value": 3
-											}
-										]
-									},
-									{
-										"min": 9.51,
 										"max": 999999999,
 										"type": "SLAB",
 										"useVariable": "plotArea",
 										"value": [
 											{
-												"min": 0,
+												"min": 40,
+												"max": 60,
+												"value": 1.2
+											},
+											{
+												"min": 60.01,
+												"max": 120,
+												"value": 1.2
+											},
+											{
+												"min": 120.01,
+												"max": 250,
+												"value": 1.5
+											},
+											{
+												"min": 250.01,
+												"max": 500,
+												"value": 2
+											},
+											{
+												"min": 500.01,
 												"max": 1000,
 												"value": 3
 											},
 											{
 												"min": 1000.01,
-												"max": 999999999,
+												"max": 2000,
 												"value": 4.5
+											},
+											{
+												"min": 2000.01,
+												"max": 5000,
+												"value": 6
+											},
+											{
+												"min": 5000.01,
+												"max": 10000,
+												"value": 6
+											},
+											{
+												"min": 10000.01,
+												"max": 999999999,
+												"value": 6
 											}
 										]
 									}
@@ -8284,42 +8297,54 @@
 								"value": [
 									{
 										"min": 0,
-										"max": 9.5,
-										"type": "SLAB",
-										"useVariable": "plotWidth",
-										"value": [
-											{
-												"min": 0,
-												"max": 30.48,
-												"value": 0
-											},
-											{
-												"min": 30.49,
-												"max": 999999999,
-												"value": 3
-											}
-										]
-									},
-									{
-										"min": 9.51,
 										"max": 999999999,
 										"type": "SLAB",
 										"useVariable": "plotArea",
 										"value": [
 											{
-												"min": 0,
-												"max": 300,
+												"min": 40,
+												"max": 60,
 												"value": 0
 											},
 											{
-												"min": 300.01,
+												"min": 60.01,
+												"max": 120,
+												"value": 0
+											},
+											{
+												"min": 120.01,
+												"max": 250,
+												"value": 1.5
+											},
+											{
+												"min": 250.01,
+												"max": 500,
+												"value": 2
+											},
+											{
+												"min": 500.01,
 												"max": 1000,
 												"value": 3
 											},
 											{
 												"min": 1000.01,
+												"max": 2000,
+												"value": 3
+											},
+											{
+												"min": 2000.01,
+												"max": 5000,
+												"value": 6
+											},
+											{
+												"min": 5000.01,
+												"max": 10000,
+												"value": 6
+											},
+											{
+												"min": 10000.01,
 												"max": 999999999,
-												"value": 4.5
+												"value": 6
 											}
 										]
 									}
@@ -8333,42 +8358,54 @@
 								"value": [
 									{
 										"min": 0,
-										"max": 9.5,
-										"type": "SLAB",
-										"useVariable": "plotWidth",
-										"value": [
-											{
-												"min": 0,
-												"max": 30.48,
-												"value": 0
-											},
-											{
-												"min": 30.49,
-												"max": 999999999,
-												"value": 3
-											}
-										]
-									},
-									{
-										"min": 9.51,
 										"max": 999999999,
 										"type": "SLAB",
 										"useVariable": "plotArea",
 										"value": [
 											{
-												"min": 0,
-												"max": 500,
+												"min": 40,
+												"max": 60,
 												"value": 0
+											},
+											{
+												"min": 60.01,
+												"max": 120,
+												"value": 0
+											},
+											{
+												"min": 120.01,
+												"max": 250,
+												"value": 0
+											},
+											{
+												"min": 250.01,
+												"max": 500,
+												"value": 1
 											},
 											{
 												"min": 500.01,
 												"max": 1000,
-												"value": 1.5
+												"value": 3
 											},
 											{
 												"min": 1000.01,
+												"max": 2000,
+												"value": 3
+											},
+											{
+												"min": 2000.01,
+												"max": 5000,
+												"value": 6
+											},
+											{
+												"min": 5000.01,
+												"max": 10000,
+												"value": 6
+											},
+											{
+												"min": 10000.01,
 												"max": 999999999,
-												"value": 4.5
+												"value": 6
 											}
 										]
 									}
@@ -8382,7 +8419,7 @@
 						"valueType": "OBJECT",
 						"value": [
 							{
-								"divideBy": 50,
+								"divideBy": 59.88,
 								"min": 0
 							}
 						]
@@ -23108,11 +23145,7 @@
 								"value": 8
 							}
 						}
-					},
-					"FAR": {
-                        "type": "SIMPLE",
-                        "value": 1.2
-                    }
+					}
 				},
 				{
 					"OccupancyType": "G-SI",
@@ -23130,9 +23163,9 @@
 						}
 					},
 					"FAR": {
-                        "type": "SIMPLE",
-                        "value": 1.2
-                    },
+						"type": "SIMPLE",
+						"value": 1.2
+					},
 					"siteCoverage": [
 						{
 							"type": "SLAB",
