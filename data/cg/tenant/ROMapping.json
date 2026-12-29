@@ -579,10 +579,6 @@
               "name": "Arang"
             },
             {
-              "code": "SEMARIA",
-              "name": "Semaria"
-            },
-            {
               "code": "KHAPRI_AKOLIDIH",
               "name": "Khapri (Akolidih)"
             },
@@ -943,6 +939,10 @@
             {
               "code": "BARODA",
               "name": "Baroda"
+            },
+            {
+              "code": "SEMARIA",
+              "name": "Semaria"
             }
           ]
         },
