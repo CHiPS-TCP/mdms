@@ -3200,12 +3200,6 @@
       "active": true,
       "villages": [
         {
-          "code": "SEMARIA",
-          "name": "Semaria",
-          "active": true,
-          "villageCode": "444460"
-        },
-        {
           "code": "AMETHI",
           "name": "Amethi",
           "active": true,
@@ -4050,6 +4044,12 @@
           "name": "Parsada",
           "active": true,
           "villageCode": "444555"
+        },
+        {
+          "code": "SEMARIA",
+          "name": "Semaria",
+          "active": true,
+          "villageCode": "444519"
         }
       ]
     },
