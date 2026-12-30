@@ -3830,6 +3830,54 @@
       "service": "DEMOLITION.PAY1",
       "code": "DEMOLITION_PROCESSING_FEE",
       "financialYear": "2026-27"
+    },
+    {
+      "fromDate": 1648751400000,
+      "toDate": 1680287399000,
+      "periodCycle": "ANNUAL",
+      "service": "AMALGAMATION.PAY1",
+      "code": "AMALGAMATION_PROCESSING_FEE",
+      "financialYear": "2022-23"
+    },
+    {
+      "fromDate": 1648751400000,
+      "toDate": 1680287399000,
+      "periodCycle": "ANNUAL",
+      "service": "AMALGAMATION.PAY2",
+      "code": "AMALGAMATION_FEE",
+      "financialYear": "2022-23"
+    },
+    {
+      "fromDate": 1680287400000,
+      "toDate": 1711909799000,
+      "periodCycle": "ANNUAL",
+      "service": "AMALGAMATION.PAY1",
+      "code": "AMALGAMATION_PROCESSING_FEE",
+      "financialYear": "2023-24"
+    },
+    {
+      "fromDate": 1680287400000,
+      "toDate": 1711909799000,
+      "periodCycle": "ANNUAL",
+      "service": "AMALGAMATION.PAY2",
+      "code": "AMALGAMATION_FEE",
+      "financialYear": "2023-24"
+    },
+    {
+      "fromDate": 1711909800000,
+      "toDate": 1743445799000,
+      "periodCycle": "ANNUAL",
+      "service": "AMALGAMATION.PAY1",
+      "code": "AMALGAMATION_PROCESSING_FEE",
+      "financialYear": "2024-25"
+    },
+    {
+      "fromDate": 1711909800000,
+      "toDate": 1743445799000,
+      "periodCycle": "ANNUAL",
+      "service": "AMALGAMATION.PAY2",
+      "code": "AMALGAMATION_FEE",
+      "financialYear": "2024-25"
     }
   ]
 }
