@@ -900,6 +900,10 @@
     {
       "format": "CG/[DISTRICT.CODE]/TNCP/PLN1MIG/[cy:yyyy]/[SEQ_EG_PLINTH_APPLICATION]",
       "idname": "plinth.application.number.mgr"
+    },
+    {
+      "format": "CG/[DISTRICT.CODE]/TNCP/AL1MIG/[cy:yyyy]/[SEQ_EG_AMALGAMATION_APPLICATION]",
+      "idname": "amalgamation.application.number.mgr"
     }
 
   ]
