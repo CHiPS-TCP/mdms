@@ -53692,7 +53692,7 @@
 					},
 					"amenitiesArea": {
 						"mandatory": true,
-						"type": "SIMPLE",
+						"type": "SLAB",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": [
@@ -56344,7 +56344,7 @@
 					},
 					"amenitiesArea": {
 						"mandatory": true,
-						"type": "SIMPLE",
+						"type": "SLAB",
 						"valueType": "DOUBLE",
 						"unit": "percent",
 						"value": [
