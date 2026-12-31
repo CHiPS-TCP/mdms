@@ -41593,6 +41593,54 @@
       "actionid": 8900939,
       "actioncode": "",
       "tenantId": "cg"
+    },
+    {
+      "rolecode": "OBPAS REPORTS",
+      "actionid": 8900941,
+      "actioncode": "",
+      "tenantId": "cg"
+    },
+    {
+      "rolecode": "OBPAS REPORTS",
+      "actionid": 8900942,
+      "actioncode": "",
+      "tenantId": "cg"
+    },
+    {
+      "rolecode": "OBPAS REPORTS",
+      "actionid": 8900943,
+      "actioncode": "",
+      "tenantId": "cg"
+    },
+    {
+      "rolecode": "OBPAS REPORTS",
+      "actionid": 8900944,
+      "actioncode": "",
+      "tenantId": "cg"
+    },
+    {
+      "rolecode": "OBPAS REPORTS",
+      "actionid": 8900945,
+      "actioncode": "",
+      "tenantId": "cg"
+    },
+    {
+      "rolecode": "OBPAS REPORTS",
+      "actionid": 8900946,
+      "actioncode": "",
+      "tenantId": "cg"
+    },
+    {
+      "rolecode": "OBPAS REPORTS",
+      "actionid": 8900947,
+      "actioncode": "",
+      "tenantId": "cg"
+    },
+    {
+      "rolecode": "OBPAS REPORTS",
+      "actionid": 8900948,
+      "actioncode": "",
+      "tenantId": "cg"
     }
   ]
 }
