@@ -5,6 +5,7 @@
     {
       "code": "BHAWARPUR_CLUSTER_PLANNING_AREA",
       "name": "Bhawarpur (Cluster) Planning Area",
+      "oldPlanningAreaName": "Bhavarpur Cluster Area- Dhara16",
       "active": true,
       "district": "Mahasamund",
       "districtCode": "MAHASAMUND",
@@ -330,6 +331,7 @@
     {
       "code": "MAHASAMUND_MASTER_PLAN",
       "name": "Mahasamund Master Plan",
+      "oldPlanningAreaName": "Mahasamund Planning Area Dhara-29",
       "active": true,
       "district": "Mahasamund",
       "districtCode": "MAHASAMUND",
@@ -417,6 +419,7 @@
     {
       "code": "BAGBAHARA_MASTER_PLAN",
       "name": "Bagbahara Master Plan",
+      "oldPlanningAreaName": "Bagbahra Planning Area Dhara-29",
       "active": true,
       "district": "Mahasamund",
       "districtCode": "MAHASAMUND",
@@ -504,6 +507,7 @@
     {
       "code": "PITHORA_MASTER_PLAN",
       "name": "Pithora Master Plan",
+      "oldPlanningAreaName": "Pithora Planning Area-Dhara 29",
       "active": true,
       "district": "Mahasamund",
       "districtCode": "MAHASAMUND",
@@ -661,6 +665,7 @@
     {
       "code": "SARAIPALI_MASTER_PLAN",
       "name": "Saraipali Master Plan",
+      "oldPlanningAreaName": "Saraipali Planning Area Dhara-29",
       "active": true,
       "district": "Mahasamund",
       "districtCode": "MAHASAMUND",
@@ -741,6 +746,7 @@
     {
       "code": "TUMGAON_PLANNING_AREA",
       "name": "Tumgaon Planning Area",
+      "oldPlanningAreaName": "Tumgaon Planning Area- Dhara16",
       "active": true,
       "district": "Mahasamund",
       "districtCode": "MAHASAMUND",
@@ -1097,6 +1103,7 @@
     {
       "code": "BASNA_PLANNING_AREA",
       "name": "Basna Planning Area",
+      "oldPlanningAreaName": "Basna Planning Area- Dhara16",
       "active": true,
       "district": "Mahasamund",
       "districtCode": "MAHASAMUND",
@@ -1219,6 +1226,7 @@
     {
       "code": "KANKER_MASTER_PLAN",
       "name": "Kanker Master Plan",
+      "oldPlanningAreaName": "Kanker planning area Dhara-29",
       "active": true,
       "district": "Kanker",
       "districtCode": "KANKER",
@@ -1383,6 +1391,7 @@
     {
       "code": "BHANUPRATAPPUR_MASTER_PLAN",
       "name": "Bhanupratappur Master Plan",
+      "oldPlanningAreaName": "Bhanupratappur planning area Dhara-29",
       "active": true,
       "district": "Kanker",
       "districtCode": "KANKER",
@@ -1449,6 +1458,7 @@
     {
       "code": "CHARAMA_PLANNING_AREA",
       "name": "Charama Planning Area",
+      "oldPlanningAreaName": "Charama planning area Dhara-16",
       "active": true,
       "district": "Kanker",
       "districtCode": "KANKER",
@@ -1543,6 +1553,7 @@
     {
       "code": "NARHARPUR_PLANNING_AREA",
       "name": "Narharpur Planning Area",
+      "oldPlanningAreaName": "Narharpur planning area Dhara-16",
       "active": true,
       "district": "Kanker",
       "districtCode": "KANKER",
@@ -1593,6 +1604,7 @@
     {
       "code": "ANTAGADH_PLANNING_AREA",
       "name": "Antagadh Planning Area",
+      "oldPlanningAreaName": "Antargarh planning area- Dhara-16",
       "active": true,
       "district": "Kanker",
       "districtCode": "KANKER",
@@ -1645,6 +1657,7 @@
     {
       "code": "PANKHAJUR_PLANNING_AREA",
       "name": "Pankhajur Planning Area",
+      "oldPlanningAreaName": "Pakhanjur planning area- Dhara-16",
       "active": true,
       "district": "Kanker",
       "districtCode": "KANKER",
@@ -1725,6 +1738,7 @@
     {
       "code": "BADE_KAPASI_PLANNING_AREA",
       "name": "Bade Kapasi Planning Area",
+      "oldPlanningAreaName": "Bade Kapsi Cluster planning area- Dhara-16",
       "active": true,
       "district": "Kanker",
       "districtCode": "KANKER",
@@ -1812,6 +1826,7 @@
     {
       "code": "JASHPUR_MASTER_PLAN",
       "name": "Jashpur Master Plan",
+      "oldPlanningAreaName": "Jashpur Planning area Dhara-29",
       "active": true,
       "district": "Jashpur",
       "districtCode": "JASHPUR",
@@ -1955,6 +1970,7 @@
     {
       "code": "BAGICHA_PLANNING_AREA",
       "name": "Bagicha Planning Area",
+      "oldPlanningAreaName": "Bagicha planning area dhara-16",
       "active": true,
       "district": "Jashpur",
       "districtCode": "JASHPUR",
@@ -2049,6 +2065,7 @@
     {
       "code": "KUNKURI_PLANNING_AREA",
       "name": "Kunkuri Planning Area",
+      "oldPlanningAreaName": "Kunkuri planning area dhara-16",
       "active": true,
       "district": "Jashpur",
       "districtCode": "JASHPUR",
@@ -2209,6 +2226,7 @@
     {
       "code": "KOTBA_PLANNING_AREA",
       "name": "Kotba Planning Area",
+      "oldPlanningAreaName": "Kotba Planning area dhara-17",
       "active": true,
       "district": "Jashpur",
       "districtCode": "JASHPUR",
@@ -2282,6 +2300,7 @@
     {
       "code": "BALOD_MASTER_PLAN",
       "name": "Balod Master Plan",
+      "oldPlanningAreaName": "Balod Planning Area/Dhara-29",
       "active": true,
       "district": "Balod",
       "districtCode": "BALOD",
@@ -2383,6 +2402,7 @@
     {
       "code": "DALLI_RAJHARA_PLANNING_AREA",
       "name": "Dalli Rajhara Planning Area",
+      "oldPlanningAreaName": "Dallirajhara Planning Area Dhara 16",
       "active": true,
       "district": "Balod",
       "districtCode": "BALOD",
@@ -2587,6 +2607,7 @@
     {
       "code": "DONDI_PLANNING_AREA",
       "name": "Dondi Planning Area",
+      "oldPlanningAreaName": "Dondi Planning Area/Dhara-16",
       "active": true,
       "district": "Balod",
       "districtCode": "BALOD",
@@ -2667,6 +2688,7 @@
     {
       "code": "DONDILOHARA_PLANNING_AREA",
       "name": "Dondilohara Planning Area",
+      "oldPlanningAreaName": "Dondilohara planning area/Dhara-16",
       "active": true,
       "district": "Balod",
       "districtCode": "BALOD",
@@ -2768,6 +2790,7 @@
     {
       "code": "GURUR_PLANNING_AREA",
       "name": "Gurur Planning Area",
+      "oldPlanningAreaName": "Gurur Planning Area/Dhara-16",
       "active": true,
       "district": "Balod",
       "districtCode": "BALOD",
@@ -2946,6 +2969,7 @@
     {
       "code": "GUNDERDEHI_PLANNING_AREA",
       "name": "Gunderdehi Planning Area",
+      "oldPlanningAreaName": "Gunderdehi Planning area/Dhara-16",
       "active": true,
       "district": "Balod",
       "districtCode": "BALOD",
@@ -3082,6 +3106,7 @@
     {
       "code": "ARJUNDA_PLANNING_AREA",
       "name": "Arjunda Planning Area",
+      "oldPlanningAreaName": "Arjunda Planning area/Dhara-16",
       "active": true,
       "district": "Balod",
       "districtCode": "BALOD",
@@ -3211,6 +3236,7 @@
     {
       "code": "RAIPUR_MASTER_PLAN",
       "name": "Raipur Master Plan",
+      "oldPlanningAreaName": "Raipur Planning Area/ Dhara- 29",
       "active": true,
       "district": "Raipur",
       "districtCode": "RAIPUR",
@@ -3994,6 +4020,7 @@
     {
       "code": "ARANG_MASTER_PLAN",
       "name": "Arang Master Plan",
+      "oldPlanningAreaName": "Aarang Planning Area/ Dhara - 29",
       "active": true,
       "district": "Raipur",
       "districtCode": "RAIPUR",
@@ -4130,6 +4157,7 @@
     {
       "code": "ABHANPUR_MASTER_PLAN",
       "name": "Abhanpur Master Plan",
+      "oldPlanningAreaName": "Abhanpur Planning Area/ Dhara - 29",
       "active": true,
       "district": "Raipur",
       "districtCode": "RAIPUR",
@@ -4252,6 +4280,7 @@
     {
       "code": "TILDA_NEVRA_PLANNING_AREA",
       "name": "Tilda-Nevra Planning Area",
+      "oldPlanningAreaName": "Tilda Planning Area/ Dhara - 16",
       "active": true,
       "district": "Raipur",
       "districtCode": "RAIPUR",
@@ -4374,6 +4403,7 @@
     {
       "code": "KHARORA_PLANNING_AREA",
       "name": "Kharora Planning Area",
+      "oldPlanningAreaName": "Kharora Planning Area/ Dhara - 16",
       "active": true,
       "district": "Raipur",
       "districtCode": "RAIPUR",
@@ -4492,6 +4522,7 @@
     {
       "code": "NAWAPARA_PLANNING_AREA",
       "name": "Nawapara Planning Area",
+      "oldPlanningAreaName": "Nawapara Planning Area/ Dhara - 16",
       "active": true,
       "district": "Raipur",
       "districtCode": "RAIPUR",
@@ -4558,6 +4589,7 @@
     {
       "code": "KUNRA_PLANNING_AREA",
       "name": "Kunra Planning Area",
+      "oldPlanningAreaName": "Kurra Planning Area/ Dhara - 16",
       "active": true,
       "district": "Raipur",
       "districtCode": "RAIPUR",
@@ -4666,6 +4698,7 @@
     {
       "code": "CHAMPARAN_PLANNING_AREA",
       "name": "Champaran Planning Area",
+      "oldPlanningAreaName": "Champaran Planning Area/ Dhara - 16",
       "active": true,
       "district": "Raipur",
       "districtCode": "RAIPUR",
@@ -4700,6 +4733,7 @@
     {
       "code": "PURA_PLANNING_AREA",
       "name": "Pura Planning Area",
+      "oldPlanningAreaName": "Pura Planning Area/Dhara-16",
       "active": true,
       "district": "Raipur",
       "districtCode": "RAIPUR",
@@ -4878,6 +4912,7 @@
     {
       "code": "NAVA_RAIPUR_MASTER_PLAN",
       "name": "Nava Raipur Master Plan",
+      "oldPlanningAreaName": "Nava Raipur Planning Area / Dhara - 29",
       "active": true,
       "district": "Raipur",
       "districtCode": "RAIPUR",
@@ -5304,6 +5339,7 @@
     {
       "code": "GARIYABAND_PLANNING_AREA",
       "name": "Gariyaband Planning Area",
+      "oldPlanningAreaName": "Gariyaband Planning Area/ Dhara - 16",
       "active": true,
       "district": "Gariyaband",
       "districtCode": "GARIYABAND",
@@ -5391,6 +5427,7 @@
     {
       "code": "CHURRA_PLANNING_AREA",
       "name": "Churra Planning Area",
+      "oldPlanningAreaName": "Chhura Planning Area/ Dhara - 16",
       "active": true,
       "district": "Gariyaband",
       "districtCode": "GARIYABAND",
@@ -5464,6 +5501,7 @@
     {
       "code": "RAJIM_PLANNING_AREA",
       "name": "Rajim Planning Area",
+      "oldPlanningAreaName": "Rajim Planning Area/ Dhara - 16",
       "active": true,
       "district": "Gariyaband",
       "districtCode": "GARIYABAND",
@@ -5528,6 +5566,7 @@
     {
       "code": "BHATAPARA_MASTER_PLAN",
       "name": "Bhatapara Master Plan",
+      "oldPlanningAreaName": "Bhatapara Planning Area /Dhara-29",
       "active": true,
       "district": "Balodabazar-Bhatapara",
       "districtCode": "BALODABAZAR_BHATAPARA",
@@ -5622,6 +5661,7 @@
     {
       "code": "BALODA_BAZAR_MASTER_PLAN",
       "name": "Baloda Bazar Master Plan",
+      "oldPlanningAreaName": "Baloda Bazar Planning Area /Dhara-29",
       "active": true,
       "district": "Balodabazar-Bhatapara",
       "districtCode": "BALODABAZAR_BHATAPARA",
@@ -5715,8 +5755,7 @@
           "code": "LAVAN",
           "name": "Lavan",
           "active": true,
-          "villages": [
-          ]
+          "villages": []
         }
       ]
     },
@@ -5831,6 +5870,7 @@
     {
       "code": "SIMGA_PLANNING_AREA",
       "name": "Simga Planning Area",
+      "oldPlanningAreaName": "Simga planning Area/Dhara-16",
       "active": true,
       "district": "Balodabazar-Bhatapara",
       "districtCode": "BALODABAZAR_BHATAPARA",
@@ -5923,6 +5963,7 @@
     {
       "code": "PALARI_PLANNING_AREA",
       "name": "Palari Planning Area",
+      "oldPlanningAreaName": "Palari planning Area/Dhara-16",
       "active": true,
       "district": "Balodabazar-Bhatapara",
       "districtCode": "BALODABAZAR_BHATAPARA",
@@ -6017,6 +6058,7 @@
     {
       "code": "BILAIGARH_PLANNING_AREA",
       "name": "Bilaigarh Planning Area",
+      "oldPlanningAreaName": "Bhilaigarh planning Area/Dhara-16",
       "active": true,
       "district": "Balodabazar-Bhatapara",
       "districtCode": "BALODABAZAR_BHATAPARA",
@@ -6088,6 +6130,7 @@
     {
       "code": "LAVAN_PLANNING_AREA",
       "name": "Lavan Planning Area",
+      "oldPlanningAreaName": "Lawan planning Area/Dhara-16",
       "active": true,
       "district": "Balodabazar-Bhatapara",
       "districtCode": "BALODABAZAR_BHATAPARA",
@@ -6374,6 +6417,7 @@
     {
       "code": "TUNDRA_PLANNING_AREA",
       "name": "Tundra Planning Area",
+      "oldPlanningAreaName": "Tundra planning Area/Dhara-16",
       "active": true,
       "district": "Balodabazar-Bhatapara",
       "districtCode": "BALODABAZAR_BHATAPARA",
@@ -6510,6 +6554,7 @@
     {
       "code": "GIRODPURI_PLANNING_AREA",
       "name": "Girodpuri Planning Area",
+      "oldPlanningAreaName": "Giraudpuri planning Area/Dhara-16",
       "active": true,
       "district": "Balodabazar-Bhatapara",
       "districtCode": "BALODABAZAR_BHATAPARA",
@@ -6569,6 +6614,7 @@
     {
       "code": "DAMAKHEDA_PLANNING_AREA",
       "name": "Damakheda Planning Area",
+      "oldPlanningAreaName": "Damakheda planning Area/Dhara-16",
       "active": true,
       "district": "Balodabazar-Bhatapara",
       "districtCode": "BALODABAZAR_BHATAPARA",
@@ -6607,6 +6653,7 @@
     {
       "code": "SONADIH_PLANNING_AREA",
       "name": "Sonadih Planning Area",
+      "oldPlanningAreaName": "Sonadih Planning Area/Dhara-16",
       "active": true,
       "district": "Balodabazar-Bhatapara",
       "districtCode": "BALODABAZAR_BHATAPARA",
@@ -6645,6 +6692,7 @@
     {
       "code": "HIRMI_PLANNING_AREA",
       "name": "Hirmi Planning Area",
+      "oldPlanningAreaName": "Hirmi planning Area/Dhara-16",
       "active": true,
       "district": "Balodabazar-Bhatapara",
       "districtCode": "BALODABAZAR_BHATAPARA",
@@ -6683,6 +6731,7 @@
     {
       "code": "RAAVAN_PLANNING_AREA",
       "name": "Raavan Planning Area",
+      "oldPlanningAreaName": "Raavan planning Area/Dhara-16",
       "active": true,
       "district": "Balodabazar-Bhatapara",
       "districtCode": "BALODABAZAR_BHATAPARA",
@@ -6752,6 +6801,7 @@
     {
       "code": "RISDA_PLANNING_AREA",
       "name": "Risda Planning Area",
+      "oldPlanningAreaName": "Risda planning Area/Dhara-16",
       "active": true,
       "district": "Balodabazar-Bhatapara",
       "districtCode": "BALODABAZAR_BHATAPARA",
@@ -6790,6 +6840,7 @@
     {
       "code": "KHAPARADIH_PLANNING_AREA",
       "name": "Khaparadih Planning Area",
+      "oldPlanningAreaName": "Khapradih planning Area/Dhara-16",
       "active": true,
       "district": "Balodabazar-Bhatapara",
       "districtCode": "BALODABAZAR_BHATAPARA",
@@ -6934,6 +6985,7 @@
     {
       "code": "RAIGARH_MASTER_PLAN",
       "name": "Raigarh Master Plan",
+      "oldPlanningAreaName": "Raigarh Planning Area/Dhara-29",
       "active": true,
       "district": "Raigarh",
       "districtCode": "RAIGARH",
@@ -7280,6 +7332,7 @@
     {
       "code": "PUSSORE_PLANNING_AREA",
       "name": "Pussore Planning Area",
+      "oldPlanningAreaName": "Pusaur Planning area/Dhara-16",
       "active": true,
       "district": "Raigarh",
       "districtCode": "RAIGARH",
@@ -7409,6 +7462,7 @@
     {
       "code": "BARAMKELA_PLANNING_AREA",
       "name": "Baramkela Planning Area",
+      "oldPlanningAreaName": "Baramkela planning area/Dhara-16",
       "active": true,
       "district": "Sarangarh-Bilaigarh",
       "districtCode": "SARANGARH_BILAIGARH",
@@ -7562,6 +7616,7 @@
     {
       "code": "DHARAMJAIGARH_JANJATIYA_CLUSTER_PLANNING_AREA",
       "name": "Dharamjaigarh Janjatiya Cluster Planning Area",
+      "oldPlanningAreaName": "Dharamjaigarh Tribal Cluster Planning Area/Niyam-17",
       "active": true,
       "district": "Raigarh",
       "districtCode": "RAIGARH",
@@ -7614,6 +7669,7 @@
     {
       "code": "GHARGHODA_PLANNING_AREA",
       "name": "Gharghoda Planning Area",
+      "oldPlanningAreaName": "Gharghoda Planning Area/Dhara-16",
       "active": true,
       "district": "Raigarh",
       "districtCode": "RAIGARH",
@@ -7680,6 +7736,7 @@
     {
       "code": "KHARSIA_MASTER_PLAN",
       "name": "Kharsia Master Plan",
+      "oldPlanningAreaName": "Kharsiya Planning area/Dhara-29",
       "active": true,
       "district": "Raigarh",
       "districtCode": "RAIGARH",
@@ -7746,6 +7803,7 @@
     {
       "code": "LAILUNGA_PLANNING_AREA",
       "name": "Lailunga Planning Area",
+      "oldPlanningAreaName": "Lailunga Planning area/Dhara-16",
       "active": true,
       "district": "Raigarh",
       "districtCode": "RAIGARH",
@@ -7826,6 +7884,7 @@
     {
       "code": "SARANGARH_MASTER_PLAN",
       "name": "Sarangarh Master Plan",
+      "oldPlanningAreaName": "Sarangarh Planning area/Dhara-29",
       "active": true,
       "district": "Sarangarh-Bilaigarh",
       "districtCode": "SARANGARH_BILAIGARH",
@@ -8011,6 +8070,7 @@
     {
       "code": "SARIYA_PLANNING_AREA",
       "name": "Sariya Planning Area",
+      "oldPlanningAreaName": "Sariya Planning area /Dhara-16",
       "active": true,
       "district": "Sarangarh-Bilaigarh",
       "districtCode": "SARANGARH_BILAIGARH",
@@ -9280,6 +9340,7 @@
     {
       "code": "JANJGIR_MASTER_PLAN",
       "name": "Janjgir Master Plan",
+      "oldPlanningAreaName": "Janjgir Planning area Dhara 29",
       "active": true,
       "district": "Janjgir Champa",
       "districtCode": "JANJGIR_CHAMPA",
@@ -9395,6 +9456,7 @@
     {
       "code": "CHAMPA_MASTER_PLAN",
       "name": "Champa Master Plan",
+      "oldPlanningAreaName": "Champa Master Plan Area Dhara-29",
       "active": true,
       "district": "Janjgir Champa",
       "districtCode": "JANJGIR_CHAMPA",
@@ -9496,6 +9558,7 @@
     {
       "code": "SARAGAON_PLANNING_AREA",
       "name": "Saragaon Planning Area",
+      "oldPlanningAreaName": "Saragaon Planing Area Dhara 16",
       "active": true,
       "district": "Janjgir Champa",
       "districtCode": "JANJGIR_CHAMPA",
@@ -9618,6 +9681,7 @@
     {
       "code": "DABHRA_PLANNING_AREA",
       "name": "Dabhra Planning Area",
+      "oldPlanningAreaName": "Dabhra Planning Area Dhara 16",
       "active": true,
       "district": "Sakti",
       "districtCode": "SAKTI",
@@ -9731,6 +9795,7 @@
     {
       "code": "MALKHARODA_PLANNING_AREA",
       "name": "Malkharoda Planning Area",
+      "oldPlanningAreaName": "Maalkharauda Planing Area Dhara-16",
       "active": true,
       "district": "Sakti",
       "districtCode": "SAKTI",
@@ -9804,6 +9869,7 @@
     {
       "code": "SAKTI_PLANNING_AREA",
       "name": "Sakti Planning Area",
+      "oldPlanningAreaName": "Sakti Planing Area Dhara 16",
       "active": true,
       "district": "Sakti",
       "districtCode": "SAKTI",
@@ -9919,6 +9985,7 @@
     {
       "code": "NAVAGARH_PLANNING_AREA",
       "name": "Navagarh Planning Area",
+      "oldPlanningAreaName": "Navagarh planing area Dhara 16",
       "active": true,
       "district": "Janjgir Champa",
       "districtCode": "JANJGIR_CHAMPA",
@@ -10048,6 +10115,7 @@
     {
       "code": "CHANDRAPUR_PLANNING_AREA",
       "name": "Chandrapur Planning Area",
+      "oldPlanningAreaName": "Chandrapur Planning Area Dhara-16",
       "active": true,
       "district": "Sakti",
       "districtCode": "SAKTI",
@@ -10191,6 +10259,7 @@
     {
       "code": "RAHOD_PLANNING_AREA",
       "name": "Rahod Planning Area",
+      "oldPlanningAreaName": "Rahod Planing Area Dhara-16",
       "active": true,
       "district": "Janjgir Champa",
       "districtCode": "JANJGIR_CHAMPA",
@@ -10422,6 +10491,7 @@
     {
       "code": "ADBHAR_PLANNING_AREA",
       "name": "Adbhar Planning Area",
+      "oldPlanningAreaName": "Adbhar planing area Dhara 16",
       "active": true,
       "district": "Sakti",
       "districtCode": "SAKTI",
@@ -10495,6 +10565,7 @@
     {
       "code": "SHIVRINARAYAN_PLANNING_AREA",
       "name": "Shivrinarayan Planning Area",
+      "oldPlanningAreaName": "Shivrinarayan Planning Area Dhara-16",
       "active": true,
       "district": "Janjgir Champa",
       "districtCode": "JANJGIR_CHAMPA",
@@ -10554,6 +10625,7 @@
     {
       "code": "AKALTARA_PLANNING_AREA",
       "name": "Akaltara Planning Area",
+      "oldPlanningAreaName": "Akaltara Planing area Dhara - 16",
       "active": true,
       "district": "Janjgir Champa",
       "districtCode": "JANJGIR_CHAMPA",
@@ -10662,6 +10734,7 @@
     {
       "code": "BALODA_PLANNING_AREA",
       "name": "Baloda Planning Area",
+      "oldPlanningAreaName": "Baloda Planning Area Dhara-16",
       "active": true,
       "district": "Janjgir Champa",
       "districtCode": "JANJGIR_CHAMPA",
@@ -10713,6 +10786,7 @@
     {
       "code": "PAMGARH_PLANNING_AREA",
       "name": "Pamgarh Planning Area",
+      "oldPlanningAreaName": "Pamgarh Planning Area Dhara-16",
       "active": true,
       "district": "Janjgir Champa",
       "districtCode": "JANJGIR_CHAMPA",
@@ -10779,6 +10853,7 @@
     {
       "code": "JAIJEPUR_PLANNING_AREA",
       "name": "Jaijepur Planning Area",
+      "oldPlanningAreaName": "Jaijaipur Planing Area Dhara 16",
       "active": true,
       "district": "Sakti",
       "districtCode": "SAKTI",
@@ -10871,6 +10946,7 @@
     {
       "code": "MULMULA_PLANNING_AREA",
       "name": "Mulmula Planning Area",
+      "oldPlanningAreaName": "Mulmula planinga area Dhara 16",
       "active": true,
       "district": "Janjgir Champa",
       "districtCode": "JANJGIR_CHAMPA",
@@ -11000,6 +11076,7 @@
     {
       "code": "JETHA_PLANNING_AREA",
       "name": "Jetha Planning Area",
+      "oldPlanningAreaName": "Jetha Planning Area Dhara-16",
       "active": true,
       "district": "Sakti",
       "districtCode": "SAKTI",
@@ -11118,6 +11195,7 @@
     {
       "code": "KHAROD_PLANNING_AREA",
       "name": "Kharod Planning Area",
+      "oldPlanningAreaName": "Kharod Planning Area Dhara 16",
       "active": true,
       "district": "Janjgir Champa",
       "districtCode": "JANJGIR_CHAMPA",
@@ -11203,6 +11281,7 @@
     {
       "code": "KAWARDHA_MASTER_PLAN",
       "name": "Kawardha Master Plan",
+      "oldPlanningAreaName": "Kawardha Planning Area/ Dhara - 29",
       "active": true,
       "district": "Kawardha",
       "districtCode": "KAWARDHA",
@@ -11309,6 +11388,7 @@
     {
       "code": "PANDARIYA_PLANNING_AREA",
       "name": "Pandariya Planning Area",
+      "oldPlanningAreaName": "Pandariya Planning area/Dhara-16",
       "active": true,
       "district": "Kawardha",
       "districtCode": "KAWARDHA",
@@ -11408,6 +11488,7 @@
     {
       "code": "PIPARIYA_PLANNING_AREA",
       "name": "Pipariya Planning Area",
+      "oldPlanningAreaName": "Pipariya Planning Area/Dhara-16",
       "active": true,
       "district": "Kawardha",
       "districtCode": "KAWARDHA",
@@ -11488,6 +11569,7 @@
     {
       "code": "S_LOHARA_PLANNING_AREA",
       "name": "S. Lohara Planning Area",
+      "oldPlanningAreaName": "S.Lohara Planning Area/Dhara-16",
       "active": true,
       "district": "Kawardha",
       "districtCode": "KAWARDHA",
@@ -11566,6 +11648,7 @@
     {
       "code": "BODLA_PLANNING_AREA",
       "name": "Bodla Planning Area",
+      "oldPlanningAreaName": "Bodla Planning Area/Dhara-16",
       "active": true,
       "district": "Kawardha",
       "districtCode": "KAWARDHA",
@@ -11646,6 +11729,7 @@
     {
       "code": "PANDATARAI_PLANNING_AREA",
       "name": "Pandatarai Planning Area",
+      "oldPlanningAreaName": "Pandatarai Planning Area/ Dhara-16",
       "active": true,
       "district": "Kawardha",
       "districtCode": "KAWARDHA",
@@ -11775,6 +11859,7 @@
     {
       "code": "BIRKONA_PLANNING_AREA",
       "name": "Birkona Planning Area",
+      "oldPlanningAreaName": "Birkona Planning Area/Dhara-16",
       "active": true,
       "district": "Kawardha",
       "districtCode": "KAWARDHA",
@@ -11925,6 +12010,7 @@
     {
       "code": "KUNDA_PLANNING_AREA",
       "name": "Kunda Planning Area",
+      "oldPlanningAreaName": "Kunda Planning Area/Dhara-16",
       "active": true,
       "district": "Kawardha",
       "districtCode": "KAWARDHA",
@@ -12166,6 +12252,7 @@
     {
       "code": "DANTEWADA_PLANNING_AREA",
       "name": "Dantewada Planning Area",
+      "oldPlanningAreaName": "Dantewada planning Area- Dhara-16",
       "active": true,
       "district": "Dantewada",
       "districtCode": "DANTEWADA",
@@ -12274,6 +12361,7 @@
     {
       "code": "BACHELI_KIRANDUL_PLANNING_AREA",
       "name": "Bacheli -Kirandul Planning Area",
+      "oldPlanningAreaName": "Badi Bacheli-Kirandul Planning Area- Dhara-16",
       "active": true,
       "district": "Dantewada",
       "districtCode": "DANTEWADA",
@@ -12401,6 +12489,7 @@
     {
       "code": "DHAMTARI_MASTER_PLAN_AREA",
       "name": "Dhamtari Master Plan Area",
+      "oldPlanningAreaName": "Dhamtari Planning Area Dhara-29",
       "active": true,
       "district": "Dhamtari",
       "districtCode": "DHAMTARI",
@@ -12565,6 +12654,7 @@
     {
       "code": "KURUD_PLANNING_AREA",
       "name": "Kurud Planning Area",
+      "oldPlanningAreaName": "Kurud Planning Area Dhara 16",
       "active": true,
       "district": "Dhamtari",
       "districtCode": "DHAMTARI",
@@ -12664,6 +12754,7 @@
     {
       "code": "NAGARI_PLANNING_AREA",
       "name": "Nagari Planning Area",
+      "oldPlanningAreaName": "Nagri Planning Area Dhara 16",
       "active": true,
       "district": "Dhamtari",
       "districtCode": "DHAMTARI",
@@ -12807,6 +12898,7 @@
     {
       "code": "MAGARLOD_PLANNING_AREA",
       "name": "Magarlod Planning Area",
+      "oldPlanningAreaName": "Magarlod Planning Area Dhara 16",
       "active": true,
       "district": "Dhamtari",
       "districtCode": "DHAMTARI",
@@ -12901,6 +12993,7 @@
     {
       "code": "BHAKHARA_PLANNING_AREA",
       "name": "Bhakhara Planning Area",
+      "oldPlanningAreaName": "Bhakhara Planning Area Dhara 16",
       "active": true,
       "district": "Dhamtari",
       "districtCode": "DHAMTARI",
@@ -13100,6 +13193,7 @@
     {
       "code": "DARBA_PLANNING_AREA",
       "name": "Darba Planning Area",
+      "oldPlanningAreaName": "Darba Planning Area Dhara 16",
       "active": true,
       "district": "Dhamtari",
       "districtCode": "DHAMTARI",
@@ -13306,6 +13400,7 @@
     {
       "code": "AMADI_PLANNING_AREA",
       "name": "Amadi Planning Area",
+      "oldPlanningAreaName": "Amdi Planning Area Dhara 16",
       "active": true,
       "district": "Dhamtari",
       "districtCode": "DHAMTARI",
@@ -13421,6 +13516,7 @@
     {
       "code": "AMBAGARH_CHOWKI_PLANNING_AREA",
       "name": "Ambagarh Chowki Planning Area",
+      "oldPlanningAreaName": "Ambagarh Chowki Planning Area-Dhara16",
       "active": true,
       "district": "Mohla-Manpur-Ambagarh Chowki",
       "districtCode": "MOHLA_MANPUR_AMBAGARH_CHOWKI",
@@ -13515,6 +13611,7 @@
     {
       "code": "CHHUIKHADAN_PLANNING_AREA",
       "name": "Chhuikhadan Planning Area",
+      "oldPlanningAreaName": "Chhuikhadan Planning Area-Dhara 16",
       "active": true,
       "district": "Kairagarh-Chhuikhadan-Gandai",
       "districtCode": "KAIRAGARH_CHHUIKHADAN_GANDAI",
@@ -13567,6 +13664,7 @@
     {
       "code": "CHHURIYA_PLANNING_AREA",
       "name": "Chhuriya Planning Area",
+      "oldPlanningAreaName": "Chhuriya Planing Area-Dhara 16",
       "active": true,
       "district": "Rajnandgaon",
       "districtCode": "RAJNANDGAON",
@@ -13668,6 +13766,7 @@
     {
       "code": "DONGARGAON_PLANNING_AREA",
       "name": "Dongargaon Planning Area",
+      "oldPlanningAreaName": "Dongargaon Planning Area-Dhara 16",
       "active": true,
       "district": "Rajnandgaon",
       "districtCode": "RAJNANDGAON",
@@ -13825,6 +13924,7 @@
     {
       "code": "DONGARGARH_MASTER_PLAN",
       "name": "Dongargarh Master Plan",
+      "oldPlanningAreaName": "Dongargrh Planning Area Dhara-29",
       "active": true,
       "district": "Rajnandgaon",
       "districtCode": "RAJNANDGAON",
@@ -13961,6 +14061,7 @@
     {
       "code": "GANDAI_PLANNING_AREA",
       "name": "Gandai Planning Area",
+      "oldPlanningAreaName": "Gandai Planning Area-Dhara 16",
       "active": true,
       "district": "Kairagarh-Chhuikhadan-Gandai",
       "districtCode": "KAIRAGARH_CHHUIKHADAN_GANDAI",
@@ -14060,6 +14161,7 @@
     {
       "code": "KHAIRAGARH_MASTER_PLAN",
       "name": "Khairagarh Master Plan",
+      "oldPlanningAreaName": "Khairagarh Planning Area Dhara-29",
       "active": true,
       "district": "Kairagarh-Chhuikhadan-Gandai",
       "districtCode": "KAIRAGARH_CHHUIKHADAN_GANDAI",
@@ -14280,6 +14382,7 @@
     {
       "code": "MURMUNDA_PLANNING_AREA",
       "name": "Murmunda Planning Area",
+      "oldPlanningAreaName": "Murmunda Planing Area-Dhara 16",
       "active": true,
       "district": "Rajnandgaon",
       "districtCode": "RAJNANDGAON",
@@ -14395,6 +14498,7 @@
     {
       "code": "RAJNANDGAON_MASTER_PLAN",
       "name": "Rajnandgaon Master Plan",
+      "oldPlanningAreaName": "Rajnandgaon Planning area Dhara-29",
       "active": true,
       "district": "Rajnandgaon",
       "districtCode": "RAJNANDGAON",
@@ -14580,6 +14684,7 @@
     {
       "code": "DURG_BHILAI_MASTER_PLAN",
       "name": "Durg - Bhilai Master Plan",
+      "oldPlanningAreaName": "Durg-Bhilai Planning Area- Dhara-29",
       "active": true,
       "district": "Durg",
       "districtCode": "DURG",
@@ -15700,6 +15805,7 @@
     {
       "code": "AHIVARA_MASTER_PLAN",
       "name": "Ahivara Master Plan",
+      "oldPlanningAreaName": "Ahiwara Planning area/Dhara-29",
       "active": true,
       "district": "Durg",
       "districtCode": "DURG",
@@ -15860,6 +15966,7 @@
     {
       "code": "DHAMDHA_PLANNING_AREA",
       "name": "Dhamdha Planning Area",
+      "oldPlanningAreaName": "Dhamdha Planning area/Dhara 16",
       "active": true,
       "district": "Durg",
       "districtCode": "DURG",
@@ -15961,6 +16068,7 @@
     {
       "code": "BEMETARA_MASTER_PLAN",
       "name": "Bemetara Master Plan",
+      "oldPlanningAreaName": "Bemetara planning area/Dhara-29",
       "active": true,
       "district": "Bemetara",
       "districtCode": "BEMETARA",
@@ -16202,6 +16310,7 @@
     {
       "code": "SAJA_PLANNING_AREA",
       "name": "Saja Planning Area",
+      "oldPlanningAreaName": "Saja Planning Area- Dhara-16",
       "active": true,
       "district": "Bemetara",
       "districtCode": "BEMETARA",
@@ -16247,6 +16356,7 @@
     {
       "code": "BERLA_PLANNING_AREA",
       "name": "Berla Planning Area",
+      "oldPlanningAreaName": "Berla Planning area- Dhara-16",
       "active": true,
       "district": "Bemetara",
       "districtCode": "BEMETARA",
@@ -16348,6 +16458,7 @@
     {
       "code": "MARO_PLANNING_AREA",
       "name": "Maro Planning Area",
+      "oldPlanningAreaName": "Maro Planning area- Dhara-16",
       "active": true,
       "district": "Bemetara",
       "districtCode": "BEMETARA",
@@ -16487,6 +16598,7 @@
     {
       "code": "PARPODI_PLANNING_AREA",
       "name": "Parpodi Planning Area",
+      "oldPlanningAreaName": "Parpodi Planning area- Dhara-16",
       "active": true,
       "district": "Bemetara",
       "districtCode": "BEMETARA",
@@ -16560,6 +16672,7 @@
     {
       "code": "NAWAGARH_PLANNING_AREA",
       "name": "Nawagarh Planning Area",
+      "oldPlanningAreaName": "Nawagarh planning area Dhara-16",
       "active": true,
       "district": "Bemetara",
       "districtCode": "BEMETARA",
@@ -16701,6 +16814,7 @@
     {
       "code": "DEVKAR_PLANNING_AREA",
       "name": "Devkar Planning Area",
+      "oldPlanningAreaName": "Devkar Planning Area/Dhara-16",
       "active": true,
       "district": "Bemetara",
       "districtCode": "BEMETARA",
@@ -16788,6 +16902,7 @@
     {
       "code": "KORBA_MASTER_PLAN",
       "name": "Korba Master Plan",
+      "oldPlanningAreaName": "Korba Planning Area/Dhara-29",
       "active": true,
       "district": "Korba",
       "districtCode": "KORBA",
@@ -17358,6 +17473,7 @@
     {
       "code": "CHHURIKALA_PLANNING_AREA",
       "name": "Chhurikala Planning Area",
+      "oldPlanningAreaName": "Chhuri Planning area- Dhara-16",
       "active": true,
       "district": "Korba",
       "districtCode": "KORBA",
@@ -17546,6 +17662,7 @@
     {
       "code": "PODI_UPRODA_PLANNING_AREA",
       "name": "Podi - Uproda Planning Area",
+      "oldPlanningAreaName": "Poundi- Uproda G.P Planning area- Dhara-16",
       "active": true,
       "district": "Korba",
       "districtCode": "KORBA",
@@ -17633,6 +17750,7 @@
     {
       "code": "HARDIBAZAR_PLANNING_AREA",
       "name": "Hardibazar Planning Area",
+      "oldPlanningAreaName": "Hardibazar cluster planning area dhara-16",
       "active": true,
       "district": "Korba",
       "districtCode": "KORBA",
@@ -17678,6 +17796,7 @@
     {
       "code": "DEEPKA_PLANNING_AREA",
       "name": "Deepka Planning Area",
+      "oldPlanningAreaName": "Dipka planning area- Dhara-16",
       "active": true,
       "district": "Korba",
       "districtCode": "KORBA",
@@ -18048,6 +18167,7 @@
     {
       "code": "PALI_PLANNING_AREA",
       "name": "Pali Planning Area",
+      "oldPlanningAreaName": "Pali planning area Dhara-16",
       "active": true,
       "district": "Korba",
       "districtCode": "KORBA",
@@ -18198,6 +18318,7 @@
     {
       "code": "BAIKUNTHPUR_PLANNING_AREA",
       "name": "Baikunthpur Planning Area",
+      "oldPlanningAreaName": "Baikunthpur Planning Area Dhara-16",
       "active": true,
       "district": "Korea",
       "districtCode": "KOREA",
@@ -18320,6 +18441,7 @@
     {
       "code": "SHIVPUR_CHARCHA_PLANNING_AREA",
       "name": "Shivpur-Charcha Planning Area",
+      "oldPlanningAreaName": "Shivpurcharcha planning area- Dhara-16",
       "active": true,
       "district": "Korea",
       "districtCode": "KOREA",
@@ -18421,6 +18543,7 @@
     {
       "code": "SONHAT_PLANNING_AREA",
       "name": "Sonhat Planning Area",
+      "oldPlanningAreaName": "Sonhat Cluster planning area/Dhara-17",
       "active": true,
       "district": "Korea",
       "districtCode": "KOREA",
@@ -18690,6 +18813,7 @@
     {
       "code": "MANENDRAGARH_PLANNING_AREA",
       "name": "Manendragarh Planning Area",
+      "oldPlanningAreaName": "Manendragarh planning area dhara-16",
       "active": true,
       "district": "Manendragarh-Chirimiri-Bharatpur",
       "districtCode": "MANENDRAGARH_CHIRIMIRI_BHARATPUR",
@@ -18735,6 +18859,7 @@
     {
       "code": "CHIRMIRI_PLANNING_AREA",
       "name": "Chirmiri Planning Area",
+      "oldPlanningAreaName": "Chirmiri planning area/dhara-16",
       "active": true,
       "district": "Manendragarh-Chirimiri-Bharatpur",
       "districtCode": "MANENDRAGARH_CHIRIMIRI_BHARATPUR",
@@ -18943,6 +19068,7 @@
     {
       "code": "KHONGAPANI_JHAGRAKHAND_NEW_LEDARI_PLANNING_AREA",
       "name": "Khongapani, Jhagrakhand, New Ledari Planning Area",
+      "oldPlanningAreaName": "Jhagrakhand-Khongapani-Nailedari planning area - Dhara-16",
       "active": true,
       "district": "Manendragarh-Chirimiri-Bharatpur",
       "districtCode": "MANENDRAGARH_CHIRIMIRI_BHARATPUR",
@@ -19009,6 +19135,7 @@
     {
       "code": "JAGDALPUR_MASTER_PLAN",
       "name": "Jagdalpur Master Plan",
+      "oldPlanningAreaName": "Jagdalpur Planning Area Dhara-29",
       "active": true,
       "district": "Bastar",
       "districtCode": "BASTAR",
@@ -19131,6 +19258,7 @@
     {
       "code": "NAGARNAR_PLANNING_AREA",
       "name": "Nagarnar Planning Area",
+      "oldPlanningAreaName": "Nagarnar Planning Area Dhara 16",
       "active": true,
       "district": "Bastar",
       "districtCode": "BASTAR",
@@ -19463,6 +19591,7 @@
     {
       "code": "NARAYANPUR_MASTER_PLAN",
       "name": "Narayanpur Master Plan",
+      "oldPlanningAreaName": "Narayanpur Planning area Dhara-29",
       "active": true,
       "district": "Narayanpur",
       "districtCode": "NARAYANPUR",
@@ -19515,6 +19644,7 @@
     {
       "code": "KONDAGAON_MASTER_PLAN",
       "name": "Kondagaon Master Plan",
+      "oldPlanningAreaName": "Kondagoan planning area Dhara-29",
       "active": true,
       "district": "Kondagaon",
       "districtCode": "KONDAGAON",
@@ -19553,6 +19683,7 @@
     {
       "code": "BADE_KANERA_PLANNING_AREA",
       "name": "Bade Kanera Planning Area",
+      "oldPlanningAreaName": "Bade kanera planning area Dhara-16",
       "active": true,
       "district": "Kondagaon",
       "districtCode": "KONDAGAON",
@@ -19619,6 +19750,7 @@
     {
       "code": "PHARSAGAON_PLANNING_AREA",
       "name": "Pharsagaon Planning Area",
+      "oldPlanningAreaName": "Farasgaon Planning Area Dhara 16",
       "active": true,
       "district": "Kondagaon",
       "districtCode": "KONDAGAON",
@@ -19734,6 +19866,7 @@
     {
       "code": "KESHKAL_PLANNING_AREA",
       "name": "Keshkal Planning Area",
+      "oldPlanningAreaName": "Keshkal Planning Area Dhara 16",
       "active": true,
       "district": "Kondagaon",
       "districtCode": "KONDAGAON",
@@ -19835,6 +19968,7 @@
     {
       "code": "BIJAPUR_MASTER_PLAN",
       "name": "Bijapur Master Plan",
+      "oldPlanningAreaName": "Bijapur Planning Area/Dhara-29",
       "active": true,
       "district": "Bijapur",
       "districtCode": "BIJAPUR",
@@ -19887,6 +20021,7 @@
     {
       "code": "BHAIRAMGARH_PLANNING_AREA",
       "name": "Bhairamgarh Planning Area",
+      "oldPlanningAreaName": "Bhairamgarh Planning Area Dhara-16",
       "active": true,
       "district": "Bijapur",
       "districtCode": "BIJAPUR",
@@ -19939,6 +20074,7 @@
     {
       "code": "SUKMA_MASTER_PLAN",
       "name": "Sukma Master Plan",
+      "oldPlanningAreaName": "Sukma Planning Area Dhara- 29",
       "active": true,
       "district": "Sukma",
       "districtCode": "SUKMA",
@@ -19963,6 +20099,7 @@
     {
       "code": "KONTA_PLANNING_AREA",
       "name": "Konta Planning Area",
+      "oldPlanningAreaName": "Konta Planning Area Dhara 16",
       "active": true,
       "district": "Sukma",
       "districtCode": "SUKMA",
@@ -20228,6 +20365,7 @@
     {
       "code": "LAKHANPUR_PLANNING_AREA",
       "name": "Lakhanpur Planning Area",
+      "oldPlanningAreaName": "Lakhanpur planning area- Dhara-16",
       "active": true,
       "district": "Surguja",
       "districtCode": "SURGUJA",
@@ -20336,6 +20474,7 @@
     {
       "code": "SITAPUR_PLANNING_AREA",
       "name": "Sitapur Planning Area",
+      "oldPlanningAreaName": "Sitapur Planning area- Dhara-16",
       "active": true,
       "district": "Surguja",
       "districtCode": "SURGUJA",
@@ -20461,6 +20600,7 @@
     {
       "code": "RAGHUNATHPUR_PLANNING_AREA",
       "name": "Raghunathpur Planning Area",
+      "oldPlanningAreaName": "Raghunathpur Planning Area Dhara-16",
       "active": true,
       "district": "Surguja",
       "districtCode": "SURGUJA",
@@ -20519,6 +20659,7 @@
     {
       "code": "BALRAMPUR_MASTER_PLAN",
       "name": "Balrampur Master Plan",
+      "oldPlanningAreaName": "Balrampur Planning Area Dhara-29",
       "active": true,
       "district": "Balrampur",
       "districtCode": "BALRAMPUR",
@@ -20655,6 +20796,7 @@
     {
       "code": "RAMANUJGANJ_PLANNING_AREA",
       "name": "Ramanujganj Planning Area",
+      "oldPlanningAreaName": "Ramanujganj Planning Area-Dhara-16",
       "active": true,
       "district": "Balrampur",
       "districtCode": "BALRAMPUR",
@@ -20749,6 +20891,7 @@
     {
       "code": "WADAFNAGAR_PLANNING_AREA",
       "name": "Wadafnagar Planning Area",
+      "oldPlanningAreaName": "Wadrafnagar Planning Area Dhara 16",
       "active": true,
       "district": "Balrampur",
       "districtCode": "BALRAMPUR",
@@ -20864,6 +21007,7 @@
     {
       "code": "RAJPUR_PLANNING_AREA",
       "name": "Rajpur Planning Area",
+      "oldPlanningAreaName": "Rajpur Planning Area Dhara- 16",
       "active": true,
       "district": "Balrampur",
       "districtCode": "BALRAMPUR",
@@ -20965,6 +21109,7 @@
     {
       "code": "KUSMI_PLANNING_AREA",
       "name": "Kusmi Planning Area",
+      "oldPlanningAreaName": "Kusmi Planning Area Dhara-16",
       "active": true,
       "district": "Balrampur",
       "districtCode": "BALRAMPUR",
@@ -21097,6 +21242,7 @@
     {
       "code": "SURAJPUR_PLANNING_AREA",
       "name": "Surajpur Planning Area",
+      "oldPlanningAreaName": "Surajpur planning area- Dhara 16",
       "active": true,
       "district": "Surjapur",
       "districtCode": "SURJAPUR",
@@ -21343,6 +21489,7 @@
     {
       "code": "BISHRAMPUR_PLANNING_AREA",
       "name": "Bishrampur Planning Area",
+      "oldPlanningAreaName": "Vishrampur planning area- Dhara-16",
       "active": true,
       "district": "Surjapur",
       "districtCode": "SURJAPUR",
@@ -21427,6 +21574,7 @@
     {
       "code": "PRATAPUR_PLANNING_AREA",
       "name": "Pratapur Planning Area",
+      "oldPlanningAreaName": "Pratappur planning area- dhara-16",
       "active": true,
       "district": "Surjapur",
       "districtCode": "SURJAPUR",
@@ -21561,6 +21709,7 @@
     {
       "code": "JARHI_PLANNING_AREA",
       "name": "Jarhi Planning Area",
+      "oldPlanningAreaName": "Jarhi planning area- dhara-16",
       "active": true,
       "district": "Surjapur",
       "districtCode": "SURJAPUR",
@@ -21641,6 +21790,7 @@
     {
       "code": "PREMNGAR_PLANNING_AREA",
       "name": "Premngar Planning Area",
+      "oldPlanningAreaName": "Premnagar planning area- Dhara-16",
       "active": true,
       "district": "Surjapur",
       "districtCode": "SURJAPUR",
@@ -21700,6 +21850,7 @@
     {
       "code": "ARPA_MASTER_PLAN",
       "name": "Arpa Master Plan",
+      "oldPlanningAreaName": "Arpa Sada Planning Area/ Dhara-29",
       "active": true,
       "district": "Bilaspur",
       "districtCode": "BILASPUR",
@@ -21876,6 +22027,7 @@
     {
       "code": "BILASPUR_DEVELOPMENT_PLAN_MASTER_PLAN",
       "name": "Bilaspur Development Plan Master Plan",
+      "oldPlanningAreaName": "Bilaspur Planning area/Dhara-29",
       "active": true,
       "district": "Bilaspur",
       "districtCode": "BILASPUR",
@@ -22759,6 +22911,7 @@
     {
       "code": "GANIARI_PLANNING_AREA",
       "name": "Ganiari Planning Area",
+      "oldPlanningAreaName": "Ganiyari (G.P) planning area/Dhara-16",
       "active": true,
       "district": "Bilaspur",
       "districtCode": "BILASPUR",
@@ -22902,6 +23055,7 @@
     {
       "code": "KOTA_PLANNING_AREA",
       "name": "Kota Planning Area",
+      "oldPlanningAreaName": "Kota Planning area/Dhara-16",
       "active": true,
       "district": "Bilaspur",
       "districtCode": "BILASPUR",
@@ -23038,6 +23192,7 @@
     {
       "code": "MALHAR_PLANNING_AREA",
       "name": "Malhar Planning Area",
+      "oldPlanningAreaName": "Malhar planning area/Dhara-16",
       "active": true,
       "district": "Bilaspur",
       "districtCode": "BILASPUR",
@@ -23267,6 +23422,7 @@
     {
       "code": "MASTURI_PLANNING_AREA",
       "name": "Masturi Planning Area",
+      "oldPlanningAreaName": "Masturi Jairamnagar Cluster planning area/Dhara16",
       "active": true,
       "district": "Bilaspur",
       "districtCode": "BILASPUR",
@@ -23417,6 +23573,7 @@
     {
       "code": "MUNGELI_MASTER_PLAN",
       "name": "Mungeli Master Plan",
+      "oldPlanningAreaName": "Mungeli planning area dhara-29",
       "active": true,
       "district": "Mungeli",
       "districtCode": "MUNGELI",
@@ -23551,6 +23708,7 @@
     {
       "code": "PENDRA_PLANNING_AREA",
       "name": "Pendra Planning Area",
+      "oldPlanningAreaName": "Pendra Planning area/Dhara-16",
       "active": true,
       "district": "Gaurela-Pendra-Marwahi",
       "districtCode": "GAURELA_PENDRA_MARWAHI",
@@ -23610,6 +23768,7 @@
     {
       "code": "GAURELA_PLANNING_AREA",
       "name": "Gaurela Planning Area",
+      "oldPlanningAreaName": "Gaurela planning area/Dhara 16",
       "active": true,
       "district": "Gaurela-Pendra-Marwahi",
       "districtCode": "GAURELA_PENDRA_MARWAHI",
@@ -23672,6 +23831,7 @@
     {
       "code": "RATANPUR_MASTER_PLAN",
       "name": "Ratanpur Master Plan",
+      "oldPlanningAreaName": "Ratanpur Planning area/Dhara-29",
       "active": true,
       "district": "Bilaspur",
       "districtCode": "BILASPUR",
@@ -23773,6 +23933,7 @@
     {
       "code": "SIPAT_MASTER_PLAN",
       "name": "Sipat Master Plan",
+      "oldPlanningAreaName": "Seepat Planning Area/Dhara-29",
       "active": true,
       "district": "Bilaspur",
       "districtCode": "BILASPUR",
@@ -23972,6 +24133,7 @@
     {
       "code": "TAKHATPUR_PLANNING_AREA",
       "name": "Takhatpur Planning Area",
+      "oldPlanningAreaName": "Takhatpur planning area/Dhara-16",
       "active": true,
       "district": "Bilaspur",
       "districtCode": "BILASPUR",
@@ -24094,6 +24256,7 @@
     {
       "code": "DONGARGARH_MASTER_PLAN",
       "name": "Dongargarh Master Plan",
+      "oldPlanningAreaName": "Dongargrh Planning Area Dhara-29",
       "active": true,
       "district": "Rajnandgaon",
       "districtCode": "RAJNANDGAON",
@@ -24230,6 +24393,7 @@
     {
       "code": "LORMI_PLANNING_AREA",
       "name": "Lormi Planning Area",
+      "oldPlanningAreaName": "Lormi Planning Area Dhara-16",
       "active": true,
       "district": "Mungeli",
       "districtCode": "MUNGELI",
@@ -24292,6 +24456,7 @@
     {
       "code": "PATHARIYA_PLANNING_AREA",
       "name": "Pathariya Planning Area",
+      "oldPlanningAreaName": "Pathriya Planning area- Dhara-16",
       "active": true,
       "district": "Mungeli",
       "districtCode": "MUNGELI",
@@ -24394,6 +24559,7 @@
     {
       "code": "SARGAON_PLANNING_AREA",
       "name": "Sargaon Planning Area",
+      "oldPlanningAreaName": "Sargaon Planning Area Dhara 16",
       "active": true,
       "district": "Mungeli",
       "districtCode": "MUNGELI",
