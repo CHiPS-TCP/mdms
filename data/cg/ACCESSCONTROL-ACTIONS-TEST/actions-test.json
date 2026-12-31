@@ -21640,6 +21640,104 @@
       "serviceCode": "BPAREPORTS",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 8900941,
+      "name": "MIGRATED RECORDS",
+      "url": "/report/rainmaker-obpas_migrated/_get",
+      "displayName": "Migrated Records",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "MIGRATEDRECORDS",
+      "code": "null",
+      "path": "Migrated Records"
+    },
+    {
+      "id": 8900942,
+      "name": "MIGRATED RECORDS",
+      "url": "/report/rainmaker-obpas_migrated/metadata/_get",
+      "displayName": "Migrated Records",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "MIGRATEDRECORDS",
+      "code": "null",
+      "path": "Migrated Records"
+    },
+    {
+      "id": 8900943,
+      "name": "MigratedRecordsReport",
+      "url": "url",
+      "displayName": "Applications Report",
+      "orderNumber": 1,
+      "queryParams": "",
+      "parentModule": "MIGRATED RECORDS",
+      "enabled": true,
+      "serviceCode": "MIGRATEDRECORDS",
+      "code": "null",
+      "path": "Migrated Records.Applications Report",
+      "navigationURL": "report/rainmaker-obpas_migrated/MigratedRecordsReport",
+      "leftIcon": "action:assignment",
+      "rightIcon": ""
+    },
+    {
+      "id": 8900944,
+      "name": "Migrated Applications Report",
+      "url": "/report/rainmaker-obpas_migrated/MigratedRecordsReport/metadata/_get",
+      "displayName": "Applications Report",
+      "orderNumber": 1,
+      "enabled": true,
+      "serviceCode": "MIGRATEDRECORDS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 8900945,
+      "name": "Migrated Applications Report",
+      "url": "/report/rainmaker-obpas_migrated/MigratedRecordsReport/_get",
+      "displayName": "Applications Report",
+      "orderNumber": 1,
+      "enabled": true,
+      "serviceCode": "MIGRATEDRECORDS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 8900946,
+      "name": "MigratedCollectionsReport",
+      "url": "url",
+      "displayName": "Collections Report",
+      "orderNumber": 2,
+      "queryParams": "",
+      "parentModule": "MIGRATED RECORDS",
+      "enabled": true,
+      "serviceCode": "MIGRATEDRECORDS",
+      "code": "null",
+      "path": "Migrated Records.Collections Report",
+      "navigationURL": "report/rainmaker-obpas_migrated/MigratedCollectionsReport",
+      "leftIcon": "action:assignment",
+      "rightIcon": ""
+    },
+    {
+      "id": 8900947,
+      "name": "Migrated Collections Report",
+      "url": "/report/rainmaker-obpas_migrated/MigratedCollectionsReport/metadata/_get",
+      "displayName": "Collections Report",
+      "orderNumber": 2,
+      "enabled": true,
+      "serviceCode": "MIGRATEDRECORDS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 8900948,
+      "name": "Migrated Collections Report",
+      "url": "/report/rainmaker-obpas_migrated/MigratedCollectionsReport/_get",
+      "displayName": "Collections Report",
+      "orderNumber": 2,
+      "enabled": true,
+      "serviceCode": "MIGRATEDRECORDS",
+      "code": "null",
+      "path": ""
     }
 
   ]
