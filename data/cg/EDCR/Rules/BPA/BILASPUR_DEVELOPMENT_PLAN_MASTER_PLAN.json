@@ -114,7 +114,7 @@
 					},
 					{
 						"type": "SLAB",
-						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", "COMMERCIAL"],
+						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", "COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)"],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -1797,7 +1797,7 @@
 					},
 					{
 						"type": "SLAB",
-						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", "COMMERCIAL"],
+						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", "COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)"],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -5147,7 +5147,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -15567,7 +15567,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									  "PUBLIC_SEMI_PUBLIC", "AGRICULTURAL", "COMMERCIAL", "TRANSPORTATION" ],
+									  "PUBLIC_SEMI_PUBLIC", "AGRICULTURAL", "COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "TRANSPORTATION" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -16987,7 +16987,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									  "PUBLIC_SEMI_PUBLIC", "AGRICULTURAL", "COMMERCIAL", "TRANSPORTATION" ],
+									  "PUBLIC_SEMI_PUBLIC", "AGRICULTURAL", "COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "TRANSPORTATION" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -18407,7 +18407,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									  "PUBLIC_SEMI_PUBLIC", "AGRICULTURAL", "COMMERCIAL", "TRANSPORTATION" ],
+									  "PUBLIC_SEMI_PUBLIC", "AGRICULTURAL", "COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "TRANSPORTATION" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -19827,7 +19827,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									  "PUBLIC_SEMI_PUBLIC", "AGRICULTURAL", "COMMERCIAL", "TRANSPORTATION", "INDUSTRIAL" ],
+									  "PUBLIC_SEMI_PUBLIC", "AGRICULTURAL", "COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "TRANSPORTATION", "INDUSTRIAL" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -21285,7 +21285,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									  "PUBLIC_SEMI_PUBLIC", "AGRICULTURAL", "COMMERCIAL", "TRANSPORTATION", "INDUSTRIAL" ],
+									  "PUBLIC_SEMI_PUBLIC", "AGRICULTURAL", "COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "TRANSPORTATION", "INDUSTRIAL" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -22743,7 +22743,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R4", 
-									  "PUBLIC_SEMI_PUBLIC", "COMMERCIAL" ],
+									  "PUBLIC_SEMI_PUBLIC", "COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -24201,7 +24201,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									  "PUBLIC_SEMI_PUBLIC", "AGRICULTURAL", "COMMERCIAL", "TRANSPORTATION", "INDUSTRIAL" ],
+									  "PUBLIC_SEMI_PUBLIC", "AGRICULTURAL", "COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "TRANSPORTATION", "INDUSTRIAL" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -25659,7 +25659,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									  "PUBLIC_SEMI_PUBLIC", "AGRICULTURAL", "COMMERCIAL", "TRANSPORTATION", "INDUSTRIAL" ],
+									  "PUBLIC_SEMI_PUBLIC", "AGRICULTURAL", "COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "TRANSPORTATION", "INDUSTRIAL" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -27045,7 +27045,7 @@
 						"mandatory": true,
 						"type": "RANGE",
 						"valueType": "DOUBLE",
-						"landUse":["COMMERCIAL"],
+						"landUse":["COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)"],
 						"unit": "m",
 						"value": {
 							"min": 4000,
@@ -27224,7 +27224,7 @@
 					},
 					{
 						"type": "SLAB",
-						"landUse": ["COMMERCIAL"],
+						"landUse": ["COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)"],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -27562,7 +27562,7 @@
 								"type": "SLAB",
 								"valueType":"DOUBLE",
 								"landUse":["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5",
-								 			"PUBLIC_SEMI_PUBLIC", "COMMERCIAL"],
+								 			"PUBLIC_SEMI_PUBLIC", "COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)"],
 								"useVariable": "buildingHeight",
 								"unit": "m",
 								"value": [
@@ -27597,7 +27597,7 @@
 								"type": "SLAB",
 								"valueType":"DOUBLE",
 								"landUse":["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5",
-								 			"PUBLIC_SEMI_PUBLIC", "COMMERCIAL", "MIXED_USE","RECREATIONAL", "TRANSPORTATION"],
+								 			"PUBLIC_SEMI_PUBLIC", "COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "MIXED_USE","RECREATIONAL", "TRANSPORTATION"],
 								"useVariable": "buildingHeight",
 								"unit": "m",
 								"value": [
@@ -27705,7 +27705,7 @@
 								"type": "SLAB",
 								"valueType":"DOUBLE",
 								"landUse":["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5",
-								 			"PUBLIC_SEMI_PUBLIC", "COMMERCIAL", "MIXED_USE","RECREATIONAL", "TRANSPORTATION"],
+								 			"PUBLIC_SEMI_PUBLIC", "COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "MIXED_USE","RECREATIONAL", "TRANSPORTATION"],
 								"useVariable": "buildingHeight",
 								"unit": "m",
 								"value": [
@@ -27813,7 +27813,7 @@
 								"type": "SLAB",
 								"valueType":"DOUBLE",
 								"landUse":["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5",
-								 			"PUBLIC_SEMI_PUBLIC", "COMMERCIAL", "MIXED_USE","RECREATIONAL", "TRANSPORTATION"],
+								 			"PUBLIC_SEMI_PUBLIC", "COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "MIXED_USE","RECREATIONAL", "TRANSPORTATION"],
 								"useVariable": "buildingHeight",
 								"unit": "m",
 								"value": [
@@ -28895,7 +28895,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION", "AGRICULTURAL" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION", "AGRICULTURAL" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -30268,7 +30268,7 @@
 				{
 					"OccupancyType": "F-C",
 					"occVersion": "1.0.0",
-					"OccupancyName": "Commercial",
+					"OccupancyName": "COMMERCIAL",
 					"isActive": true,
 					"plotArea": {
 						"mandatory": true,
@@ -30359,7 +30359,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -31823,7 +31823,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -33287,7 +33287,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -34751,7 +34751,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -36215,7 +36215,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -37674,7 +37674,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -39002,7 +39002,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -41629,7 +41629,7 @@
 				{
 					"OccupancyType": "F-HM",
 					"occVersion": "1.0.0",
-					"OccupancyName": "Commercial",
+					"OccupancyName": "Hotel/Motel",
 					"isActive": true,
 					"plotArea": {
 						"mandatory": true,
@@ -45723,7 +45723,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -47112,7 +47112,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -48446,7 +48446,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -49780,7 +49780,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -51184,7 +51184,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -52518,7 +52518,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -53852,7 +53852,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -55186,7 +55186,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -56412,7 +56412,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -57702,7 +57702,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -59091,7 +59091,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -60500,7 +60500,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -61790,7 +61790,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -63179,7 +63179,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -64513,7 +64513,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -66057,7 +66057,7 @@
 						"mandatory": true,
 						"type": "RANGE",
 						"valueType": "DOUBLE",
-						"landUse":["COMMERCIAL"],
+						"landUse":["COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)"],
 						"unit": "m",
 						"value": {
 							"min": 6000,
@@ -66165,7 +66165,7 @@
 					},
 					{
 						"type": "SLAB",
-						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", "COMMERCIAL",
+						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", "COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)",
 									  "PUBLIC_SEMI_PUBLIC", "AGRICULTURAL"],
 						"useVariable": "buildingHeight",
 						"unit": "%",
@@ -66528,7 +66528,7 @@
 								"type": "SLAB",
 								"valueType":"DOUBLE",
 								"landUse":["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5",
-								 			"PUBLIC_SEMI_PUBLIC", "COMMERCIAL", "INDUSTRIAL", "MIXED_USE", "RECREATIONAL", "TRANSPORTATION"],
+								 			"PUBLIC_SEMI_PUBLIC", "COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "MIXED_USE", "RECREATIONAL", "TRANSPORTATION"],
 								"useVariable": "buildingHeight",
 								"unit": "m",
 								"value": [
@@ -66563,7 +66563,7 @@
 								"type": "SLAB",
 								"valueType":"DOUBLE",
 								"landUse":["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5",
-								 			"PUBLIC_SEMI_PUBLIC", "COMMERCIAL", "MIXED_USE","RECREATIONAL", "TRANSPORTATION", "INDUSTRIAL"],
+								 			"PUBLIC_SEMI_PUBLIC", "COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "MIXED_USE","RECREATIONAL", "TRANSPORTATION", "INDUSTRIAL"],
 								"useVariable": "buildingHeight",
 								"unit": "m",
 								"value": [
@@ -66671,7 +66671,7 @@
 								"type": "SLAB",
 								"valueType":"DOUBLE",
 								"landUse":["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5",
-								 			"PUBLIC_SEMI_PUBLIC", "COMMERCIAL", "MIXED_USE","RECREATIONAL", "TRANSPORTATION", "INDUSTRIAL"],
+								 			"PUBLIC_SEMI_PUBLIC", "COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "MIXED_USE","RECREATIONAL", "TRANSPORTATION", "INDUSTRIAL"],
 								"useVariable": "buildingHeight",
 								"unit": "m",
 								"value": [
@@ -66779,7 +66779,7 @@
 								"type": "SLAB",
 								"valueType":"DOUBLE",
 								"landUse":["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5",
-								 			"PUBLIC_SEMI_PUBLIC", "COMMERCIAL", "MIXED_USE","RECREATIONAL", "TRANSPORTATION", "INDUSTRIAL"],
+								 			"PUBLIC_SEMI_PUBLIC", "COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "MIXED_USE","RECREATIONAL", "TRANSPORTATION", "INDUSTRIAL"],
 								"useVariable": "buildingHeight",
 								"unit": "m",
 								"value": [
@@ -67867,7 +67867,7 @@
 						{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE", "AGRICULTURAL"],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE", "AGRICULTURAL"],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -69419,7 +69419,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -70960,7 +70960,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
@@ -72205,7 +72205,7 @@
 					{
 						"type": "SLAB",
 						"landUse": ["RESIDENTIAL_R1", "RESIDENTIAL_R2", "RESIDENTIAL_R3", "RESIDENTIAL_R4", "RESIDENTIAL_R5", 
-									"COMMERCIAL", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
+									"COMMERCIAL (SPECIALIZED)", "COMMERCIAL (GENERAL)", "INDUSTRIAL", "TRANSPORTATION", "MIXED_USE" ],
 						"useVariable": "buildingHeight",
 						"unit": "%",
 						"value": [
