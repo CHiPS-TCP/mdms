@@ -19142,7 +19142,176 @@
 				]
 				},
 				{
-					"OccupancyType": ["COMMERCIAL"],
+					"OccupancyType": ["COMMERCIAL (SPECIALIZED)"],
+					"zone": "CA",
+					"occVersion": "1.0.0",
+					"OccupancyName": "Commercial",
+					"isActive": true,
+					"FAR": [
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-GH", "A-IT", "B-E", "B-E1", "B-E2", 
+						"B-E3", "B-NS", "B-PS", "B-SS", "B-CO", "C-I", "C-H1", "C-H2", "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M",
+						"E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI",
+						"G-OI", "G-SIT", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", "I-M", "I-HP", "J-J", 
+						"K-RE", "L-PA", "L-GP", "L-CC"],
+						"value": [
+							{
+								"min": 0,
+								"max": 150,
+								"normal": 1.5,
+								"purchasable": 0
+							},
+							{
+								"min": 150.01,
+								"max": 240,
+								"normal": 1.6,
+								"purchasable": 0
+							},
+							{
+								"min": 240.01,
+								"max": 500,
+								"normal": 1.8,
+								"purchasable": 0
+							},
+							{
+								"min": 500.01,
+								"max": 750,
+								"normal": 2,
+								"purchasable": 0
+							},
+							{
+								"min": 750.01,
+								"max": 1000,
+								"normal": 2.25,
+								"purchasable": 0
+							},
+							{
+								"min": 1000.01,
+								"max": 999999999,
+								"normal": 2.4,
+								"purchasable": 0
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["F-PS", "F-PFSS"],
+						"value": [
+							{
+								"min": 0,
+								"max": 999999999,
+								"normal": 0.4,
+								"purchasable": 0
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["F-OM"],
+						"value": [
+							{
+								"min": 0,
+								"max": 999999999,
+								"type":"SLAB",
+								"useVariable": "roadWidth",
+								"value": [
+									{
+									"min": 18,
+									"max": 23.99,
+									"normal": 1.5,
+									"purchasable": 0
+									},
+									{
+									"min": 24,
+									"max": 29.99,
+									"normal": 1.75,
+									"purchasable": 0
+									},
+									{
+									"min": 30,
+									"max": 999999999,
+									"normal": 2,
+									"purchasable": 0
+									}
+									
+								]
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["F-SM"],
+						"value": [
+							{
+								"min": 0,
+								"max": 999999999,
+								"type":"SLAB",
+								"useVariable": "roadWidth",
+								"value": [
+									{
+									"min": 18,
+									"max": 23.99,
+									"normal": 1.5,
+									"purchasable": 0
+									},
+									{
+									"min": 24,
+									"max": 29.99,
+									"normal": 1.75,
+									"purchasable": 0
+									},
+									{
+									"min": 30,
+									"max": 999999999,
+									"normal": 2,
+									"purchasable": 0
+									}
+								]
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy": ["G-GIF"],
+						"useVariable": "plotArea",
+						"value": [
+							{
+								"min": 1000,
+								"max": 999999999,
+								"normal": 1.5,
+								"purchasable": 0
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["I-SH"],
+						"value": [
+							{
+								"min": 0,
+								"max": 999999999,
+								"normal": 2.5,
+								"purchasable": 0
+							}
+						]
+					}
+				]
+				},
+				{
+					"OccupancyType": ["COMMERCIAL (GENERAL)"],
 					"zone": "CA",
 					"occVersion": "1.0.0",
 					"OccupancyName": "Commercial",
@@ -20308,7 +20477,158 @@
 				]
 				},
 				{
-					"OccupancyType": ["COMMERCIAL"],
+					"OccupancyType": ["COMMERCIAL (SPECIALIZED)"],
+					"zone": "DA_01",
+					"occVersion": "1.0.0",
+					"OccupancyName": "Commercial",
+					"isActive": true,
+					"FAR": [
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-GH", "A-IT", "B-E", "B-E1", "B-E2", 
+						"B-E3", "B-NS", "B-PS", "B-SS", "B-CO", "C-I", "C-H1", "C-H2", "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M",
+						"E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI",
+						"G-OI", "G-SIT", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", "I-M", "I-HP", "J-J", 
+						"K-RE", "L-PA", "L-GP", "L-CC"],
+						"value": [
+							{
+								"min": 0,
+								"max": 150,
+								"normal": 1.5,
+								"purchasable": 0
+							},
+							{
+								"min": 150.01,
+								"max": 750,
+								"normal": 1.75,
+								"purchasable": 0
+							},
+							{
+								"min": 750.01,
+								"max": 999999999,
+								"normal": 2,
+								"purchasable": 0
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["F-PS", "F-PFSS"],
+						"value": [
+							{
+								"min": 0,
+								"max": 999999999,
+								"normal": 0.4,
+								"purchasable": 0
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["F-OM"],
+						"value": [
+							{
+								"min": 0,
+								"max": 999999999,
+								"type":"SLAB",
+								"useVariable": "roadWidth",
+								"value": [
+									{
+									"min": 18,
+									"max": 23.99,
+									"normal": 1.5,
+									"purchasable": 0
+									},
+									{
+									"min": 24,
+									"max": 29.99,
+									"normal": 1.75,
+									"purchasable": 0
+									},
+									{
+									"min": 30,
+									"max": 999999999,
+									"normal": 2,
+									"purchasable": 0
+									}
+									
+								]
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["F-SM"],
+						"value": [
+							{
+								"min": 0,
+								"max": 999999999,
+								"type":"SLAB",
+								"useVariable": "roadWidth",
+								"value": [
+									{
+									"min": 18,
+									"max": 23.99,
+									"normal": 1.5,
+									"purchasable": 0
+									},
+									{
+									"min": 24,
+									"max": 29.99,
+									"normal": 1.75,
+									"purchasable": 0
+									},
+									{
+									"min": 30,
+									"max": 999999999,
+									"normal": 2,
+									"purchasable": 0
+									}
+								]
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy": ["G-GIF"],
+						"useVariable": "plotArea",
+						"value": [
+							{
+								"min": 1000,
+								"max": 999999999,
+								"normal": 1.5,
+								"purchasable": 0
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["I-SH"],
+						"value": [
+							{
+								"min": 0,
+								"max": 999999999,
+								"normal": 2.5,
+								"purchasable": 0
+							}
+						]
+					}
+				]
+				},
+				{
+					"OccupancyType": ["COMMERCIAL (GENERAL)"],
 					"zone": "DA_01",
 					"occVersion": "1.0.0",
 					"OccupancyName": "Commercial",
@@ -21583,7 +21903,164 @@
 				]
 				},
 				{
-					"OccupancyType": ["COMMERCIAL"],
+					"OccupancyType": ["COMMERCIAL (SPECIALIZED)"],
+					"zone": "DA_02",
+					"occVersion": "1.0.0",
+					"OccupancyName": "Commercial",
+					"isActive": true,
+					"FAR": [
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["A-R", "A-AF", "A-FH", "A-LB", "A-DNS", "A-H", "A-GH", "A-IT", "B-E", "B-E1", "B-E2", 
+						"B-E3", "B-NS", "B-PS", "B-SS", "B-CO", "C-I", "C-H1", "C-H2", "D-AS", "D-AS1", "D-AS2", "D-MCH", "D-CA", "D-M",
+						"E-OB", "F-C", "F-C1", "F-C2", "F-C3", "F-SE", "F-RT", "F-HM", "F-SWG", "G-I", "G-WI", "G-CI", "G-GI", "G-SI",
+						"G-OI", "G-SIT", "H-A1", "H-A1C", "H-A1I", "H-A2", "H-A2C", "H-A2I", "I-H", "I-M", "I-HP", "J-J", 
+						"K-RE", "L-PA", "L-GP", "L-CC"],
+						"value": [
+							{
+								"min": 0,
+								"max": 150,
+								"normal": 1.5,
+								"purchasable": 0
+							},
+							{
+								"min": 150.01,
+								"max": 500,
+								"normal": 1.75,
+								"purchasable": 0
+							},
+							{
+								"min": 500.01,
+								"max": 15000,
+								"normal": 2,
+								"purchasable": 0
+							},
+							{
+								"min": 15000.01,
+								"max": 999999999,
+								"normal": 2.5,
+								"purchasable": 0
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["F-PS", "F-PFSS"],
+						"value": [
+							{
+								"min": 0,
+								"max": 999999999,
+								"normal": 0.4,
+								"purchasable": 0
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["F-OM"],
+						"value": [
+							{
+								"min": 0,
+								"max": 999999999,
+								"type":"SLAB",
+								"useVariable": "roadWidth",
+								"value": [
+									{
+									"min": 18,
+									"max": 23.99,
+									"normal": 1.5,
+									"purchasable": 0
+									},
+									{
+									"min": 24,
+									"max": 29.99,
+									"normal": 1.75,
+									"purchasable": 0
+									},
+									{
+									"min": 30,
+									"max": 999999999,
+									"normal": 2,
+									"purchasable": 0
+									}
+									
+								]
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["F-SM"],
+						"value": [
+							{
+								"min": 0,
+								"max": 999999999,
+								"type":"SLAB",
+								"useVariable": "roadWidth",
+								"value": [
+									{
+									"min": 18,
+									"max": 23.99,
+									"normal": 1.5,
+									"purchasable": 0
+									},
+									{
+									"min": 24,
+									"max": 29.99,
+									"normal": 1.75,
+									"purchasable": 0
+									},
+									{
+									"min": 30,
+									"max": 999999999,
+									"normal": 2,
+									"purchasable": 0
+									}
+								]
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy": ["G-GIF"],
+						"useVariable": "plotArea",
+						"value": [
+							{
+								"min": 1000,
+								"max": 999999999,
+								"normal": 1.5,
+								"purchasable": 0
+							}
+						]
+					},
+					{
+						"mandatory": true,
+						"type": "SLAB",
+						"valueType": "OBJECT",
+						"proposedSubOccupancy":["I-SH"],
+						"value": [
+							{
+								"min": 0,
+								"max": 999999999,
+								"normal": 2.5,
+								"purchasable": 0
+							}
+						]
+					}
+				]
+				},
+				{
+					"OccupancyType": ["COMMERCIAL (GENERAL)"],
 					"zone": "DA_02",
 					"occVersion": "1.0.0",
 					"OccupancyName": "Commercial",
