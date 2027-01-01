@@ -1,0 +1,258 @@
+{
+  "tenantId": "cg",
+  "moduleName": "LAYOUT",
+  "Sector": [
+    {
+      "code": "SECTOR_1",
+      "name": "Sector - 1",
+      "active": true,
+      "order": 1
+    },
+    {
+      "code": "SECTOR_2",
+      "name": "Sector - 2",
+      "active": true,
+      "order": 2
+    },
+    {
+      "code": "SECTOR_3",
+      "name": "Sector - 3",
+      "active": true,
+      "order": 3
+    },
+    {
+      "code": "SECTOR_4",
+      "name": "Sector - 4",
+      "active": true,
+      "order": 4
+    },
+    {
+      "code": "SECTOR_5",
+      "name": "Sector - 5",
+      "active": true,
+      "order": 5
+    },
+    {
+      "code": "SECTOR_6",
+      "name": "Sector - 6",
+      "active": true,
+      "order": 6
+    },
+    {
+      "code": "SECTOR_7",
+      "name": "Sector - 7",
+      "active": true,
+      "order": 7
+    },
+    {
+      "code": "SECTOR_8",
+      "name": "Sector - 8",
+      "active": true,
+      "order": 8
+    },
+    {
+      "code": "SECTOR_9",
+      "name": "Sector - 9",
+      "active": true,
+      "order": 9
+    },
+    {
+      "code": "SECTOR_10",
+      "name": "Sector - 10",
+      "active": true,
+      "order": 10
+    },
+    {
+      "code": "SECTOR_11",
+      "name": "Sector - 11",
+      "active": true,
+      "order": 11
+    },
+    {
+      "code": "SECTOR_12",
+      "name": "Sector - 12",
+      "active": true,
+      "order": 12
+    },
+    {
+      "code": "SECTOR_13",
+      "name": "Sector - 13",
+      "active": true,
+      "order": 13
+    },
+    {
+      "code": "SECTOR_14",
+      "name": "Sector - 14",
+      "active": true,
+      "order": 14
+    },
+    {
+      "code": "SECTOR_15",
+      "name": "Sector - 15",
+      "active": true,
+      "order": 15
+    },
+    {
+      "code": "SECTOR_16",
+      "name": "Sector - 16",
+      "active": true,
+      "order": 16
+    },
+    {
+      "code": "SECTOR_17",
+      "name": "Sector - 17",
+      "active": true,
+      "order": 17
+    },
+    {
+      "code": "SECTOR_18",
+      "name": "Sector - 18",
+      "active": true,
+      "order": 18
+    },
+    {
+      "code": "SECTOR_19",
+      "name": "Sector - 19",
+      "active": true,
+      "order": 19
+    },
+    {
+      "code": "SECTOR_20",
+      "name": "Sector - 20",
+      "active": true,
+      "order": 20
+    },
+    {
+      "code": "SECTOR_21",
+      "name": "Sector - 21",
+      "active": true,
+      "order": 21
+    },
+    {
+      "code": "SECTOR_22",
+      "name": "Sector - 22",
+      "active": true,
+      "order": 22
+    },
+    {
+      "code": "SECTOR_23",
+      "name": "Sector - 23",
+      "active": true,
+      "order": 23
+    },
+    {
+      "code": "SECTOR_24",
+      "name": "Sector - 24",
+      "active": true,
+      "order": 24
+    },
+    {
+      "code": "SECTOR_25",
+      "name": "Sector - 25",
+      "active": true,
+      "order": 25
+    },
+    {
+      "code": "SECTOR_26",
+      "name": "Sector - 26",
+      "active": true,
+      "order": 26
+    },
+    {
+      "code": "SECTOR_27",
+      "name": "Sector - 27",
+      "active": true,
+      "order": 27
+    },
+    {
+      "code": "SECTOR_28",
+      "name": "Sector - 28",
+      "active": true,
+      "order": 28
+    },
+    {
+      "code": "SECTOR_29",
+      "name": "Sector - 29",
+      "active": true,
+      "order": 29
+    },
+    {
+      "code": "SECTOR_30",
+      "name": "Sector - 30",
+      "active": true,
+      "order": 30
+    },
+    {
+      "code": "SECTOR_31",
+      "name": "Sector - 31",
+      "active": true,
+      "order": 31
+    },
+    {
+      "code": "SECTOR_32",
+      "name": "Sector - 32",
+      "active": true,
+      "order": 32
+    },
+    {
+      "code": "SECTOR_33",
+      "name": "Sector - 33",
+      "active": true,
+      "order": 33
+    },
+    {
+      "code": "SECTOR_34",
+      "name": "Sector - 34",
+      "active": true,
+      "order": 34
+    },
+    {
+      "code": "SECTOR_35",
+      "name": "Sector - 35",
+      "active": true,
+      "order": 35
+    },
+    {
+      "code": "SECTOR_36",
+      "name": "Sector - 36",
+      "active": true,
+      "order": 36
+    },
+    {
+      "code": "SECTOR_37",
+      "name": "Sector - 37",
+      "active": true,
+      "order": 37
+    },
+    {
+      "code": "SECTOR_38",
+      "name": "Sector - 38",
+      "active": true,
+      "order": 38
+    },
+    {
+      "code": "SECTOR_39",
+      "name": "Sector - 39",
+      "active": true,
+      "order": 39
+    },
+    {
+      "code": "SECTOR_40",
+      "name": "Sector - 40",
+      "active": true,
+      "order": 40
+    },
+    {
+      "code": "LAYER_II",
+      "name": "Layer II",
+      "active": true,
+      "order": 41
+    },
+    {
+      "code": "LAYER_III",
+      "name": "Layer III",
+      "active": true,
+      "order": 42
+    }
+  ]
+}
